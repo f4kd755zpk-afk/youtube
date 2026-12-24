@@ -51,10 +51,10 @@ def mixc(a,b,t): t=np.asarray(t)[...,None]; return a*(1-t)+b*t
 ss=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
 bs=coat(bv,sites((-1,-.9,-1.6),(1,1,3.8),.34),.075); belly=ss(.37,.50,abs(bv[:,0])/np.where(bv[:,2]>1.5,.44,1)+.25*(bv[:,1]>.0)+.05*bnz)
 belly=np.where(bv[:,1]>.1,1,belly); bc=mixc(CREAM,mixc(APR,PLUM,bs),belly)
-hx,hy,hz=hv.T; muz=ss(-.62,-.38,hy); smooth_nose=ss(-.97,-1.03,hy+.10*(hz+.06))*ss(-.16,-.10,hz)
+hx,hy,hz=hv.T; muz=ss(-.62,-.38,hy); smooth_nose=ss(-1.01,-1.06,hy+.10*(hz+.06))*ss(-.13,-.06,hz)
 inside=(hy<-.6)&(abs(hz-MZ(hx))<.0165)&(abs(hx)<.299)
 hsp=coat(hv,sites((-.7,-1.2,-.8),(.7,.7,1.2),.27),.06)*ss(-.35,-.15,hy)*ss(-.02,.1,hz+.4*abs(hx))
-hc=mixc(CREAM,APR,ss(-.2,.12,hz+.1*abs(hx))*ss(-.85,-.45,hy)); hc=mixc(hc,PLUM,hsp*.95); hc=mixc(hc,PLUM,ss(.84,.88,hz)*(hy>0)); hc=mixc(hc,hexc('9a5a58'),smooth_nose); hc[inside]=hexc('5a1626')
+hc=mixc(CREAM,APR,ss(-.2,.12,hz+.1*abs(hx))*ss(-.85,-.45,hy)); hc=mixc(hc,PLUM,hsp*.95); hc=mixc(hc,PLUM,ss(.84,.88,hz)*(hy>0)); hc=mixc(hc,hexc('b9826a'),smooth_nose); hc[inside]=hexc('5a1626')
 furm=mat('fur',attr='col',rough=.55,Specular_IOR_Level=.25,Sheen_Weight=.0,Coat_Weight=0.); skin=mat('skin',attr='col',rough=.42,Subsurface_Weight=.12,Subsurface_Scale=.05)
 B=mesh('body',bv,bf,skin,bc); HD=mesh('head',hv,hf,skin,hc)
 class Fur:
@@ -83,9 +83,9 @@ def sph(n=40,m=28,cap=1.):
     a=np.linspace(0,2*np.pi,n,endpoint=False); b=np.linspace(1e-3,np.pi*cap,m); v=np.stack([np.sin(b)[:,None]*np.cos(a),-np.cos(b)[:,None]*np.ones(n),np.sin(b)[:,None]*np.sin(a)],-1).reshape(-1,3); return v,tubefaces(m,n),np.repeat(b,n)
 ev,ef,eb=sph(48,60); ang=eb; ec=np.tile(hexc('fbf7ee'),(len(ev),1)); 
 ec[ang<.56]=hexc('123f3f'); ir=(ang<.53); ec[ir]=mixc(hexc('0f7f78'),hexc('6fe0b8'),np.clip((ang[ir]-.25)/.28,0,1)); ec[ang<.27]=hexc('050505')
-em=mat('eye',attr='col',rough=.06,Coat_Weight=1.,Coat_Roughness=.02); ER=.172; EC=[A([q*.262,-.335,.445]) for q in (-1,1)]
+em=mat('eye',attr='col',rough=.06,Coat_Weight=1.,Coat_Roughness=.02); ER=.186; EC=[A([q*.262,-.335,.445]) for q in (-1,1)]
 EY=[mesh('eye',ev,ef,em,ec) for _ in EC]
-lv,lf,_=sph(48,24,.5); lv=lv[:,[0,2,1]]*A([1,1,-1]); lc=np.tile(APR*.62+PLUM*.38,(len(lv),1)); lm=mat('lid',attr='col',rough=.5)
+lv,lf,_=sph(48,24,.5); lv=lv[:,[0,2,1]]*A([1,1,-1]); lc=np.tile(APR*.80+CREAM*.12+PLUM*.08,(len(lv),1)); lm=mat('lid',attr='col',rough=.5)
 LU=[mesh('lid',lv,lf,lm,lc) for _ in EC]; LL=[mesh('lidl',lv,lf,lm,lc) for _ in EC]
 for o in LU+LL: q=o.modifiers.new('s','SOLIDIFY'); q.thickness=.03
 hoofm=mat('hoof',HOOF,.28,Coat_Weight=.4); lash=[mesh('lash',np.zeros((5*6*6,3)),np.vstack([tubefaces(6,6,i*36) for i in range(5)]),hoofm) for _ in EC]
@@ -94,6 +94,7 @@ tm=mat('teeth',hexc('fff6e0'),.2,Coat_Weight=.5); TE=[]
 for i in range(4):
     x=(i-1.5)*.082; v,f=rbox((x,-.965+.9*x*x,-.235+.6*x*x),(.040,.028,.052)); TE.append((mesh('tooth',v,f,tm),v))
 v,f=rbox((0,-.82,-.285),(.15,.17,.03),2.4); TG=(mesh('tongue',v,f,mat('tongue',hexc('e0566a'),.3,Subsurface_Weight=.2)),v)
+BW=[mesh('brow',np.zeros((14*12,3)),tubefaces(14,12),mat('browm',TEAL*.7,.7)) for _ in EC]
 # ---------- ears, mane, scarf ----------
 eu=np.linspace(0,1,18); ew=np.sin(np.pi*np.clip(eu*.94+.05,0,1)**.8)*.125
 def earv(q,flap):
@@ -195,9 +196,11 @@ def pose(fr):
         op=c['lid'][k]; ro=Rz(q*.10)@Ry(q*c['brow'][k])
         # lid = hemisphere rotated about the x axis; op 1 = wide open, 0 = shut
         a=-.62+(1-op)*1.5; U=ro@Rx(a); setverts(LU[k],hd((lv*A([1,1,1])*ER*1.045)@U.T+C)); a2=math.pi+.78-.25*(1-op)-.16*c['smile']; setverts(LL[k],hd((lv*ER*1.035)@(ro@Rx(a2)).T+C))
+        w=np.linspace(-1,1,14); bl=c['blift'][k]; ang=c['brow'][k]*1.6
+        setverts(BW[k],hd(tube(np.c_[C[0]+w*.17,np.full(14,C[1]-.10)+.09*w**2,C[2]+.245+bl-.055*w**2+w*math.sin(ang)*.17],.036*np.sqrt(np.clip(1.02-w**2,0,1)),12,(0,-1,0))))
         ls=[]
         for j in range(5):
-            th=q*(.15+j*.21); base=A([math.sin(th),-math.cos(th),0.])*ER*1.05; tip=base*1.42+A([0,0,.05]); m=(base+tip)/2-A([0,0,.02]); uu=np.linspace(0,1,6)[:,None]; ls.append(tube((1-uu)**2*base+2*uu*(1-uu)*m+uu**2*tip,np.linspace(.013,.002,6),6))
+            th=q*(.15+j*.21); base=A([math.sin(th),-math.cos(th),0.])*ER*1.05; tip=base*1.24+A([0,0,.03]); m=(base+tip)/2-A([0,0,.02]); uu=np.linspace(0,1,6)[:,None]; ls.append(tube((1-uu)**2*base+2*uu*(1-uu)*m+uu**2*tip,np.linspace(.013,.002,6),6))
         setverts(lash[k],hd(np.vstack(ls)@U.T+C))
     for a in ARMS:
         q=a['q']; h=c['hands'][(q+1)//2]; S=BR@(A([q*.60,-.05,1.12])-[0,0,-1.2])+BO; T=A(h['p'],float); fd=nrm(A(h['f'],float)); pn=A(h['n'],float); pn=nrm(pn-fd*(pn@fd)); wr=T-fd*.24-pn*.02

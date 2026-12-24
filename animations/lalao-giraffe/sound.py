@@ -30,7 +30,7 @@ for k in range(-1,int((D-st)/(b/2))+1):
     put(shaker(),t,.05 if k%2 else .09,.2)
 for i,m in enumerate((57,60,64,67,69,72,76)): put(mar(m+12),.25+i*.105,.2)                 # slide up as Lalao appears
 t=1.5
-while t<4.7: put(paper(),t,g.uniform(.05,.13),g.uniform(-.4,.4)); t+=.012+.03*abs(np.cos((t-1.5)*3.22))   # notes riffling
+while t<4.7: put(paper(),t,g.uniform(.05,.13),g.uniform(-.4,.4)); t+=.012+.03*abs(np.cos((t-1.5)*3.927))   # notes riffling
 put(kick(),5.33,.5); put(clap(),5.33,.25); put(whoosh(.7,500,3500),5.4,.20)
 for k in range(5): put(whoosh(.75,400,2600),6.0+k*.6,.11,.6*(-1)**k)
 for q in range(170): put(paper(),g.uniform(5.6,9.3),g.uniform(.03,.08),g.uniform(-.8,.8))
