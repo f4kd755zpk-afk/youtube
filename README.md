@@ -12,6 +12,8 @@ bash videos/02-volt-1-percent/build.sh
 bash videos/02-volt-1-percent/build.sh short
 bash videos/03-volt-3-lives/build.sh
 bash videos/03-volt-3-lives/build.sh short
+bash videos/04-volt-virus/build.sh
+bash videos/04-volt-virus/build.sh short
 ```
 Finished videos go to `out/`. Videos, models and installed packages are not stored in git.
 
@@ -22,6 +24,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | 02 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
 | VOLT 1 | [VOLT, Episode 1: 1%](videos/02-volt-1-percent/PUBLISH.md), stick-figure cartoon, no dialogue + vertical Shorts version | Rendered |
 | VOLT 2 | [VOLT, Episode 2: 3 Lives](videos/03-volt-3-lives/PUBLISH.md) + vertical Shorts version | Rendered |
+| VOLT 3 | [VOLT, Episode 3: Virus](videos/04-volt-virus/PUBLISH.md) + vertical Shorts version | Rendered |
 
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
