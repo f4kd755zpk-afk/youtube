@@ -18,6 +18,7 @@ bash videos/05-volt-trash/build.sh
 bash videos/05-volt-trash/build.sh short
 bash videos/06-volt-finale/build.sh
 bash videos/06-volt-finale/build.sh short
+bash videos/07-volt-season-1/build.sh   # after the five episodes above
 ```
 Finished videos go to `out/`. Videos, models and installed packages are not stored in git.
 
@@ -31,6 +32,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | VOLT 3 | [VOLT, Episode 3: Virus](videos/04-volt-virus/PUBLISH.md) + vertical Shorts version | Rendered |
 | VOLT 4 | [VOLT, Episode 4: Trash](videos/05-volt-trash/PUBLISH.md) + vertical Shorts version | Rendered |
 | VOLT 5 | [VOLT, Season Finale: Version 1.0](videos/06-volt-finale/PUBLISH.md) + vertical Shorts version | Rendered |
+| VOLT S1 | [VOLT: Season One, all five episodes in one film](videos/07-volt-season-1/PUBLISH.md) | Rendered |
 
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
