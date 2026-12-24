@@ -8,6 +8,7 @@ Data comparison videos for a US audience, built from code: AI narration, animate
 ```
 ```bash
 bash videos/01-100k-in-america/build.sh
+bash videos/02-volt-1-percent/build.sh
 ```
 Finished videos go to `out/`. Videos, models and installed packages are not stored in git.
 
@@ -16,6 +17,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 |---|---|---|
 | 01 | [What $100,000 Is Really Worth in America](videos/01-100k-in-america/PUBLISH.md) + 3 Shorts | Rendered; check the figures against their sources before publishing |
 | 02 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
+| VOLT 1 | [VOLT, Episode 1: 1%](videos/02-volt-1-percent/PUBLISH.md), stick-figure cartoon, no dialogue | Rendered |
 
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
@@ -24,3 +26,5 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 - `draw.js`, `shorts.js`: animation; `render.js`: frames to video; `sheet.js`: preview sheets
 - `check_speech.py`: transcribes a WAV to check the narration
 - `PUBLISH.md`: titles, description, sources
+
+VOLT also has `engine.js` (poses, easing, skeleton) and `thumb.js` (thumbnail); its story is the timed tracks at the top of `draw.js`.
