@@ -10,3 +10,8 @@ Next episode: the glitch isn't gone.
 **Tags:** animation, stick figure, stick fight, short film, phone, glitch, battery, no dialogue
 
 **Notes:** no dialogue; characters, music and sounds are original and made from code. Contains bright flashes (0:19, 0:39, 0:41, 0:48).
+
+## Shorts version (56 s, 1080x1920)
+**Title:** He lives in your phone. It's at 1% 🔋 #shorts #animation
+**Description:** Volt is only as strong as your battery. #animation #stickfigure #shorts
+**Flashes:** 0:18, 0:38, 0:41, 0:48.
