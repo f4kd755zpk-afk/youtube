@@ -1,0 +1,11 @@
+{
+  "name": "youtube",
+  "private": true,
+  "dependencies": {
+    "@fontsource/montserrat": "^5.3.1",
+    "@napi-rs/canvas": "^1.2.1",
+    "d3-geo": "^3.1.2",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1"
+  }
+}

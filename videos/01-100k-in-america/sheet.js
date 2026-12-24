@@ -1,0 +1,3 @@
+const D=require('./draw.js'),fs=require('fs');fs.mkdirSync('build',{recursive:true});(async()=>{await D.init();const cv=D.createCanvas(1920,1080),x=cv.getContext('2d');const ts=[];D.C.scenes.forEach(s=>s.lines.forEach(l=>ts.push(Math.max(l[0]+.3,l[1]-.05))));ts.push(D.C.total-5);
+const per=15;for(let k=0;k*per<ts.length;k++){const o=D.createCanvas(3*640,5*360),g=o.getContext('2d');ts.slice(k*per,k*per+per).forEach((t,i)=>{x.setTransform(1,0,0,1,0,0);D.frame(x,t);g.drawImage(cv,(i%3)*640,Math.floor(i/3)*360,636,356)});fs.writeFileSync(`build/sheet${k}.png`,o.toBuffer('image/png'))}
+const n=Date.now();for(let i=0;i<30;i++)D.frame(x,100+i/30);cv.data();console.log('ms/frame',(Date.now()-n)/30,ts.length)})()

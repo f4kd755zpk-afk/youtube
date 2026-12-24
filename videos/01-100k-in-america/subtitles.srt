@@ -1,0 +1,351 @@
+1
+00:00:00,600 --> 00:00:01,574
+Two people.
+
+2
+00:00:01,654 --> 00:00:02,741
+Same job.
+
+3
+00:00:02,821 --> 00:00:05,914
+Same salary: one hundred thousand dollars a year.
+
+4
+00:00:06,134 --> 00:00:07,984
+One lives in California.
+
+5
+00:00:08,204 --> 00:00:09,967
+The other lives in Arkansas.
+
+6
+00:00:10,187 --> 00:00:12,618
+On paper, they earn exactly the same.
+
+7
+00:00:12,838 --> 00:00:17,160
+In real life, one of them is about twenty-five thousand dollars ahead.
+
+8
+00:00:17,380 --> 00:00:18,640
+Every single year.
+
+9
+00:00:18,720 --> 00:00:27,084
+Today we'll see where one hundred thousand dollars makes you comfortable, where it disappears, and why the cheapest state may not be the best choice.
+
+10
+00:00:28,004 --> 00:00:29,505
+First, some bad news.
+
+11
+00:00:29,585 --> 00:00:33,053
+Nobody actually takes home one hundred thousand dollars.
+
+12
+00:00:33,273 --> 00:00:37,557
+Imagine you're single, with no kids, and you take the standard deduction.
+
+13
+00:00:37,777 --> 00:00:42,748
+In twenty twenty-six, federal income tax takes about thirteen thousand dollars.
+
+14
+00:00:42,968 --> 00:00:48,134
+Social Security and Medicare take another seven thousand, six hundred and fifty.
+
+15
+00:00:48,354 --> 00:00:51,349
+You're left with about seventy-nine thousand dollars.
+
+16
+00:00:51,569 --> 00:00:56,576
+And that's in a state with no income tax on your salary, like Texas or Florida.
+
+17
+00:00:56,796 --> 00:00:59,908
+In California, the state takes its own share too.
+
+18
+00:01:00,128 --> 00:01:04,388
+So before you buy one coffee, more than twenty thousand dollars is gone.
+
+19
+00:01:05,308 --> 00:01:09,254
+But taxes are only half of the story. The other half is prices.
+
+20
+00:01:09,474 --> 00:01:14,213
+The U.S. government measures this with something called regional price parities.
+
+21
+00:01:14,433 --> 00:01:17,012
+It sounds boring, but the idea is simple.
+
+22
+00:01:17,232 --> 00:01:19,435
+The national average is one hundred.
+
+23
+00:01:19,655 --> 00:01:22,484
+Above one hundred, life is more expensive.
+
+24
+00:01:22,704 --> 00:01:24,426
+Below it, life is cheaper.
+
+25
+00:01:24,646 --> 00:01:27,168
+The latest numbers cover twenty twenty-four.
+
+26
+00:01:27,388 --> 00:01:32,683
+So let's take one hundred thousand dollars, before taxes, and see what it really buys.
+
+27
+00:01:33,603 --> 00:01:35,283
+Let's start with New Jersey.
+
+28
+00:01:35,503 --> 00:01:37,700
+Its score is one oh eight point eight.
+
+29
+00:01:37,920 --> 00:01:41,783
+Your one hundred thousand feels like about ninety-two thousand.
+
+30
+00:01:42,003 --> 00:01:44,787
+You're close to New York City, and you pay for it.
+
+31
+00:01:45,007 --> 00:01:47,471
+Next, Hawaii, at one hundred and ten.
+
+32
+00:01:47,691 --> 00:01:50,799
+Your salary now feels like ninety-one thousand.
+
+33
+00:01:51,019 --> 00:01:55,614
+Hawaii is far from everything, so many goods arrive by ship or by plane.
+
+34
+00:01:55,834 --> 00:01:57,839
+Paradise has a delivery fee.
+
+35
+00:01:58,059 --> 00:02:03,485
+And the most expensive state of all: California, at one hundred and ten point seven.
+
+36
+00:02:03,705 --> 00:02:09,061
+Your one hundred thousand dollars buys what about ninety thousand buys in an average state.
+
+37
+00:02:09,281 --> 00:02:12,063
+You didn't lose your job. You didn't get a pay cut.
+
+38
+00:02:12,283 --> 00:02:13,574
+You just live there.
+
+39
+00:02:14,354 --> 00:02:16,103
+Now let's go the other way.
+
+40
+00:02:16,323 --> 00:02:20,073
+In Oklahoma and Iowa, the score is eighty-seven point eight.
+
+41
+00:02:20,293 --> 00:02:24,196
+Your salary feels like almost one hundred and fourteen thousand.
+
+42
+00:02:24,416 --> 00:02:26,512
+In Mississippi, it's eighty-seven.
+
+43
+00:02:26,732 --> 00:02:29,310
+That's about one hundred and fifteen thousand.
+
+44
+00:02:29,530 --> 00:02:33,973
+And the cheapest state in the country is Arkansas, at eighty-six point nine.
+
+45
+00:02:34,193 --> 00:02:38,947
+Your one hundred thousand feels like just over one hundred and fifteen thousand.
+
+46
+00:02:39,867 --> 00:02:41,375
+So compare the two ends.
+
+47
+00:02:41,595 --> 00:02:43,820
+California: ninety thousand.
+
+48
+00:02:44,040 --> 00:02:46,793
+Arkansas: one hundred and fifteen thousand.
+
+49
+00:02:47,013 --> 00:02:50,942
+Same salary, and a gap of almost twenty-five thousand dollars.
+
+50
+00:02:51,862 --> 00:02:55,284
+But averages hide the biggest difference of all: housing.
+
+51
+00:02:55,504 --> 00:03:01,565
+According to Zillow, a typical home in Hawaii is worth about eight hundred and thirty thousand dollars.
+
+52
+00:03:01,785 --> 00:03:05,036
+In California, seven hundred and sixty thousand.
+
+53
+00:03:05,256 --> 00:03:08,901
+In Mississippi? About one hundred and ninety-five thousand.
+
+54
+00:03:09,121 --> 00:03:10,326
+Think about that.
+
+55
+00:03:10,406 --> 00:03:15,149
+For the price of one typical home in Hawaii, you could buy four in Mississippi.
+
+56
+00:03:15,369 --> 00:03:16,927
+And still have money left.
+
+57
+00:03:17,847 --> 00:03:19,942
+Now let's look at the monthly payment.
+
+58
+00:03:20,162 --> 00:03:26,855
+Say you put twenty percent down, with a thirty-year loan at six and a half percent. That rate is just an example.
+
+59
+00:03:27,075 --> 00:03:31,676
+In California, you'd pay about three thousand, eight hundred dollars a month.
+
+60
+00:03:31,896 --> 00:03:35,079
+That's forty-six percent of your salary, before taxes.
+
+61
+00:03:35,299 --> 00:03:39,331
+In Mississippi, you'd pay about nine hundred and eighty-five dollars.
+
+62
+00:03:39,551 --> 00:03:41,218
+That's only twelve percent.
+
+63
+00:03:41,438 --> 00:03:45,127
+And that doesn't include insurance, property tax, or repairs.
+
+64
+00:03:45,347 --> 00:03:47,526
+In Mississippi, your house is a bill.
+
+65
+00:03:47,746 --> 00:03:50,757
+In California, it can feel like your whole life.
+
+66
+00:03:51,677 --> 00:03:54,485
+So why doesn't everyone just move to Mississippi?
+
+67
+00:03:54,705 --> 00:03:56,088
+Because there's a catch.
+
+68
+00:03:56,988 --> 00:04:00,546
+We assumed your salary stays the same. Often, it doesn't.
+
+69
+00:04:00,766 --> 00:04:04,097
+Expensive states often have more high-paying jobs.
+
+70
+00:04:04,317 --> 00:04:09,037
+Mississippi is cheap, but it also has some of the lowest incomes in the country.
+
+71
+00:04:09,257 --> 00:04:15,275
+If you move, and your pay drops from one hundred thousand to seventy thousand, you didn't win. You lost.
+
+72
+00:04:16,195 --> 00:04:17,714
+Here's the simple math.
+
+73
+00:04:17,934 --> 00:04:24,769
+To match one hundred thousand in California, you need about seventy-eight thousand, five hundred in Arkansas.
+
+74
+00:04:24,989 --> 00:04:26,928
+Earn more than that, and you're ahead.
+
+75
+00:04:27,148 --> 00:04:29,288
+Earn less, and you're better off staying.
+
+76
+00:04:29,508 --> 00:04:31,292
+And money isn't everything.
+
+77
+00:04:31,512 --> 00:04:35,295
+Family, weather, schools, and hospitals don't fit into one number.
+
+78
+00:04:36,215 --> 00:04:37,623
+So who really wins?
+
+79
+00:04:37,703 --> 00:04:42,065
+The person who earns a big-city salary, and pays small-town prices.
+
+80
+00:04:42,285 --> 00:04:47,048
+That could be a remote worker, a freelancer, or someone with a business online.
+
+81
+00:04:47,268 --> 00:04:51,138
+For them, moving can work like a raise, without asking the boss.
+
+82
+00:04:51,358 --> 00:04:54,639
+But check first. Some companies cut your pay when you move.
+
+83
+00:04:55,559 --> 00:04:58,763
+So, is one hundred thousand dollars a lot of money?
+
+84
+00:04:58,983 --> 00:05:01,979
+The honest answer is: it depends on your zip code.
+
+85
+00:05:02,199 --> 00:05:03,859
+Now I want to hear from you.
+
+86
+00:05:04,079 --> 00:05:09,164
+What state do you live in, and does one hundred thousand feel rich, normal, or broke there?
+
+87
+00:05:09,384 --> 00:05:10,720
+Tell me in the comments.
+
+88
+00:05:10,940 --> 00:05:17,522
+And if you want to see what minimum wage looks like in Texas and California, subscribe, because that's next.
