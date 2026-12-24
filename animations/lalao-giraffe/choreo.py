@@ -23,7 +23,7 @@ def swirl(t):
 def fanpiv(t):
     s=t-9.7; wave=math.sin(s*6.2)*ss(10.6,11.2,t)*(1-ss(12.6,13.1,t)); return A([.27-.04*ss(12.4,13.4,t),-1.42,1.95+.10*ss(12.4,13.4,t)])+A([.05*wave,0,0]),wave
 def fan(t):
-    pv,wave=fanpiv(t); op=.08+1.0*ss(9.75,10.35,t)-.08*ss(10.35,10.7,t); a=(U-.5)*2.75*op+.10*wave+.12
+    pv,wave=fanpiv(t); op=.08+1.0*ss(9.75,10.35,t)-.08*ss(10.35,10.7,t); a=((I//4)/(NN//4-1)-.5)*2.75*op+(I%4)*.004+.10*wave+.12
     d=np.c_[np.sin(a),.0*a,np.cos(a)]; tilt=.22*wave; d[:,1]=-np.cos(a)*math.sin(tilt); d=nrm(d); p=pv+d*.50+np.c_[0*U,(U-.5)*-.10,0*U]; n=np.tile(A([0,-1.,-math.sin(tilt)*.8]),(NN,1))
     n=np.tile(n,(1,1)); return p,np.stack([d,np.cross(n,d),n],-1),np.full(NN,.12)
 def mix(a,b,w,arc=0):
