@@ -17,6 +17,13 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | 01 | [What $100,000 Is Really Worth in America](videos/01-100k-in-america/PUBLISH.md) + 3 Shorts | Rendered; check the figures against their sources before publishing |
 | 02 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
 
+## Shorts with Volt
+| # | Title | Status |
+|---|---|---|
+| 01 | [How Tall Is $1 Billion?](shorts/01-how-tall-is-a-billion/PUBLISH.md) | Rendered |
+
+Build: `bash shorts/01-how-tall-is-a-billion/build.sh`
+
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
 - `tts.py`, `stts.py`: narration audio and timing (main video, Shorts)
