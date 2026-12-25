@@ -24,3 +24,6 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 - `draw.js`, `shorts.js`: animation; `render.js`: frames to video; `sheet.js`: preview sheets
 - `check_speech.py`: transcribes a WAV to check the narration
 - `PUBLISH.md`: titles, description, sources
+
+## Animations
+- `animations/lalao-giraffe/`: Lalao, our own giraffe character, does a note trick on the Avenue of the Baobabs in Madagascar (14 s, vertical 1080x1920). Built in Blender from code; run `bash animations/lalao-giraffe/build.sh` (needs Python 3.13). The banknotes, music and sounds are original.
