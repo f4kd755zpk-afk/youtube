@@ -15,7 +15,8 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | # | Title | Status |
 |---|---|---|
 | 01 | [What $100,000 Is Really Worth in America](videos/01-100k-in-america/PUBLISH.md) + 3 Shorts | Rendered; check the figures against their sources before publishing |
-| 02 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
+| 02 | [How the Richest People in History Got Rich](videos/02-richest-people/PUBLISH.md), with Volt | Rendered |
+| 03 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
 
 ## Shorts with Volt
 | # | Title | Status |
@@ -23,6 +24,8 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | 01 | [How Tall Is $1 Billion?](shorts/01-how-tall-is-a-billion/PUBLISH.md) | Rendered |
 
 Build: `bash shorts/01-how-tall-is-a-billion/build.sh`
+
+`brand/volt/rig.js` draws Volt and all the other characters.
 
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
