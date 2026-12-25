@@ -16,7 +16,8 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 |---|---|---|
 | 01 | [What $100,000 Is Really Worth in America](videos/01-100k-in-america/PUBLISH.md) + 3 Shorts | Rendered; check the figures against their sources before publishing |
 | 02 | [How the Richest People in History Got Rich](videos/02-richest-people/PUBLISH.md), with Volt | Rendered |
-| 03 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
+| 03 | [What's at the Bottom of the Ocean?](videos/03-bottom-of-the-ocean/PUBLISH.md), with Volt | Rendered |
+| 04 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
 
 ## Shorts with Volt
 | # | Title | Status |
