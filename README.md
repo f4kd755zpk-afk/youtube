@@ -22,8 +22,9 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | # | Title | Status |
 |---|---|---|
 | 01 | [How Tall Is $1 Billion?](shorts/01-how-tall-is-a-billion/PUBLISH.md) | Rendered |
+| 02 | [Mansa Musa, Madam Walker, Vanderbilt](shorts/02-richest-people/PUBLISH.md) (3 Shorts from video 02) | Rendered |
 
-Build: `bash shorts/01-how-tall-is-a-billion/build.sh`
+Build: `bash shorts/<folder>/build.sh`
 
 `brand/volt/rig.js` draws Volt and all the other characters.
 

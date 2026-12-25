@@ -40,7 +40,8 @@ The figures were checked in search results; the original pages were not opened.
 | Homestead, 1892: people died | https://www.history.com/articles/homestead-strike | Death counts differ, so no number is given |
 | Madam C.J. Walker: orphaned at 7, laundress in St. Louis, as little as $1 a day | https://www.womenshistory.org/education-resources/biographies/madam-cj-walker | |
 | Vanderbilt: $100 loan, about $100 million in 1877, almost doubled by William | https://en.wikipedia.org/wiki/Vanderbilt_family | The ferry year, 1810, was not found in the search and is presented as "around" |
+| Biltmore has 250 rooms | https://www.biltmore.com/our-story/estate-history/ | |
 | 1973 reunion: 120 people, no millionaires | popular history sites | The video says "the story goes" |
 | Elon Musk: around $900 billion | https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026 | Changes daily: check before publishing |
 
-Not found in the search, from general knowledge: Rockefeller's weeks of job hunting and his notebook, Carnegie learning businessmen's faces, 250 rooms at Biltmore, Walker's agents earning more than laundresses.
+Not found in the search, from general knowledge: Rockefeller's weeks of job hunting and his notebook, Carnegie learning businessmen's faces, Walker's agents earning more than laundresses.
