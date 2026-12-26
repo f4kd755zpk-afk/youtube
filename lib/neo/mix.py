@@ -1,9 +1,10 @@
 # Shared score and mixdown: lyre over trap, ducked under the voice. See videos/04-heron-short/audio.py for use.
-import json,numpy as np,soundfile as sf
+import json,os,numpy as np,soundfile as sf
 from synth import *
+DIR='build/ky' if os.environ.get('NEO_LANG')=='ky' else 'build'
 class Mix:
     def __init__(s,root=62,bpm=140):
-        s.D=json.load(open('build/cues.json'));s.S={q['id']:q for q in s.D['scenes']};s.ids=list(s.S);s.T=s.D['total'];s.n=int(s.T*SR)
+        s.D=json.load(open(DIR+'/cues.json'));s.S={q['id']:q for q in s.D['scenes']};s.ids=list(s.S);s.T=s.D['total'];s.n=int(s.T*SR)
         s.fx=np.zeros(s.n+SR*4);s.root=root;s.st=60/bpm/2
     def cut(s,k): return s.S[k]['cut']
     def C(s,k,i): return s.S[k]['ch'][i][0]
@@ -29,8 +30,8 @@ class Mix:
             q+=1
         s.m=m[:s.n]
     def save(s,mdb=-15,md=.55,fd=.76):
-        v,sr=sf.read('build/voice.wav');n=s.n;v=np.interp(np.arange(n)/SR,np.arange(len(v))/sr,v,right=0)
+        v,sr=sf.read(DIR+'/voice.wav');n=s.n;v=np.interp(np.arange(n)/SR,np.arange(len(v))/sr,v,right=0)
         env=np.interp(np.arange(n)/SR,*zip(*sum([[(q['s']-.12,0),(q['s'],1),(q['e'],1),(q['e']+.2,0)] for q in s.D['scenes']],[])))
         m=s.m*rms(v[abs(v)>.02])*10**(mdb/20)/rms(s.m)*(1-md*env);fx=s.fx[:n]*(1-fd*env);fade=np.minimum(1,(s.T-np.arange(n)/SR)/.5)
         y=(v+(m+fx*.5)*fade)*.62;k=.6;y=np.where(abs(y)>k,np.sign(y)*(k+(.96-k)*np.tanh((abs(y)-k)/(.96-k))),y)
-        sf.write('build/mix.wav',y,SR);print('limited share',float(np.mean(abs(y)>k)))
+        sf.write(DIR+'/mix.wav',y,SR);print('limited share',float(np.mean(abs(y)>k)))
