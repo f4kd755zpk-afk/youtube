@@ -18,6 +18,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | 02 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
 | – | Antikythera mechanism Short (`videos/02-antikythera-short`) | Draft: scenes and script, no audio mix yet |
 | – | [Archimedes Short](videos/03-archimedes-short/PUBLISH.md) | Rendered: `bash lib/neo/build.sh videos/03-archimedes-short archimedes-slang` |
+| – | [Heron Short](videos/04-heron-short/PUBLISH.md) | Rendered: `bash lib/neo/build.sh "$PWD/videos/04-heron-short" heron`; confirm the listed facts before publishing |
 
 `lib/neo`: neo-expressionist painting style (brushes, robot, player, narration, synth) shared by the hand-painted Shorts.
 
