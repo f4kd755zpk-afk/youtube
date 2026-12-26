@@ -27,3 +27,10 @@ def march(d=.12): x=X(d);return noise(d,18)*np.exp(-x*35)
 def fire(d): x=X(d);n=noise(d,30)*.25;q=np.zeros(len(x));[add(q,R.uniform(0,d-.02),noise(.012,2)*np.exp(-X(.012)*300),R.uniform(.2,1)) for _ in range(int(d*16))];return (n+q*.6)*np.minimum(1,x/.3)*np.minimum(1,(d-x)/.4)
 def sea(d): x=X(d);return noise(d,24)*(.5+.4*np.sin(x*2.1))*np.minimum(1,x/.2)*np.minimum(1,(d-x)/.4)*.4
 rms=lambda x:np.sqrt(np.mean(x**2)+1e-12)
+def b808(n,d=.8): x=X(d);f=hz(n);y=np.sin(2*pi*(f*x+f*1.5*(1-np.exp(-x*40))/40));return np.tanh(y*2.2)*np.exp(-x*2.6)*np.minimum(1,(d-x)/.05)
+def clap(): x=X(.22);n=noise(.22,2)-noise(.22,12)*.4;return n*(np.exp(-x*22)+.7*np.exp(-abs(x-.012)*300)+.6*np.exp(-abs(x-.024)*300))*.5
+def hat(d=.045): x=X(d);n=R.standard_normal(len(x));return np.diff(n,prepend=0)*np.exp(-x*85)*.35
+def rip(): # record scratch
+    x=X(.42);f=700*np.abs(np.sin(x*17))+120;p=np.cumsum(f)/SR;return (np.sin(2*pi*p)*.6+noise(.42,4)*.5)*np.sin(pi*x/.42)**.5*.6
+def horn(d=.5): x=X(d);v=sum((np.mod(f*x*(1+.01*np.sin(x*40)),1)*2-1) for f in(466,587,698));return smooth(v,5)/3*np.minimum(1,x/.01)*np.minimum(1,(d-x)/.08)
+def crowd(d=1.6): x=X(d);return sum(noise(d,k)*np.sin(x*q+k)**2 for k,q in((9,7),(14,5),(22,9)))*np.sin(pi*x/d)*.35
