@@ -25,6 +25,8 @@ bash videos/09-volt-do-not-open/build.sh
 bash videos/09-volt-do-not-open/build.sh short
 bash videos/10-volt-internet/build.sh
 bash videos/10-volt-internet/build.sh short
+bash videos/11-volt-crawler/build.sh
+bash videos/11-volt-crawler/build.sh short
 ```
 Finished videos go to `out/`. Videos, models and installed packages are not stored in git.
 
@@ -42,6 +44,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | VOLT S2E1 | [VOLT, Season 2, Episode 1: Laptop](videos/08-volt-laptop/PUBLISH.md) + vertical Shorts version | Rendered |
 | VOLT S2E2 | [VOLT, Season 2, Episode 2: Do Not Open](videos/09-volt-do-not-open/PUBLISH.md) + vertical Shorts version | Rendered |
 | VOLT S2E3 | [VOLT, Season 2, Episode 3: Internet](videos/10-volt-internet/PUBLISH.md) + vertical Shorts version | Rendered |
+| VOLT S2E4 | [VOLT, Season 2, Episode 4: The Crawler](videos/11-volt-crawler/PUBLISH.md) + vertical Shorts version | Rendered |
 
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
