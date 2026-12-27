@@ -36,7 +36,7 @@ function makeHero(T,o){
  return{hero,draw}}
 // Bit: x,y = bottom centre. mood: open, evil, wide, sad, happy, closed, x
 function bit(c,t,x,y,s,mood,o={}){const fr=Math.floor(t*10),j=(rnd(fr)-.5)*s*.09*(1-(o.good||0)),q=o.sq||1,g=o.good||0;c.save();c.translate(x,y);c.scale(1+(1-q)*.7,q);const w=s,h=s*.5;
- c.fillStyle=PINK;c.fillRect(-h-s*.07+j,-w,w,w);c.fillStyle=g?mix([34,230,255],[255,255,255],g):CYAN;c.fillRect(-h+s*.07,-w+j,w,w);if(g){c.shadowColor='#7df3ff';c.shadowBlur=40*g}c.fillStyle=mix([11,7,20],[60,214,240],g);c.fillRect(-h,-w,w,w);c.shadowBlur=0;
+ c.fillStyle=PINK;c.fillRect(-h-s*.07+j,-w,w,w);c.fillStyle=g?mix([34,230,255],[255,255,255],g):CYAN;c.fillRect(-h+s*.07,-w+j,w,w);if(g){c.shadowColor=o.skin?'#ff7ab8':'#7df3ff';c.shadowBlur=40*g}c.fillStyle=mix([11,7,20],o.skin||[60,214,240],g);c.fillRect(-h,-w,w,w);c.shadowBlur=0;
  const ec=g>.5?'#0b2030':'#fff',L=(o.look||0)*s*.08,ey=-s*.62,ew=s*.2;c.fillStyle=c.strokeStyle=ec;c.lineWidth=s*.08;c.lineCap='round';
  for(const d of[-1,1]){const ex=L+d*s*.21;if(mood==='closed'||mood==='happy'){c.beginPath();mood==='happy'?c.arc(ex,ey+s*.06,s*.1,Math.PI,0):c.arc(ex,ey,s*.09,.1,Math.PI-.1);c.stroke()}else if(mood==='x'){c.beginPath();c.moveTo(ex-ew/2,ey-ew/2);c.lineTo(ex+ew/2,ey+ew/2);c.moveTo(ex+ew/2,ey-ew/2);c.lineTo(ex-ew/2,ey+ew/2);c.stroke()}
   else{const a=mood==='evil'?.5:0,b=mood==='sad'?.5:0,H=mood==='wide'||mood==='sad'?1.7:1.35;c.beginPath();c.moveTo(ex-ew/2,ey-ew*H/2+ew*(d>0?a:0)*1+ew*(d<0?b:0));c.lineTo(ex+ew/2,ey-ew*H/2+ew*(d<0?a:0)+ew*(d>0?b:0));c.lineTo(ex+ew/2,ey+ew*H/2);c.lineTo(ex-ew/2,ey+ew*H/2);c.fill()}}
