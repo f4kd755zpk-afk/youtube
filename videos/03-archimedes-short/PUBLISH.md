@@ -16,3 +16,5 @@
 - "He's still there": a metaphor; the Archimedes screw is still used in pumps.
 
 Links: https://math.nyu.edu/Archimedes/Siege/Plutarch.html · https://math.nyu.edu/Archimedes/Tomb/Cicero.html · https://math.nyu.edu/Archimedes/Mirrors/legend/legend.html · https://www.archimedespalimpsest.org/about/history/
+
+**16:9 version for YouTube:** `bash lib/neo/wide.sh "$PWD/videos/03-archimedes-short" archimedes-wide` (after the vertical build). Upload texts, thumbnail and subtitles are in `youtube/`.

@@ -25,3 +25,5 @@ Uncertain in itself:
 - Temple doors, theater and cart are described in his books; whether each was built is not known.
 
 Links: https://areeweb.polito.it/strutture/cemed/SUST_didattica.bk/2003/2003_Storia%20della%20tecnologia/WEB%20Materials%20&%20Sources/Steam_Library/hero/section40.html · https://mathshistory.st-andrews.ac.uk/DSB/Heron.pdf · https://www.smith.edu/bigbad/historyscitech/museum/ancient_inventions/hsc19b.htm · https://en.wikipedia.org/wiki/Hero_of_Alexandria · https://www.gutenberg.org/ebooks/77400 · https://mathshistory.st-andrews.ac.uk/SH/heron_sh.pdf · https://kotsanas.com/exhibits/pneumatic-automata/the-hydraulic-automaton-of-the-chirping-birds/ · https://www.encyclopedia.com/people/science-and-technology/mathematics-biographies/hero-alexandria · https://acoup.blog/2022/08/26/collections-why-no-roman-industrial-revolution/
+
+**16:9 version for YouTube:** `bash lib/neo/wide.sh "$PWD/videos/04-heron-short" heron-wide` (after the vertical build). Upload texts, thumbnail and subtitles are in `youtube/`.
