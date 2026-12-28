@@ -20,3 +20,5 @@ Simplified or uncertain:
 - The bored party, "nepo baby" and "1 screw left" are jokes.
 
 Links: https://en.wikipedia.org/wiki/Al-Jazari · https://en.wikipedia.org/wiki/Elephant_clock · https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics · https://muslimheritage.com/al-jazaris-castle-water-clock/ · https://www.clevelandart.org/print/art/1945.383.a · https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/al-jazari-badi-al-zaman-abu-l-izz-ismail-ibn-al-razzaz · https://historyofinformation.com/detail.php?entryid=280
+
+**16:9 versions for YouTube:** `[NEO_LANG=ky] bash lib/neo/wide.sh "$PWD/videos/05-al-jazari-short" al-jazari-en-wide` (after the vertical build). Upload texts, thumbnails and subtitles are in `youtube/`.
