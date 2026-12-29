@@ -1,0 +1,392 @@
+[
+[
+"hook",
+[
+[
+0,
+"",
+"This is Bob. And Bob is about to eat a pizza."
+],
+[
+0,
+"",
+"What he doesn't know is, there's someone on it."
+],
+[
+0,
+"",
+"Today, Volt is as small as one of your blood cells. About ten of him would fit across a single hair."
+],
+[
+0,
+"",
+"He'll fall into acid that can eat metal. He'll ride through a beating heart. And he'll try to sneak into the brain."
+],
+[
+0,
+"",
+"But Bob's body has an army. And it thinks Volt is the enemy."
+],
+[
+0.2,
+"",
+"Three. Two. One. Bite."
+]
+]
+],
+[
+"mouth",
+[
+[
+0.9,
+"MOUTH",
+"Okay. He's in the mouth. And he's not alone."
+],
+[
+0,
+"MOUTH",
+"There are about as many bacteria in your body as there are cells of you. So you're only about half you."
+],
+[
+0,
+"MOUTH",
+"Then comes the flood. You make up to six cups of spit every day. And you swallow it."
+],
+[
+0.2,
+"THROAT",
+"Gulp. Down he goes."
+],
+[
+0,
+"THROAT",
+"But he's not really falling. Muscles are squeezing him down. That's why you can swallow even upside down."
+]
+]
+],
+[
+"stomach",
+[
+[
+0.4,
+"STOMACH",
+"About ten seconds later, he hits the stomach."
+],
+[
+0,
+"STOMACH",
+"This is acid. It's so strong, it can eat away at a razor blade."
+],
+[
+0,
+"STOMACH",
+"If Volt stays here too long, he's soup."
+],
+[
+0,
+"STOMACH",
+"So why doesn't it eat Bob? Because the inside of his stomach is covered in slime."
+],
+[
+0,
+"STOMACH",
+"And it still gets damaged. So it builds itself a new lining, every few days."
+],
+[
+0,
+"STOMACH",
+"The stomach lining you had last week? It's already gone."
+],
+[
+0.2,
+"STOMACH",
+"And Volt finds the exit, just in time."
+]
+]
+],
+[
+"gut",
+[
+[
+0.4,
+"SMALL INTESTINE",
+"Next, the small intestine. This is where pizza turns into Bob."
+],
+[
+0,
+"SMALL INTESTINE",
+"It's folded so much that if you spread your whole gut out flat, it would cover half a badminton court."
+],
+[
+0,
+"SMALL INTESTINE",
+"And it can kind of think. Your gut has more nerve cells than your spinal cord."
+],
+[
+0,
+"SMALL INTESTINE",
+"That's why people call it the second brain."
+],
+[
+0.2,
+"SMALL INTESTINE",
+"Then Volt finds a tiny gap in the wall. And he slips into the blood."
+]
+]
+],
+[
+"blood",
+[
+[
+0.5,
+"BLOOD",
+"Now he's in the fast lane. One trip around the whole body takes about a minute."
+],
+[
+0,
+"BLOOD",
+"These red things carry your oxygen. And they only live for about four months."
+],
+[
+0,
+"BLOOD",
+"Then your body takes them apart. And what's left makes your pee yellow. And your poop brown."
+],
+[
+0.2,
+"BLOOD",
+"Yep. That color is old blood."
+],
+[
+0,
+"BLOOD",
+"But don't worry. Your body makes almost four million new cells every second."
+],
+[
+0,
+"BLOOD",
+"Since this video started, you've made more than four hundred million."
+],
+[
+0,
+"BLOOD",
+"And in about three months, it makes as many new cells as you have in your whole body."
+]
+]
+],
+[
+"heart",
+[
+[
+1.2,
+"HEART",
+"Hear that? That's the heart."
+],
+[
+0,
+"HEART",
+"It beats about a hundred thousand times a day. And it never gets a day off."
+],
+[
+0,
+"HEART",
+"It even makes its own electricity. A tiny spark, for every single beat."
+],
+[
+0,
+"HEART",
+"So Volt feels right at home."
+],
+[
+0.2,
+"LUNGS",
+"First, it shoots him into the lungs. Hundreds of millions of tiny balloons, full of air."
+],
+[
+0,
+"HEART",
+"He grabs some oxygen, and goes right back to the heart. And then, boom. Full power."
+]
+]
+],
+[
+"army",
+[
+[
+0.8,
+"BLOOD",
+"But now, someone has noticed him."
+],
+[
+0,
+"BLOOD",
+"This is a white blood cell. Its job is to find things that don't belong here. And eat them."
+],
+[
+0,
+"BLOOD",
+"Your body makes about a hundred billion of these, every day."
+],
+[
+0,
+"BLOOD",
+"This fight goes on inside you all the time. You just don't feel it."
+],
+[
+0,
+"BLOOD",
+"Volt runs. But they don't give up. They can even squeeze through walls."
+],
+[
+0,
+"BLOOD",
+"And some of them throw a net. It's made of their own DNA."
+],
+[
+0,
+"TINY VESSEL",
+"So he hides in the smallest blood vessels. They're so narrow, the cells have to squeeze through one by one."
+],
+[
+0.2,
+"TINY VESSEL",
+"He made it. And look where he is."
+]
+]
+],
+[
+"brain",
+[
+[
+0.5,
+"BRAIN",
+"The brain. But there's a problem. It has a bouncer."
+],
+[
+0,
+"BRAIN",
+"The walls here are packed so tight that almost nothing gets in. Not even most medicines."
+],
+[
+0,
+"BRAIN",
+"But oxygen can. So Volt hides behind some, and sneaks in."
+],
+[
+0.3,
+"BRAIN",
+"Eighty-six billion brain cells. And they never stop talking."
+],
+[
+0,
+"BRAIN",
+"The fastest nerve messages go more than two hundred and fifty miles an hour. That's race car speed."
+],
+[
+0,
+"BRAIN",
+"And the whole brain runs on about twenty watts. A laptop charger uses more than that."
+],
+[
+0,
+"BRAIN",
+"But here's the weird part. The brain itself can't feel pain. Doctors can operate on it while you're awake."
+],
+[
+0,
+"BRAIN",
+"So Volt can poke it all he wants. Bob won't feel a thing."
+]
+]
+],
+[
+"dna",
+[
+[
+0.4,
+"INSIDE A CELL",
+"Volt looks inside one cell. And he finds a thread."
+],
+[
+0,
+"INSIDE A CELL",
+"It's DNA. There's about six feet of it, packed into almost every cell."
+],
+[
+0,
+"INSIDE A CELL",
+"Put all of yours together, and it could reach the Sun and come back. Dozens of times."
+],
+[
+0.2,
+"INSIDE A CELL",
+"And the iron in your blood? It was made in a giant star, that blew up billions of years ago."
+],
+[
+0,
+"INSIDE A CELL",
+"So there's a piece of a dead star inside you. Right now."
+],
+[
+0,
+"INSIDE A CELL",
+"And most of your hydrogen is even older. More than thirteen billion years. It's almost as old as the universe."
+]
+]
+],
+[
+"out",
+[
+[
+0.5,
+"BRAIN",
+"But the army is back. Time to get out."
+],
+[
+0,
+"BEHIND THE EYE",
+"And Bob is watching a sad movie."
+],
+[
+0,
+"BOB'S FACE",
+"So Volt rides out on a tear. He's free!"
+],
+[
+0.3,
+"BOB'S FACE",
+"Except, he's on Bob's face. And something is moving."
+],
+[
+0,
+"BOB'S FACE",
+"Face mites. They live in your skin. They come out at night. And almost every adult has them."
+],
+[
+0,
+"BOB'S FACE",
+"And while Bob sleeps, they crawl around on his face, looking for a date."
+],
+[
+0.4,
+"",
+"Yes. You too."
+],
+[
+0.3,
+"",
+"So, what was the grossest part? Tell me in the comments."
+],
+[
+0,
+"",
+"And choose Volt's next trip. Into Jupiter? Or back in time, to the dinosaurs?"
+],
+[
+0,
+"",
+"Subscribe. Your blood cells would want you to."
+]
+]
+]
+]

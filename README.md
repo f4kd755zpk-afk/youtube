@@ -20,7 +20,8 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | 04 | [What Happens If You Fall Into a Black Hole?](videos/04-black-hole/PUBLISH.md), with Volt | Rendered |
 | 05 | [What Happens If You Fall Into the Sun?](videos/05-into-the-sun/PUBLISH.md), with Volt | Rendered |
 | 06 | [What Happens If You Fall Through the Earth?](videos/06-center-of-the-earth/PUBLISH.md), with Volt | Rendered |
-| 07 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
+| 07 | [What Happens If You Get Swallowed by a Human?](videos/07-inside-the-body/PUBLISH.md), with Volt | Rendered |
+| 08 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
 
 ## Shorts with Volt
 | # | Title | Status |
