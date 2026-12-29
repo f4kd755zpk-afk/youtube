@@ -11,6 +11,11 @@ else:
     from kokoro_onnx import Kokoro
     k=Kokoro("../../models/kokoro-v1.0.onnx","../../models/voices-v1.0.bin");SR=24000
     say=lambda x:k.create(x,voice=VO,speed=SP,lang="en-us")[0]
+# "_say"/"_say_ky" in gaps.json: spelling for the voice only, e.g. foreign names
+SAY=GAP.get("_say_ky" if KY else "_say",{});say0=say
+def say(x):
+    for a,b in SAY.items(): x=x.replace(a,b)
+    return say0(x)
 t=.2;o=[np.zeros(int(t*SR))];S=[]
 for sid,ch in json.load(open("script.ky.json" if KY else "script.json")):
     sents=[[]]
@@ -19,7 +24,8 @@ for sid,ch in json.load(open("script.ky.json" if KY else "script.json")):
         if c[0][-1] in ".?!:": sents.append([])
     s0=t;C=[];sents=[s for s in sents if s]
     for q,s in enumerate(sents):
-        a=say(" ".join(c[0] for c in s))
+        x=" ".join(c[0] for c in s)
+        a=say(x)
         z=np.where(abs(a)>.01)[0];a=a[max(0,z[0]-400):z[-1]+1500].copy();a[:300]*=np.linspace(0,1,300);a[-1200:]*=np.linspace(1,0,1200)
         d=len(a)/SR;w=np.cumsum([0]+[len(c[0])+2 for c in s])/sum(len(c[0])+2 for c in s)
         e=np.convolve(abs(a),np.ones(1200)/1200,"same");b=[0.]

@@ -17,10 +17,11 @@ def job(z):
     t,sd=z;a=v.say(t,PACE,sd);s=rec.create_stream();z=np.zeros(v.SR//2,'float32');s.accept_waveform(v.SR,np.concatenate([z,a,z]));rec.decode_stream(s);return t,sd,cer(norm(t),norm(s.result.text)),s.result.text
 PACE=json.load(open('gaps.json')).get('_pace_ky',.9)
 if __name__=='__main__':
-    T=[]
+    T=[];G=json.load(open('gaps.json')).get('_say_ky',{})
     for _,ch in json.load(open('script.ky.json')):
         c=[]
         for x,_ in ch:
+            for p,q in G.items(): x=x.replace(p,q)
             c.append(x)
             if x[-1] in '.?!:': T.append(' '.join(c));c=[]
         if c: T.append(' '.join(c))

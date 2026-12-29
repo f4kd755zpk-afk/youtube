@@ -20,6 +20,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | – | [Archimedes Short](videos/03-archimedes-short/PUBLISH.md) | Rendered: `bash lib/neo/build.sh videos/03-archimedes-short archimedes-slang` |
 | – | [Heron Short](videos/04-heron-short/PUBLISH.md) | Rendered: `bash lib/neo/build.sh "$PWD/videos/04-heron-short" heron` |
 | – | [Al-Jazari Short, English and Kyrgyz](videos/05-al-jazari-short/PUBLISH.md) | Rendered: `bash lib/neo/build.sh "$PWD/videos/05-al-jazari-short" al-jazari-en`, or `NEO_LANG=ky` in front after `./setup-ky.sh`; the Kyrgyz voice is non-commercial |
+| – | [Zhang Heng Short, English and Kyrgyz](videos/06-zhang-heng-short/PUBLISH.md) | Rendered: `bash lib/neo/build.sh "$PWD/videos/06-zhang-heng-short" zhang-heng-en`, then `lib/neo/wide.sh` for 16:9, or `NEO_LANG=ky` in front; the Kyrgyz voice is non-commercial |
 
 `lib/neo`: neo-expressionist painting style (brushes, robot, player, narration, synth) shared by the hand-painted Shorts.
 
