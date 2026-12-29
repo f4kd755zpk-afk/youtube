@@ -28,6 +28,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | 02 | [Mansa Musa, Madam Walker, Vanderbilt](shorts/02-richest-people/PUBLISH.md) (3 Shorts from video 02) | Rendered |
 | 03 | [Dragonfish, Titanic, plastic bag](shorts/03-bottom-of-the-ocean/PUBLISH.md) (3 Shorts from video 03) | Rendered |
 | 04 | [1 minute = 1 year, 13 seconds, Earth as a marble](shorts/04-black-hole/PUBLISH.md) (3 Shorts from video 04) | Rendered |
+| 05 | [The Sun disappears, body vs Sun, 100,000-year-old light](shorts/05-into-the-sun/PUBLISH.md) (3 Shorts from video 05) | Rendered |
 
 Build: `bash shorts/<folder>/build.sh`
 
