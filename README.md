@@ -19,7 +19,8 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | 03 | [What's at the Bottom of the Ocean?](videos/03-bottom-of-the-ocean/PUBLISH.md), with Volt | Rendered |
 | 04 | [What Happens If You Fall Into a Black Hole?](videos/04-black-hole/PUBLISH.md), with Volt | Rendered |
 | 05 | [What Happens If You Fall Into the Sun?](videos/05-into-the-sun/PUBLISH.md), with Volt | Rendered |
-| 06 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
+| 06 | [What Happens If You Fall Through the Earth?](videos/06-center-of-the-earth/PUBLISH.md), with Volt | Rendered |
+| 07 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
 
 ## Shorts with Volt
 | # | Title | Status |

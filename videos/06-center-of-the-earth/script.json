@@ -1,0 +1,362 @@
+[
+[
+"hook",
+[
+[
+0,
+"",
+"This hole goes all the way through the Earth."
+],
+[
+0,
+"",
+"And today, Volt is jumping in."
+],
+[
+0,
+"",
+"On the way down, he'll find a hidden ocean, more gold than you can imagine, and a ball of metal as hot as the surface of the Sun."
+],
+[
+0,
+"",
+"Thirty-eight minutes later, he should pop out on the other side."
+],
+[
+0,
+"",
+"But there's one thing nobody told him."
+],
+[
+0.2,
+"",
+"Three. Two. One. Jump."
+]
+]
+],
+[
+"rules",
+[
+[
+1.0,
+"",
+"Okay, first, the rules. Nobody can really dig this hole. So this one is magic. No heat, and no air."
+],
+[
+0,
+"",
+"Why no air? Because air would slow him down, and he'd get stuck in the middle. Forever."
+],
+[
+0,
+"",
+"And no, you wouldn't come out in China. If you dig straight down from the United States, you end up in the Indian Ocean."
+],
+[
+0,
+"",
+"The hole also has to go from pole to pole. Anywhere else, the Earth spins, and you'd smash into the wall."
+]
+]
+],
+[
+"crust",
+[
+[
+0.4,
+"0.8",
+"Sixteen seconds in. Almost a mile down. And even here, something is alive. A tiny worm."
+],
+[
+0,
+"2.5",
+"Twenty-nine seconds. This is as deep as the deepest mine in the world."
+],
+[
+0,
+"2.5",
+"The rock there is so hot that they pump in ice, just to keep the workers cool."
+],
+[
+0.2,
+"7.6",
+"Fifty seconds. This is the deepest hole that humans have ever made."
+],
+[
+0,
+"7.6",
+"The Soviet Union drilled it. And it's only nine inches wide."
+],
+[
+0,
+"7.6",
+"They had to stop, because the rock got so hot that it started to act like plastic."
+],
+[
+0,
+"7.6",
+"It took them about twenty years. It took Volt fifty seconds."
+],
+[
+0.2,
+"7.6",
+"And if the Earth was an apple? They barely scratched the skin."
+]
+]
+],
+[
+"mantle",
+[
+[
+0.5,
+"100",
+"A hundred miles down. This is where diamonds are born."
+],
+[
+0,
+"100",
+"Old volcanoes carried them up. So that ring on your finger? It came from down here."
+],
+[
+0,
+"200",
+"Now, you probably think it's all lava down here. It's not. It's solid rock."
+],
+[
+0,
+"200",
+"But it moves. About as fast as your fingernails grow."
+],
+[
+0.3,
+"300",
+"Three hundred miles down, there's a hidden ocean."
+],
+[
+0,
+"300",
+"But you can't swim in it. The water is locked inside the rock. And there could be as much of it as in all the oceans on Earth."
+],
+[
+0,
+"300",
+"We know because of one little diamond from Brazil. It had a tiny piece of that wet rock inside."
+],
+[
+0,
+"300",
+"And Volt? He's already falling at almost seven thousand miles an hour."
+]
+]
+],
+[
+"blobs",
+[
+[
+0.6,
+"1,500",
+"Now it gets strange. Down here, there are two giant blobs."
+],
+[
+0,
+"1,500",
+"One is under Africa. One is under the Pacific. They're as big as continents, and about a hundred times taller than Mount Everest."
+],
+[
+0,
+"1,500",
+"And nobody knows for sure what they are."
+],
+[
+0.2,
+"1,500",
+"One idea? They're pieces of another planet, that crashed into the Earth four and a half billion years ago."
+],
+[
+0,
+"1,600",
+"The same crash that probably made the Moon. So a piece of another world may be sitting right under Africa."
+]
+]
+],
+[
+"metal",
+[
+[
+0.5,
+"1,800",
+"Let's check his weight. You'd think he gets lighter on the way down. But no. He's heavier."
+],
+[
+0,
+"1,800",
+"That's because he's getting closer to the core, and the core is super heavy."
+],
+[
+0.3,
+"1,800",
+"Then the rock just ends. And he falls into an ocean of liquid metal."
+],
+[
+0,
+"2,300",
+"It's about fourteen hundred miles deep. And without it, we'd be in trouble."
+],
+[
+0,
+"2,300",
+"This moving metal makes the Earth's magnetic field. That's our shield against the Sun."
+],
+[
+0,
+"2,800",
+"And here's the gold. Most of the Earth's gold sank down to the core. By one estimate, it could cover the whole planet, up to your knees."
+],
+[
+0,
+"2,800",
+"Sorry. Nobody can get it."
+]
+]
+],
+[
+"center",
+[
+[
+0.4,
+"3,200",
+"Next, the inner core. A solid ball of metal, about two thirds as wide as the Moon."
+],
+[
+0,
+"3,200",
+"It's as hot as the surface of the Sun. So why doesn't it melt?"
+],
+[
+0,
+"3,500",
+"Because the whole planet is squeezing it. The pressure is more than three million times what you feel right now."
+],
+[
+0.2,
+"3,800",
+"But look at his weight. Forty pounds. Ten. One."
+],
+[
+0.6,
+"3,959",
+"Zero. This is the center of the Earth."
+],
+[
+0,
+"3,959",
+"The whole planet is pulling on him from every side at once. So it all cancels out, and he weighs nothing."
+],
+[
+0.3,
+"3,959",
+"And from here, every direction is up."
+],
+[
+0,
+"3,959",
+"So does he stop? No. He's going twenty-two thousand miles an hour."
+],
+[
+0,
+"3,959",
+"That's faster than the Space Station."
+]
+]
+],
+[
+"up",
+[
+[
+0.4,
+"2,000",
+"Now he's falling up. And every mile slows him down."
+],
+[
+0,
+"500",
+"Thirty-eight minutes after the jump, he can see the light. The South Pole!"
+],
+[
+0.2,
+"1.8",
+"But remember the thing nobody told him? The North Pole is at sea level. The South Pole is on top of almost two miles of ice."
+],
+[
+0.2,
+"1.8",
+"So he runs out of speed, just short of the top."
+],
+[
+1.0,
+"100",
+"And he falls all the way back."
+],
+[
+0.2,
+"0",
+"Thirty-eight more minutes, and he's back at the North Pole. For one tiny moment, he stops in the air."
+],
+[
+0,
+"0",
+"If he misses it, he'll fall back and forth forever."
+],
+[
+0.6,
+"0",
+"So he grabs the edge. And he's out."
+]
+]
+],
+[
+"out",
+[
+[
+0.6,
+"",
+"Now, the craziest part. We've sent a machine sixteen billion miles into space."
+],
+[
+0,
+"",
+"But under our own feet, we've only made it seven and a half miles."
+],
+[
+0,
+"",
+"Almost everything we know about the rest, we learned by listening to earthquakes."
+],
+[
+0,
+"",
+"Every big one sends waves through the whole planet, and they bend when they hit something new."
+],
+[
+0.2,
+"",
+"And right now, that ball of metal is under you. Closer to New York than Hawaii is."
+],
+[
+0,
+"",
+"So, would you jump in? Tell me in the comments."
+],
+[
+0,
+"",
+"And choose Volt's next trip. Into Jupiter? Or inside the human body?"
+],
+[
+0,
+"",
+"Subscribe, before Volt falls back in."
+]
+]
+]
+]
