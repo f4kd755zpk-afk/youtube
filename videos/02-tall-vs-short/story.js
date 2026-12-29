@@ -11,17 +11,18 @@ const wob=(u,p,f=1.7)=>({...p,cr:p.cr+.012*(1+sin(u*f)),hr:p.hr+.02*sin(u*f*.6),
 const F={calm:{},smile:{sm:.9,by:.2},grin:{sm:1,mo:.45,by:.4},joy:{sm:1,mo:.95,by:.8,eo:1.05},smirk:{sm:.6,br:.35,eo:.75},focus:{br:.65,sm:-.15,eo:.8},wow:{eo:1.35,by:1.1,br:-.45,mo:.85,mw:.62,sm:0},scared:{eo:1.35,by:.9,br:-.8,sm:-.7,mo:.3,mw:.8},sad:{br:-.95,by:.35,sm:-.9,eo:.75},angry:{br:1.1,sm:-.7,eo:.95,gr:.9,red:.75},yell:{br:1.1,sm:-.35,mo:1,mw:1.1,red:1,eo:1.15},tired:{eo:.5,br:-.5,by:.2,mo:.5,mw:.65,sm:-.1,red:.18},strain:{gr:1,br:.8,eo:.7,red:.35}};
 // ---- body cycles
 const run=(L,d,A=.55,k=1)=>{const f=PI*d/(2*A*L);const leg=q=>[.12,.03+max(0,-sin(q))*.52*k,A*cos(q)-.08,max(0,-sin(q))*.9*k+max(0,-cos(q))*.25];
-  return{lf:leg(f),rf:leg(f+PI),lh:[.18,-.42+.12*cos(f),-.5*cos(f)+.08],rh:[.18,-.42-.12*cos(f),.5*cos(f)+.08],lean:.24*k,y:.035*abs(sin(f))*L,cr:.07,tw:.16*cos(f),cl:.7,cu:.7}};
+  return{lf:leg(f),rf:leg(f+PI),lh:[.18,-.42+.12*cos(f),-.5*cos(f)+.08],rh:[.18,-.42-.12*cos(f),.5*cos(f)+.08],lean:.24*k,y:.035*abs(sin(f))*L,cr:.07+.05*abs(cos(f))*k,tw:.24*cos(f),side:.05*sin(f),hx:.04*sin(f),hr:-.04*sin(f),hp:-.06+.04*cos(2*f),cl:.7,cu:.7}};
 const walk=(L,d)=>({...run(L,d,.36,.4),lean:.07,cr:.04});
-const clapP=(u,hz=2.6,hi=0)=>{const g=.5+.5*sin(u*PI*2*hz);return{lh:[-.2+.36*g,-.12+hi,.62],rh:[-.2+.36*g,-.12+hi,.62],cl:.05,cu:.05,...F.joy,y:.02*abs(sin(u*6))}};
-const jumpJoy=(u,H=.3,hz=1.7)=>{const q=(u*hz)%1,y=max(0,4*q*(1-q)*1.15-.15)*H,g=y<=0?1:0;return{y,cr:.05+g*.12,lh:[.2+.08*sin(u*9),.86,.12],rh:[.2-.08*sin(u*9),.86,.12],cl:1,cu:1,lf:[.2,0,y>0?-.12:0,y>0?.7:0],rf:[.2,0,y>0?-.05:0,y>0?.7:0],...F.joy}};
-const rage=(u)=>{const st=max(0,sin(u*9)),q=u*17;return{lean:.2,cr:.08,lh:[.18,-.02+.16*sin(q),.55],rh:[.18,-.02-.16*sin(q),.55],cl:1,cu:1,rf:[.2,st*.35,.1,0],hr:.05*sin(u*21),hp:.05,...(sin(u*3.3)>0?F.yell:F.angry)}};
+const clapP=(u,hz=2.6,hi=0)=>{const g=.5+.5*sin(u*PI*2*hz),b=sin(u*PI*hz);return{lh:[-.2+.42*g,-.12+hi+.07*g,.62-.05*g],rh:[-.2+.42*g,-.12+hi+.07*g,.62-.05*g],cl:.05,cu:.05,...F.joy,mo:.6+.35*abs(sin(u*2.3)),cr:.06+.05*abs(b),side:.07*sin(u*PI*hz*.5),hx:.05*sin(u*PI*hz*.5),hr:.09*sin(u*PI*hz*.5+.7),hp:-.05+.07*b,shr:.35*g}};
+// a jump with a crouch before it, tucked legs in the air and pumping fists
+const jumpJoy=(u,H=.3,hz=1.7)=>{const n=floor(u*hz),q=(u*hz)%1,g0=.34,a=cl((q-g0)/(1-g0)),air=q>g0?4*a*(1-a):0,cu=q<g0?sin(q/g0*PI):0,k=n%2?1:-1,t=cl(air*1.4);return{y:air*H,cr:.04+.26*cu,lean:.16*cu-.1*air,side:.09*k*air,tw:.16*k*air,lh:[.3+.1*air,.38+.56*air-.1*cu,.32-.2*air],rh:[.3+.1*air,.38+.56*air-.1*cu,.32-.2*air],cl:1,cu:1,lf:[.2+.05*air,.1*t,-.16*t*k,.75*t],rf:[.2+.05*air,.1*t+.08*t,.16*t*k-.1*t,.85*t],hr:.1*k*air,hp:-.14*air+.12*cu,...F.joy,mo:.55+.42*air}};
+const rage=(u)=>{const st=max(0,sin(u*9)),q=u*17,w=sin(u*2.1);return{lean:.2+.1*sin(u*9+1),cr:.08+.07*max(0,-sin(u*9)),tw:.28*w,side:.07*sin(u*4.5),lh:[.18+.12*max(0,w),-.02+.2*sin(q),.55],rh:[.18+.12*max(0,-w),-.02-.2*sin(q),.55],cl:1,cu:1,rf:[.2,st*.35,.1,0],hr:.07*sin(u*21),hp:.05+.08*sin(u*9),shr:.6,...(sin(u*3.3)>0?F.yell:F.angry)}};
 const headHold={lh:[-.02,.5,.12],rh:[-.02,.5,.12],cl:.15,cu:.15};
 const hips={lh:[.28,-.62,-.02],rh:[.28,-.62,-.02],cl:.8,cu:.8};
 const cross={lh:[-.38,-.36,.4],rh:[-.42,-.42,.44],cl:.6,cu:.6};
 const pant=u=>({cr:.2,lean:1.02+.05*sin(u*7),lf:[.32,0,.02,0],rf:[.32,0,.02,0],lh:[-.02,-.72,.12],rh:[-.02,-.72,.12],shr:.6*sin(u*7),hp:-.12+.06*sin(u*7),...F.tired});
 const shout=u=>({lh:[-.12,.38,.42],rh:[.25,.75+.1*sin(u*8),.2],cu:1,cl:.1,...F.yell,red:.2,sm:.3,br:.2});
-const dance=u=>({lh:[.25,.35+.4*sin(u*8),.3],rh:[.25,.35-.4*sin(u*8),.3],cl:1,cu:1,side:.22*sin(u*8),hx:.12*sin(u*8),cr:.12+.05*cos(u*16),tw:.3*sin(u*8),...F.joy});
+const dance=u=>{const b=u*7.4,s1=sin(b),st=max(0,s1),sr=max(0,-s1);return{lh:[.3,.25+.45*s1,.32],rh:[.3,.25-.45*s1,.32],cl:1,cu:1,side:.2*s1,hx:.13*s1,cr:.1+.08*abs(cos(b)),tw:.35*sin(b+.5),lf:[.24+.05*sr,.2*sr,.08*sr,.2*sr],rf:[.24+.05*st,.2*st,.08*st,.2*st],hr:-.16*s1,hp:.06*cos(b*2),shr:.3*s1,y:.03*abs(s1),...F.joy,mo:.55+.35*abs(s1)}};
 // ---- ball
 const arc=(t,a,b,D)=>{const k=t/D,vy=(b[1]-a[1])/D+4.9*D;return[lp(a[0],b[0],k),a[1]+vy*t-4.9*t*t,lp(a[2],b[2],k)]};
 const dropB=(t,y0,v0=2)=>{let y=y0,v=-v0,x=0;while(true){const T=(v+sqrt(v*v+19.6*max(0,y-BR)))/9.8;if(t<=T||x>7)return max(BR,y+v*t-4.9*t*t);t-=T;v=(-(v-9.8*T))*.66;y=BR;x++}};
@@ -39,7 +40,7 @@ const dribRun=(c,ch,x,z,yaw,d,t,T,face,o={})=>{const L=ch.o.shin+ch.o.thigh,h=ch
 const S=[];const s=(d,n,f,o={})=>S.push({d,n,f,sc,clk,cr:[.55,.05,0],...o});let sc=[0,0],clk='10:00';
 const coachAt={CR:[4.2,-8.5],CB:[-4.2,-8.5]};
 const coach=(d,who,pf,o={})=>s(d,who+' '+(o.t||''),(c,u)=>{const[x,z]=coachAt[who];const p=P(pf(u,c));c.put(c[who],{...p,x:x+p.x,z:z+p.z,yaw:p.yaw+(o.yaw??0)});if(o.steam)c.steam(c[who],u);if(o.sweat)c.sweat(c[who],u);const k=u/d,w=o.w??3.6;c.cam([x+(o.sx??.9)-(k*.35),1.55+(o.cy??0),z+w-k*.35],[x+(o.tx??0),(o.ty??1.42),z],o.fov??34,o.shake??0)},o);
-const fans=(d,pf,o={})=>s(d,'fans',(c,u)=>{c.F.forEach((f,i)=>{const p=P(pf(u+i*.37,i));p.x+=-2.65+i*1.06;p.z=11.75;p.y+=.5;p.yaw=PI;c.put(f,p)});const k=u/d;c.cam([lp(1.6,-1.6,k)*(o.dir||1),1.9,7.1],[lp(.7,-.7,k)*(o.dir||1),1.55,11.7],31)},{dof:0,cr:[1,.2,0],...o});
+const fans=(d,pf,o={})=>s(d,'fans',(c,u)=>{c.F.forEach((f,i)=>{const p=P(pf(u+i*.37,i));p.x+=-2.65+i*1.06;p.z=11.75;p.y+=.5;p.yaw=PI;c.put(f,p)});const k=u/d;c.cam([lp(1.6,-1.6,k)*(o.dir||1),1.9,7.1],[lp(.7,-.7,k)*(o.dir||1),1.55,11.7],31)},{dof:2.2,cr:[1,.2,0],...o});
 const face=(d,who,pf,o={})=>s(d,'face '+who,(c,u)=>{const x=o.x??0,z=o.z??0,yaw=o.yaw??0;const p=P(pf(u,c),{x,z,yaw});c.put(c[who],p);if(o.sweat)c.sweat(c[who],u,o.sweat);const h=who=='T'?HT:HS,k=u/d,r=(who=='T'?1.75:1.5)*(o.far||1)*(1-.12*k),a=yaw+(o.a??.35);c.cam([x+sin(a)*r,h+(o.up??.05),z+cos(a)*r],[x,h-(o.dn??.1),z],o.fov??34)},o);
 
 // ================= INTRO =================
@@ -77,7 +78,7 @@ const defS=(c,u,x,z,yaw,f=F.focus,o={})=>c.put(c.S,P({cr:.2+.03*sin(u*9),lean:.2
 // ================= TALL: STRENGTH =================
 const A1=['УЗУНДУН КҮЧҮ','БИЙИКТИК ЖАНА КҮЧ','#ff6a60',520];
 sc=[0,0];clk='09:12';
-s(6,'dunk1',(c,u)=>{const q=dunk(c,u,{x0:2.4,tj:2.6});const sx=lp(6.2,9.6,ss(.8,2.4,u));defS(c,u,sx,.25,Wd,u>2.2?F.wow:F.focus,{...look(q.x,2.2,0),y:u>2.5&&u<3?.25*sin((u-2.5)*2*PI):0,z:0});c.cam([lp(4.5,9.2,ss(0,3,u)),1.7,lp(6.4,5.2,ss(1,3,u))],[lp(3.6,11.4,ss(0,2.9,u)),lp(1.4,2.0,ss(2,3,u)),0],44,u>3.12&&u<3.5?.03:0)},{act:A1,sc:u=>u>3.15?[2,0]:[0,0],s:[...bnc(0,2.1,.5),[2.5,'squeak',.5],[2.65,'whoosh2',.6],[3.12,'slam',1],[3.12,'clang',.8],[3.3,'cheerL',1]],cr:u=>[.6,ss(3,3.4,u),1]});
+s(6,'dunk1',(c,u)=>{const q=dunk(c,u,{x0:2.4,tj:2.6});const sx=lp(6.2,9.6,ss(.8,2.4,u));defS(c,u,sx,lp(.2,-.95,ss(.5,1.3,u)),Wd,u>2.2?F.wow:F.focus,{...look(q.x,2.2,0),y:u>2.5&&u<3?.25*sin((u-2.5)*2*PI):0,z:0});c.cam([lp(4.5,9.2,ss(0,3,u)),1.7,lp(6.4,5.2,ss(1,3,u))],[lp(3.6,11.4,ss(0,2.9,u)),lp(1.4,2.0,ss(2,3,u)),0],44,u>3.12&&u<3.5?.03:0)},{act:A1,sc:u=>u>3.15?[2,0]:[0,0],s:[...bnc(0,2.1,.5),[2.5,'squeak',.5],[2.65,'whoosh2',.6],[3.12,'slam',1],[3.12,'clang',.8],[3.3,'cheerL',1]],cr:u=>[.6,ss(3,3.4,u),1]});
 sc=[2,0];
 s(5,'dunk1 replay',(c,u)=>{const t=2.35+u*.23;dunk(c,t,{x0:2.4,tj:2.6});defS(c,t,9.7,1.0,Wd,F.wow,look(11.7,3,0));c.cam([lp(13.6,12.9,u/5),.55,lp(2.6,3.2,u/5)],[11.75,2.35,0],50)},{slow:1,s:[[0,'whoosh',.5],[3.35,'slam',.9],[3.5,'awe',.8]],cr:[.5,.8,1]});
 fans(3.2,(u,i)=>i>3||i==2?jumpJoy(u,.25):i==0||i==1?{...F.sad,...cross}:{...F.sad,...headHold},{cr:[1,.7,1],s:[[0,'cheerM',1]]});
@@ -133,7 +134,7 @@ sc=[8,6];
 coach(4.2,'CB',dance,{t:'dance',s:[[0,'claps',.8],[.5,'cheerS',.6]],cr:[1,.6,-1],w:4.1});
 coach(4.2,'CR',rage,{t:'rage',steam:1,s:[[0,'steam',.4],[.35,'thud',.7],[1.05,'thud',.7],[1.75,'thud',.7],[2.45,'thud',.7],[3.15,'thud',.7]]});
 clk='04:31';
-s(8,'half',(c,u)=>{const D=2.3;const r=shoot(c,c.S,u,{x:0.4,z:0,sd:-1,ts:1.7,D,jh:.45,after:()=>P({...hips,...F.smirk}),ayaw:0});c.put(c.T,P({x:1.9,z:-.5,yaw:Wd,...(u<2?{...F.smirk,...cross}:{...F.wow}),x:1.9,z:-.5,yaw:Wd},look(...r.B)));const k=ss(1.7,2.0,u)*(1-ss(4.4,4.8,u)),B=r.B,fl=u>=1.7&&u<4;if(u<1.7)c.cam([-2.6,1.0,3.4],[.4,1.2,0],40);else if(u<4.9){const t=min(u,4);const b=u<4?B:[-RIM,RH,0];c.cam([lp(b[0]+3.2,b[0]+3.0,k),b[1]+lp(.0,.55,cl((t-1.7)/2)),lp(2.4,1.6,cl((t-1.7)/2.3))],[b[0]-.4,b[1]-.15,0],46)}else c.cam([-2.0,1.05,2.9],[.6,1.35,0],40)},{sc:u=>u>4.05?[8,9]:[8,6],s:[[.8,'droll',.7],[1.7,'whoosh',.6],[4.0,'swish',1],[4.15,'cheerL',1],[4.6,'cheerM',.8]],cr:u=>[.4,ss(4,4.3,u),0]});
+s(8,'half',(c,u)=>{const D=2.3;const r=shoot(c,c.S,u,{x:0.4,z:0,sd:-1,ts:1.7,D,jh:.45,after:()=>P({...hips,...F.smirk}),ayaw:0});c.put(c.T,P({x:1.9,z:-.5,yaw:Wd,...(u<2?{...F.smirk,...cross}:{...F.wow}),x:1.9,z:-.5,yaw:Wd},look(...r.B)));const k=ss(1.7,2.0,u)*(1-ss(4.4,4.8,u)),B=r.B,fl=u>=1.7&&u<4;if(u<1.7)c.cam([-2.6,1.0,3.4],[.4,1.2,0],40);else if(u<4.9){const t=min(u,4);const b=u<4?B:[-RIM,RH,0];c.cam([lp(b[0]+3.2,b[0]+3.0,k),b[1]+lp(.0,.55,cl((t-1.7)/2)),lp(2.4,1.6,cl((t-1.7)/2.3))],[b[0]-.4,b[1]-.15,0],46)}else c.cam([-2.0,1.05,2.9],[.6,1.35,0],40)},{cut:[1.7,4.9],sc:u=>u>4.05?[8,9]:[8,6],s:[[.8,'droll',.7],[1.7,'whoosh',.6],[4.0,'swish',1],[4.15,'cheerL',1],[4.6,'cheerM',.8]],cr:u=>[.4,ss(4,4.3,u),0]});
 sc=[8,9];
 fans(4,(u,i)=>i%2?{...F.wow,...headHold,mo:1}:jumpJoy(u,.25),{cr:[1,.9,-1],dir:-1,s:[[0,'awe',.8],[.6,'cheerM',.9]]});
 
@@ -189,7 +190,7 @@ const huddle=(who,pl,x,f1,f2)=>(c,u)=>{const a=c[who],b=c[pl];const z=-6.9;const
 s(5.5,'timeout T',(c,u)=>{const x=4.2;huddle('CR','T',x,u=>({...(sin(u*5)>0?F.yell:F.angry),red:.7}),u=>({...pant(u),lean:.55,hp:-.35,...F.tired}))(c,u);c.steam(c.CR,u);c.sweat(c.T,u,6);c.cam([x+3.3,1.5,-6.2+lp(1.2,.6,u/5.5)],[x,1.4,-7.0],36)},{s:[[0,'whistle',.9],[.8,'boo2',.25],[2,'thud',.5],[3,'heart',.6]]});
 s(5.5,'timeout S',(c,u)=>{const x=-4.2;huddle('CB','S',x,u=>({...(sin(u*5)>0?F.yell:F.focus),red:.15}),u=>({...hips,...K(u,[1.5,P(F.sad)],[3,P(F.focus)]),...hips,hp:-.1+.12*max(0,sin(u*7))*(u>3?1:0)}))(c,u);c.sweat(c.S,u,4);c.cam([x-3.0,1.35,-6.2+lp(1.2,.6,u/5.5)],[x,1.2,-7.0],36)},{s:[[.4,'heart',.6],[3,'heart',.7]]});
 fans(4,(u,i)=>({...clapP(u*1-i*.37,1.6,.25)}),{s:[[0,'claps',1],[2.2,'claps',1]],cr:[1,.3,0]});
-s(4,'eyes',(c,u)=>{if(u<2){c.put(c.T,P(F.focus,{eo:.85,br:1,x:0},look(0,2.0,4)));c.sweat(c.T,u,3);c.cam([.05,HT,lp(1.0,.86,u/2)],[0,HT,0],32)}else{c.put(c.S,P(F.focus,{eo:.85,br:1},look(0,1.2,4)));c.sweat(c.S,u,3);c.cam([-.05,HS,lp(1.0,.86,(u-2)/2)],[0,HS-.02,0],36)}},{s:[[0,'heart',1],[2,'whoosh2',.5]],cr:[.2,0,0]});
+s(4,'eyes',(c,u)=>{if(u<2){c.put(c.T,P(F.focus,{eo:.85,br:1,x:0},look(0,2.0,4)));c.sweat(c.T,u,3);c.cam([.05,HT,lp(1.0,.86,u/2)],[0,HT,0],32)}else{c.put(c.S,P(F.focus,{eo:.85,br:1},look(0,1.2,4)));c.sweat(c.S,u,3);c.cam([-.05,HS,lp(1.0,.86,(u-2)/2)],[0,HS-.02,0],36)}},{cut:[2],s:[[0,'heart',1],[2,'whoosh2',.5]],cr:[.2,0,0]});
 
 // ================= FINAL =================
 const fin=(c,u,o={})=>{ // short attacks -x hoop from x=-3; crossover, step back, shot at 3.6
@@ -202,7 +203,7 @@ const FL=2.6,flight=t=>{const a=[-5.42,2.0,0],b=[-RIM+.2,RH+.13,.0];return arc(t
 const F0=sc;
 s(5,'final face',(c,u)=>{const k=u/5;c.put(c.S,P({x:-3.4,yaw:Wd,cr:.18,lean:.25,...F.focus,...{}},look(-5,2.1,0)));const b=[-3.8,dY(u,.62,.56),-.2];c.ball(...b,u*4);c.put(c.S,P({x:-3.4,yaw:Wd,cr:.18,lean:.25,lf:[.35,0,.2,0],rf:[.35,0,-.2,0],...F.focus,cu:.2,rw:[b[0],max(b[1],.42)+BR+.04,b[2],1]},look(-5,2.1,0)));c.put(c.T,wob(u,P({x:-5.2,yaw:E,cr:.18,lean:.28,lf:[.4,0,0,0],rf:[.4,0,0,0],lh:[.6,-.05,.35],rh:[.6,-.05,.35],cl:.1,cu:.1,...F.focus},look(-3.4,1.1,0)),4));const a=lp(.5,-.35,k);c.cam([-4.3+sin(a)*4.4,lp(.8,1.3,k),cos(a)*4.4],[-4.3,1.2,0],38)},{clk:'00:08',act:['ЧЕЧҮҮЧҮ УЧУР','АКЫРКЫ 8 СЕКУНД','#ffc928',430],s:[...bnc(0,5,.62,.9),[.2,'heart',1],[3.2,'heart',1]],cr:[.15,0,0]});
 coach(2.6,'CR',u=>P({lh:[-.3,-.05,.6],rh:[-.3,-.05,.6],cl:.6,cu:.6,...F.scared,shr:.8,cr:.1,side:.03*sin(u*20)}),{t:'nerv',clk:'00:06',sweat:1,s:[[.1,'heart',.8]],w:2.7,cr:[.1,0,0]});
-coach(2.6,'CB',u=>P({lh:[-.12,.38,.25],rh:[-.12,.38,.25],cl:.7,cu:.7,...F.scared,mo:.1,shr:.8,side:.03*sin(u*22)}),{t:'nerv',clk:'00:05',sweat:1,s:[[.1,'heart',.8]],w:2.7,sx:-.8,cr:[.1,0,0]});
+coach(2.6,'CB',u=>P({lh:[-.27,.16,.5],rh:[-.27,.16,.5],cl:.75,cu:.75,...F.scared,mo:.1,shr:.8,side:.03*sin(u*22)}),{t:'nerv',clk:'00:05',sweat:1,s:[[.1,'heart',.8]],w:2.7,sx:-.8,cr:[.1,0,0]});
 s(3.7,'final drive',(c,u)=>{fin(c,u);c.cam([lp(-3.6,-5.6,u/3.7),1.05,lp(4.6,4.0,u/3.7)],[lp(-4.4,-6.0,u/3.7),1.35,0],42)},{clk:'00:03',s:[...bnc(0,3,.42,.9),[1,'squeak',.7],[1.8,'squeak',.7],[2.55,'squeak',.9],[2.6,'whoosh',.6],[3.0,'gasp',.7]],cr:[.3,.1,0]});
 s(4.2,'final shot',(c,u)=>{const t=3.3+u*.2;fin(c,t);if(t>=3.75){const b=flight((t-3.75)*1);c.ball(...b,-u*2)}c.cam([lp(-6.1,-5.7,u/4.2),.75,lp(3.1,2.8,u/4.2)],[-5.8,1.95,0],46)},{clk:'00:01',nohud:0,s:[[0,'whoosh',.6],[.3,'heart',1],[2.25,'whoosh2',.6]],cr:[.05,0,0]});
 s(5,'flight',(c,u)=>{const T=1.612,t=.5+(u/5)*(T-.5)*1.0;const b=flight(min(t,T));c.ball(...b,-u*3);c.put(c.S,P({x:-5.2,yaw:Wd,...F.scared},look(...b)));c.put(c.T,P({x:-6.5,yaw:Wd,...F.wow},look(...b)));const k=u/5;c.cam([b[0]+lp(1.7,1.5,k),b[1]+lp(-.35,.35,k),lp(1.5,1.1,k)],[b[0]-.35,b[1]-.02,0],lp(48,44,k))},{clk:u=>1,s:[[0,'heart',1],[2.6,'heart',.8],[3.4,'buzzer',.7]],cr:[.0,0,0]});S[S.length-1].clk='00:00';

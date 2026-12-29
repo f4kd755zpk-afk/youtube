@@ -1,6 +1,6 @@
 # УЗУН vs КЫСКА / TALL vs SHORT
 
-3D cartoon, 5:41, 1920x1080, 24 fps. No narration: crowd, ball and reaction sounds only.
+3D cartoon, 5:41, 1920x1080, 24 fps. No narration: soft original music, crowd, ball and reaction sounds only.
 
 | Version | Title | Description |
 |---|---|---|
@@ -18,6 +18,9 @@
 ## Files
 - `story.js`: every shot, its action, camera, score and sound cues
 - `rig.js`: characters; `arena.js`: court, hoops, crowd; `main.js`: outfits, captions (Kyrgyz and English)
-- `audio.py`: soundtrack; `build.sh`: full render; `still.js`, `big.sh`, `sheets.sh`: preview frames
+- `music.py`: composes the music to the length of each part; `audio.py`: soundtrack mix
+- `build.sh`: full render; `still.js`, `big.sh`, `sheets.sh`, `strip.sh`: preview frames
 
 Sound effects come from the vidIQ library and are not stored in git; `build.sh` needs them in `build/sfx/`.
+
+Music: original, played with fluidsynth and the FluidR3 GM soundfont (MIT licence): `apt install fluidsynth fluid-soundfont-gm`.
