@@ -78,6 +78,8 @@ const V={
   <circle cx="688" cy="412" r="32" fill="#FFD9B8" stroke="${INK}" stroke-width="11"/><circle cx="1182" cy="412" r="32" fill="#FFD9B8" stroke="${INK}" stroke-width="11"/>
   ${person(930,392,142,{skin:'#FFD9B8',back:'<path d="M-140 -70 Q-215 0 -190 105 Q-150 150 -96 118 L-100 -60 Z M140 -70 Q215 0 190 105 Q150 150 96 118 L100 -60 Z" fill="#F3F3F7"/>',front:'<path d="M-104 -120 L-118 -290 Q0 -325 118 -290 L104 -120 Z" fill="#1B1330"/><path d="M-108 -165 L-104 -122 Q0 -96 104 -122 L108 -165 Q0 -140 -108 -165 Z" fill="#E23B4E"/><path d="M-185 -112 Q0 -60 185 -112 Q160 -142 104 -132 Q0 -108 -104 -132 Q-160 -142 -185 -112 Z" fill="#1B1330"/>'},faces.scared(0,8).replace(/<path d="M-112[^>]*>/,''))}${drop(762,300,1.3,-30)}${drop(1100,300,1.3,30)}
   ${text('$200M',40,134,112,'#FFD91A')}${text('GONE',452,134,112,'#fff')}`}},
+ // the same scene with Volt and no words: "next video" card at the end of videos/01
+ next_vanderbilt:()=>{const v=V.new2_vanderbilt();return {defs:v.defs,body:v.body.replace(/<text[^>]*>(\$200M|GONE)<\/text>/g,'')+limbs('M305 610 L305 780 M305 640 L190 600 L150 520 M305 640 L420 600 L460 520',38)+head(305,500,112,faces.scared(20,-6))}},
  new3_mansamusa:()=>{const pile=[];for(let row=0;row<4;row++)for(let i=0;i<16;i++)pile.push([i*88+(row%2)*44-20+(R()-.5)*20,560+row*50+(R()-.5)*14-Math.max(0,1-Math.abs(i*88-890)/420)*70*(row<2?1:.4),52,(R()-.5)*50]);
   return {defs:rad('bg',[[0,'#FFD27A'],[.55,'#E8792B'],[1,'#7A1F1B']],'cx="70%" cy="45%" r="85%"'),body:`<rect width="1280" height="720" fill="url(#bg)"/>${rays(890,330,.09)}
   <g fill="#A9502A" stroke="${INK}" stroke-width="8"><path d="M20 720 V430 H120 V340 L150 300 L180 340 V430 H330 V720 Z"/><path d="M330 720 V470 Q400 380 470 470 V720 Z"/></g>

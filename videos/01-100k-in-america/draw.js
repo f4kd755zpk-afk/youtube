@@ -1,5 +1,5 @@
 const path=require('path'),fs=require('fs');const N=path.join(__dirname,'../../node_modules/');
-const {createCanvas,GlobalFonts,Path2D}=require(N+'@napi-rs/canvas');
+const {createCanvas,GlobalFonts,Path2D,loadImage}=require(N+'@napi-rs/canvas');
 const topo=require(N+'topojson-client');
 for(const w of [600,700,800,900])GlobalFonts.registerFromPath(N+`@fontsource/montserrat/files/montserrat-latin-${w}-normal.woff2`,'M'+w);
 const C=JSON.parse(fs.readFileSync(__dirname+'/cues.json'));
@@ -7,10 +7,10 @@ const W=1920,H=1080,BG='#0F172A',RED='#EF4444',GRN='#22C55E',YEL='#FACC15',WH='#
 const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),io=x=>{x=cl(x);return x*x*(3-2*x)},back=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},lerp=(a,b,k)=>a+(b-a)*k;
 let c,T,S;const L=i=>T-S.lines[i][0];const E=i=>T-S.lines[i][1];
 const money=n=>'$'+Math.round(n).toLocaleString('en-US');
-async function init(){const d3=require('./d3geo.js');const us=JSON.parse(fs.readFileSync(N+'us-atlas/states-10m.json'));
+async function init(){NEXT=await loadImage(path.join(__dirname,'../../brand/volt/thumbnails/next_vanderbilt.png'));const d3=require('./d3geo.js');const us=JSON.parse(fs.readFileSync(N+'us-atlas/states-10m.json'));
  const fc=topo.feature(us,us.objects.states);const pr=d3.geoAlbersUsa().fitExtent([[190,130],[1730,1000]],fc);const pa=d3.geoPath(pr);
  for(const f of fc.features){const d=pa(f);if(!d)continue;const b=pa.bounds(f);ST[f.properties.name]={p:new Path2D(d),b,c:pa.centroid(f)}}}
-const ST={};
+const ST={};let NEXT;
 function al(a,f){c.save();c.globalAlpha*=cl(a);f();c.restore()}
 function tx(s,x,y,sz,col=WH,w=800,al='center',max){c.font=`${sz}px M${w}`;c.fillStyle=col;c.textAlign=al;c.textBaseline='middle';if(max){const m=c.measureText(s).width;if(m>max){c.font=`${sz*max/m}px M${w}`}}c.fillText(s,x,y)}
 function rr(x,y,w,h,r,col,st,lw=3){c.beginPath();c.roundRect(x,y,Math.max(0,w),Math.max(0,h),r);if(col){c.fillStyle=col;c.fill()}if(st){c.strokeStyle=st;c.lineWidth=lw;c.stroke()}}
@@ -111,8 +111,8 @@ win(){if(L(4)<.3)al(1-L(4)/.3,()=>{if(L(1)<.2)al(1-L(1)/.2,()=>pop(L(0),960,540,
 end(){const o=E(5);
  if(L(2)<.3)al(1-L(2)/.3,()=>{map({},{sx:960,sy:560,x:960,y:565,k:1.03},.45);up(L(0),()=>{tx('IS $100,000',960,300,110,WH,900);tx('A LOT OF MONEY?',960,430,110,WH,900)});pop(L(1)-1.2,960,700,()=>{rr(360,600,1200,190,50,YEL);tx('IT DEPENDS ON YOUR ZIP CODE',960,698,64,BG,900)})});
  if(L(2)>.2&&L(5)<.3)al(1-L(5)/.3,()=>{up(L(2)-.2,()=>tx('YOUR STATE + $100,000 =',960,260,92,WH,900));[['RICH',GRN,2.9],['NORMAL',YEL,3.6],['BROKE',RED,4.3]].forEach(([s,col,d],i)=>pop(L(3)-d,420+i*540,540,()=>{const X=420+i*540;rr(X-240,430,480,220,44,col);tx(s,X,543,84,BG,900)}));pop(L(4),960,850,()=>{rr(560,785,800,130,[65,65,65,10],PAN,WH,4);tx('COMMENT BELOW',960,852,64,WH,900)})});
- if(L(5)>.2&&o<.5)al(1-o/.5,()=>{up(L(5)-.2,()=>{tx('NEXT VIDEO',960,180,48,MUT,800);tx('LIVING ON MINIMUM WAGE',960,280,100,YEL,900)});pop(L(5)-1.6,560,580,()=>{state('Texas',560,580,340,RED);tx('TEXAS',560,820,60,WH,900)});pop(L(5)-2,960,580,()=>tx('VS',960,580,100,YEL,900));pop(L(5)-2.4,1360,580,()=>{state('California',1360,580,340,'#38BDF8');tx('CALIFORNIA',1360,820,60,WH,900)})});
- if(o>.4){const t=o-.4;up(t,()=>{tx('THANKS FOR WATCHING',960,150,84,WH,900);tx('Subscribe for the next comparison',960,235,42,MUT,700);rr(130,360,770,433,24,PAN,LN,4);rr(1020,360,770,433,24,PAN,LN,4);tx('WATCH NEXT',515,850,40,YEL,800);tx('RECOMMENDED',1405,850,40,YEL,800)})}}
+ if(L(5)>.2&&o<.5)al(1-o/.5,()=>{up(L(5)-.2,()=>{tx('NEXT VIDEO',960,84,44,MUT,800);tx("HOW AMERICA'S RICHEST FAMILY",960,172,84,WH,900);tx('LOST EVERYTHING',960,276,104,YEL,900)});pop(L(5)-.7,960,670,()=>{c.save();c.beginPath();c.roundRect(480,365,960,540,28);c.clip();c.drawImage(NEXT,480,365,960,540);c.restore();rr(480,365,960,540,28,null,WH,6)});pop(L(5)-(S.lines[5][1]-S.lines[5][0])*.7,960,935,()=>{rr(700,880,520,110,55,RED,WH,4);tx('SUBSCRIBE',960,937,58,WH,900)})});
+ if(o>.4){const t=o-.4;up(t,()=>{tx('THANKS FOR WATCHING',960,150,84,WH,900);tx('Subscribe for the next story',960,235,42,MUT,700);rr(130,360,770,433,24,PAN,LN,4);rr(1020,360,770,433,24,PAN,LN,4);tx('WATCH NEXT',515,850,40,YEL,800);tx('RECOMMENDED',1405,850,40,YEL,800)})}}
 };
 function tour(A,col,title){let i=0;A.forEach((a,j)=>{if(L(a[1])>0)i=j});const cam=a=>{const names=[a[0]].concat(a[6]||[]);const bs=names.map(n=>ST[n].b);const x0=Math.min(...bs.map(b=>b[0][0])),x1=Math.max(...bs.map(b=>b[1][0])),y0=Math.min(...bs.map(b=>b[0][1])),y1=Math.max(...bs.map(b=>b[1][1]));return{x:(x0+x1)/2,y:(y0+y1)/2,k:Math.min(5,480/Math.max(x1-x0,y1-y0))}};
  const wide={x:960,y:565,k:.72};const a=A[i],to=cam(a),fr=i?cam(A[i-1]):wide,k=io(L(a[1])/1.5),dip=i?Math.sin(Math.PI*k)*.45:0;

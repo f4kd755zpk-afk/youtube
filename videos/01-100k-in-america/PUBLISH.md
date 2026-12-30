@@ -20,14 +20,17 @@ Mortgage example: 20% down, 30 years, 6.5%.
 For education only, not financial advice.
 ```
 
+## Thumbnail
+`brand/volt/thumbnails/new1_100k.png`
+
 ## Shorts
 1. Same Salary, $25,000 Apart #shorts
 2. 1 Home in Hawaii or 4 in Mississippi? #shorts
 3. $100K in California = How Much in Arkansas? #shorts
 
 ## Check before publishing
-The figures came from search results; the original pages have not been opened.
-- Price index (CA 110.7, HI 110.0, NJ 108.8, OK and IA 87.8, MS 87.0, AR 86.9): https://www.bea.gov/sites/default/files/2026-02/rpp0226.pdf
+The price index was checked against the BEA release on 2026-12-30. The other figures came from search results; their pages have not been opened.
+- Checked: price index (CA 110.7, HI 110.0, NJ 108.8, OK and IA 87.8, MS 87.0, AR 86.9): https://www.bea.gov/sites/default/files/2026-02/rpp0226.pdf
 - Home values (HI $830,480, CA $760,208, MS $194,885): https://www.fool.com/money/research/average-house-price-state/
 - Take-home pay of $79,180 (2026, single, no state tax): https://aftertaxincomecalculator.com/salary/100000
 - "Feels like" values, the $78,500 break-even and loan payments are calculated from these.

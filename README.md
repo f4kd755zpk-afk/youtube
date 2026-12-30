@@ -15,7 +15,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | # | Title | Status |
 |---|---|---|
 | 01 | [What $100,000 Is Really Worth in America](videos/01-100k-in-america/PUBLISH.md) + 3 Shorts | Rendered; check the figures against their sources before publishing |
-| 02 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
+| 02 | How America's Richest Family Lost Everything | Next (announced at the end of 01) |
 
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
