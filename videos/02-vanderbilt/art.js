@@ -46,7 +46,7 @@ const FACE={
  love:()=>{const s=1+.12*Math.sin(T*8);for(const x of[-39,39])at(x,-12,1.05*s,0,()=>heart(0,0,34));sp('M-42 40 Q0 56 42 40 Q36 86 0 86 Q-36 86 -42 40 Z',INK,3)},
  dead:()=>{sp('M-62 -12 Q-40 6 -18 -12 M18 -12 Q40 6 62 -12',null,10);sp('M-22 56 L22 56',null,9)}};
 function heart(x,y,r,col='#FF4D6D'){at(x,y,r/34,0,()=>sp('M0 32 C-50 0 -36 -38 -12 -32 Q-2 -29 0 -18 Q2 -29 12 -32 C36 -38 50 0 0 32 Z',col,7))}
-const face=(k,look=[0,0],id=0)=>{if(!['rich','love','dead'].includes(k)&&(T*1.0+id*1.7)%3.7<.12){FACE.calm(0,0);ell(-39,-10,33,39,null,0);return}FACE[k](look[0]*13,look[1]*15)};
+const face=(k,look=[0,0],id=0)=>{if(SYM.blink!==0&&!['rich','love','dead'].includes(k)&&(T*1.0+id*1.7)%3.7<.12){FACE.calm(0,0);ell(-39,-10,33,39,null,0);return}FACE[k](look[0]*13,look[1]*15)};
 // arm from shoulder to hand with a bent elbow
 const arm=(sx,sy,h,col,skin,w,bend)=>{const mx=(sx+h[0])/2,my=(sy+h[1])/2,dx=h[0]-sx,dy=h[1]-sy,l=Math.hypot(dx,dy)||1,b=Math.max(0,170-l)*.5+14;const ex=mx-dy/l*b*bend,ey=my+dx/l*b*bend;line([[sx,sy],[ex,ey],h],col,w,8);circ(h[0],h[1],19,skin,8)};
 const ARM={down:[112,-128],up:[150,-440],out:[190,-280],hold:[66,-185],hip:[88,-160],chest:[40,-215],wave:[165,-420]};
@@ -117,11 +117,12 @@ const DR=['#E07A5F','#5FA8D3','#81B29A','#F2A65A','#9A6FB0','#D66BA0','#6BBF8A',
 const guest=(i,x,g,s,o={})=>i%2?man(x,g,s,{hair:'updo',hc:HC[i%5],dress:DR[i%9],...o}):man(x,g,s,{hair:['short','slick','burns'][i%3],hc:HC[(i*3)%5],coat:['#3E4A6B','#6B4A3E','#4A6B52'][i%3],...o});
 // crowd as heads only, cheap to draw
 const crowd=(y,n,s,seed=0,x0=0,x1=W)=>{for(let i=0;i<n;i++){const x=x0+(x1-x0)*(i+.5)/n+(rnd(i+seed)-.5)*40,yy=y+Math.abs(Math.sin(T*4+i*1.9))*-12*s+rnd(i+seed+5)*22*s;at(x,yy,s,0,()=>{sp('M-70 150 Q-70 70 0 70 Q70 70 70 150 Z',DR[(i+seed)%9],8);circ(0,0,66,['#FFD9B8','#E8B48A','#8A5230'][(i*7+seed)%3],8);sp('M-68 -8 Q-74 -76 0 -78 Q74 -76 68 -8 Q40 -48 -30 -46 Z',HC[(i+seed)%5],7)})}};
-// ---- money
-const coin=(x,y,r,rot=0,sq=1)=>{c.save();c.translate(x,y);c.rotate(rot);c.scale(1,sq);circ(0,0,r,GOLD,r*.15);circ(0,0,r*.72,'#FFE36B',r*.08,'#D98E00');tx('$',0,r*.06,r*1.0,'#C77700');c.restore()};
+// ---- money. SYM.v is the sign on coins and bags; empty = old coin with a diamond
+const SYM={v:'$'};
+const coin=(x,y,r,rot=0,sq=1)=>{c.save();c.translate(x,y);c.rotate(rot);c.scale(1,sq);circ(0,0,r,GOLD,r*.15);circ(0,0,r*.72,'#FFE36B',r*.08,'#D98E00');if(SYM.v)tx(SYM.v,0,r*.06,r*1.0,'#C77700');else poly([[0,-r*.42],[r*.3,0],[0,r*.42],[-r*.3,0]],'#E09A00',0);c.restore()};
 // pyramid of coins; k = share of the pile already visible
 const pile=(x,g,w,k=1,r=44)=>{const L=[];for(let row=0;;row++){const ww=w-row*r*1.75;if(ww<r)break;const n=Math.max(1,Math.round(ww/(r*1.55)));for(let i=0;i<n;i++)L.push([x-ww/2+ww*(i+.5)/n+(rnd(row*31+i)-.5)*r*.5,g-r*.55-row*r*.92+(rnd(row*17+i+3)-.5)*r*.25,(rnd(i+row*7)-.5)*.9])}const m=Math.ceil(L.length*cl(k));for(let i=0;i<m;i++)coin(L[i][0],L[i][1],r,L[i][2],.86)};
-const bag=(x,y,s,t='$',col='#C99A5B')=>at(x,y,s,0,()=>{sp('M-34 -112 Q0 -96 34 -112 L24 -82 Q96 -40 90 34 Q84 72 0 72 Q-84 72 -90 34 Q-96 -40 -24 -82 Z',col);sp('M-28 -84 Q0 -72 28 -84',null,12);tx(t,0,2,t.length>2?52:78,INK,'center',150)});
+const bag=(x,y,s,t='$',col='#C99A5B')=>at(x,y,s,0,()=>{sp('M-34 -112 Q0 -96 34 -112 L24 -82 Q96 -40 90 34 Q84 72 0 72 Q-84 72 -90 34 Q-96 -40 -24 -82 Z',col);sp('M-28 -84 Q0 -72 28 -84',null,12);if(t=='$'&&!SYM.v)coin(0,2,40);else tx(t,0,2,t.length>2?52:78,INK,'center',150)});
 const bill=(x,y,s,rot,t='BILL',col='#fff')=>at(x,y,s,rot,()=>{rr(-80,-105,160,210,8,col,8);tx(t,0,-64,38,RED,'center',140);c.fillStyle='#B9C0D0';for(let i=0;i<4;i++)c.fillRect(-56,-30+i*26,i==3?60:112,10)});
 const sign=(x,g,s,L,col='#fff',tc=RED)=>at(x,g,s,0,()=>{rr(-12,-190,24,190,3,'#8A5A3B',8);rr(-150,-330,300,160,12,col,9);L=[].concat(L);L.forEach((t,i)=>tx(t,0,-250+(i-(L.length-1)/2)*58,L.length>1?50:84,tc,'center',270))});
 const stamp=(t,s,x,y,sz,col=RED,rot=-.16)=>{if(t<=0)return;const k=1+1.4*(1-eo(t/.22));al(t/.1,()=>at(x,y,k,rot,()=>{c.font=`${sz}px M900`;const w=c.measureText(s).width+sz*.8;rr(-w/2,-sz*.78,w,sz*1.56,sz*.2,'rgba(255,255,255,.94)',sz*.13,col);tx(s,0,sz*.05,sz,col)}))};
@@ -169,4 +170,4 @@ const arrow=(x0,y0,x1,y1,col=YEL,w=26)=>{const a=Math.atan2(y1-y0,x1-x0),h=w*2;f
 const cross=(x,y,r,col=RED)=>{for(const [cc,w] of [[INK,r*.52],[col,r*.32]]){poly([[x-r,y-r],[x+r,y+r]],null,w,cc,false);poly([[x+r,y-r],[x-r,y+r]],null,w,cc,false)}};
 const tick=(x,y,r,col=GRN)=>{for(const [cc,w] of [[INK,r*.52],[col,r*.32]])poly([[x-r,y],[x-r*.25,y+r*.75],[x+r,y-r*.75]],null,w,cc,false)};
 const calc=n=>'$'+Math.round(n).toLocaleString('en-US'),num=n=>Math.round(n).toLocaleString('en-US');
-module.exports={createCanvas,loadImage,W,H,INK,YEL,WH,RED,GRN,SKIN,GOLD,cl,eo,io,back,lerp,rnd,set,at,al,pop,up,sp,circ,ell,rr,poly,line,tx,lab,tag,year,rays,burst,cloud,sky,ground,sea,room,shadow,face,heart,volt,man,who,guest,crowd,coin,pile,bag,bill,sign,stamp,win,palace,pal,tower,cottage,tree,store,wheel,puff,rails,train,sail,steam,pizza,paper,grave,safe,bubble,ghost,pearls,flame,jeans,cards,roulette,arrow,cross,tick,calc,num,DR,HC,ctx:()=>c,now:()=>T};
+module.exports={SYM,HAT,HAIR,WHO,grad,createCanvas,loadImage,W,H,INK,YEL,WH,RED,GRN,SKIN,GOLD,cl,eo,io,back,lerp,rnd,set,at,al,pop,up,sp,circ,ell,rr,poly,line,tx,lab,tag,year,rays,burst,cloud,sky,ground,sea,room,shadow,face,heart,volt,man,who,guest,crowd,coin,pile,bag,bill,sign,stamp,win,palace,pal,tower,cottage,tree,store,wheel,puff,rails,train,sail,steam,pizza,paper,grave,safe,bubble,ghost,pearls,flame,jeans,cards,roulette,arrow,cross,tick,calc,num,DR,HC,ctx:()=>c,now:()=>T};

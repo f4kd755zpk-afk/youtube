@@ -1,13 +1,28 @@
 # The King So Rich He "Broke" an Economy
 
-Status: script written (`script.json`, about 1,670 words). At the pace of video 02 that is about 10:15. Narration and animation not started.
+Status: rendered (9:27), `out/mansa-musa.mp4`. Upload `subtitles.srt` with it.
 
 The quotation marks in the title matter: the script's answer is that he moved the price of gold, not that he broke Egypt's economy.
 
-## Description (chapters to be added after the narration)
+## Description
 ```text
 In 1324, Mansa Musa of Mali gave away so much gold in Cairo that its price fell. People still say he broke Egypt's economy. Volt joins the caravan to find out what really happened, and why the king with all that gold went home in debt.
+
+0:00 The king at the pyramids
+0:35 Who was Mansa Musa?
+1:38 Gold and salt
+2:30 The caravan
+3:28 The king who would not bow
+4:18 Too much gold
+5:11 Did he break the economy?
+6:04 The king asks for a loan
+7:04 The $400 billion number
+7:44 What he left behind
+8:38 The answer
+
+Sources: al-Umari in English translation (Boston University), Ancient Origins fact check, Wikipedia.
 ```
+The times come from the recorded voice (`cues.json`). The last 12 seconds are an empty end card for two YouTube end-screen videos.
 
 ## Thumbnail
 `brand/volt/thumbnails/new3_mansamusa.png` ("TOO MUCH GOLD")
