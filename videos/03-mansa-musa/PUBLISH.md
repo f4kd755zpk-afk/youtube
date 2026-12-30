@@ -1,0 +1,41 @@
+# The King So Rich He "Broke" an Economy
+
+Status: script written (`script.json`, about 1,670 words). At the pace of video 02 that is about 10:15. Narration and animation not started.
+
+The quotation marks in the title matter: the script's answer is that he moved the price of gold, not that he broke Egypt's economy.
+
+## Description (chapters to be added after the narration)
+```text
+In 1324, Mansa Musa of Mali gave away so much gold in Cairo that its price fell. People still say he broke Egypt's economy. Volt joins the caravan to find out what really happened, and why the king with all that gold went home in debt.
+```
+
+## Thumbnail
+`brand/volt/thumbnails/new3_mansamusa.png` ("TOO MUCH GOLD")
+
+## Math in the script
+- 1,300,000 km2 = about 500,000 square miles; Texas is about 268,600, so 1.9 times
+- 80 camels x 300 lb = 24,000 lb = 12 US tons
+- 25 to 22 dirhams = 12% down
+- 1324 to 1375 = 51 years; about 1337 to 1433 = 96 years
+
+## Sources
+Pages opened on 2026-12-30:
+- Reign, pilgrimage, caravan, debt, mosque, wealth: https://en.wikipedia.org/wiki/Mansa_Musa
+- Al-Umari in English translation (refusal to kiss the ground, gifts, merchants' profits, 25 and 22 dirhams, twelve years): https://www.bu.edu/africa/outreach/k_o_mali
+- Schultz's study of the gold price, one ton a year, origin of the $400 billion figure: https://www.ancient-origins.net/news-history-archaeology/mansa-musa-400-billion-richest-man-fact-check-00103294
+- The ocean voyage: https://en.wikipedia.org/wiki/Atlantic_voyage_of_the_predecessor_of_Mansa_Musa
+- Salt town: https://en.wikipedia.org/wiki/Taghaza
+- 1375 map: https://en.wikipedia.org/wiki/Catalan_Atlas
+- Mosque: https://en.wikipedia.org/wiki/Djinguereber_Mosque
+- Loss of Timbuktu, end of the empire: https://en.wikipedia.org/wiki/Mali_Empire
+- Next video: https://en.wikipedia.org/wiki/Madam_C._J._Walker
+
+## Weaker claims
+- Schultz's 2006 paper was not read. It is used as the fact check above reports it.
+- The caravan numbers come from old writers and historians doubt them. The script says so.
+- The ocean voyage has one source, Musa himself. The script says so.
+- Al-Umari was not in Cairo in 1324. He wrote down what people told him, about twelve years later.
+- Musa is "said to have" ordered the Timbuktu mosque. The old claim that the poet designed it is rejected today and is left out.
+- Left out: "Abu Bakr II" as the name of the king before him (Wikipedia traces it to a translation error) and a mosque built every Friday.
+- Writers disagree about whether the loans were repaid.
+- "Mansion on the Hudson River" in the teaser: Walker's own wealth at death is put at half a million to a million dollars, so the script does not call her a millionaire.
