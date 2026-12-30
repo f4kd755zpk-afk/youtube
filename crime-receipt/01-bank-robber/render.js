@@ -1,0 +1,5 @@
+// node render.js FROM TO OUT.mp4 (frames, 30 fps) | node render.js sheet
+const D=require('./draw.js'),{spawn}=require('child_process'),fs=require('fs'),cv=D.createCanvas(1920,1080),x=cv.getContext('2d'),[,,a,b,o]=process.argv;(async()=>{
+if(a==='sheet'){const ts=[];D.C.lines.forEach(l=>ts.push(l[0]+.35,(l[0]+l[1])/2+.2,l[1]-.05));const w=480,h=270,s=D.createCanvas(w*6,h*Math.ceil(ts.length/6)),g=s.getContext('2d');ts.forEach((t,i)=>{D.frame(x,t);g.drawImage(cv,(i%6)*w,Math.floor(i/6)*h,w-4,h-4)});fs.writeFileSync('build/sheet.png',s.toBuffer('image/png'));return}
+const p=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s','1920x1080','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-threads','1',o],{stdio:['pipe','inherit','inherit']});
+for(let f=+a;f<+b;f++){D.frame(x,f/30);if(!p.stdin.write(Buffer.from(cv.data())))await new Promise(r=>p.stdin.once('drain',r))}p.stdin.end();await new Promise(r=>p.on('close',r))})()
