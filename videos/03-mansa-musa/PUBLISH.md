@@ -24,6 +24,14 @@ Sources: al-Umari in English translation (Boston University), Ancient Origins fa
 ```
 The times come from the recorded voice (`cues.json`). The last 12 seconds are an empty end card for two YouTube end-screen videos.
 
+## Shorts
+Set the main video as the related video of each Short.
+1. `out/m-short1-gold-price.mp4`: He Gave Away So Much Gold the Price Fell #shorts
+2. `out/m-short2-would-not-kneel.mp4`: The King Who Refused to Kiss the Ground #shorts
+3. `out/m-short3-loan.mp4`: The Richest King Had to Ask for a Loan #shorts
+
+They use only claims from the main script; the same weaker claims apply.
+
 ## Thumbnail
 `brand/volt/thumbnails/new3_mansamusa.png` ("TOO MUCH GOLD")
 

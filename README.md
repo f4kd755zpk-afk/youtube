@@ -18,7 +18,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 |---|---|---|
 | 01 | [What $100,000 Is Really Worth in America](videos/01-100k-in-america/PUBLISH.md) + 3 Shorts | Rendered; check the figures against their sources before publishing |
 | 02 | [How America's Richest Family Lost Everything](videos/02-vanderbilt/PUBLISH.md) + 3 Shorts | Rendered; check the weaker claims in its PUBLISH.md before publishing |
-| 03 | [The King So Rich He "Broke" an Economy](videos/03-mansa-musa/PUBLISH.md) | Rendered; check the weaker claims in its PUBLISH.md before publishing |
+| 03 | [The King So Rich He "Broke" an Economy](videos/03-mansa-musa/PUBLISH.md) + 3 Shorts | Rendered; check the weaker claims in its PUBLISH.md before publishing |
 
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
