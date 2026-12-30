@@ -1,1 +1,599 @@
-{"total": 42.394083333333334, "lines": [[0.5, 2.4432083333333336, "This raccoon just robbed a bank."], [2.7932083333333333, 4.431333333333333, "He feels like a millionaire."], [5.181333333333333, 6.055499999999999, "He is not."], [6.855499999999999, 14.2025, "In twenty nineteen, the FBI put the average bank robbery at four thousand, two hundred and thirteen dollars."], [14.552499999999998, 19.3285, "And if he gets caught? The average federal robbery sentence is nine years."], [19.6785, 20.930458333333334, "So let's do the math."], [21.280458333333332, 24.69258333333333, "Four thousand dollars. Nine years behind bars."], [25.042583333333333, 27.482125, "That works out to about five cents an hour."], [28.282125, 32.49529166666667, "Meet Penny. She's a forensic accountant, and she can smell a bad deal."], [32.84529166666667, 35.030208333333334, "Meet Rocco. He is the bad deal."], [35.380208333333336, 40.244083333333336, "This is The Crime Receipt. Every crime gets a bill. Let's add this one up."]]}
+{
+"total": 484.9382083333334,
+"lines": [
+{
+"id": "h1",
+"s": 0.5,
+"e": 2.4432083333333336,
+"text": "This raccoon just robbed a bank."
+},
+{
+"id": "h2",
+"s": 2.7932083333333333,
+"e": 4.431333333333333,
+"text": "He feels like a millionaire."
+},
+{
+"id": "h3",
+"s": 5.181333333333333,
+"e": 6.055499999999999,
+"text": "He is not."
+},
+{
+"id": "h4",
+"s": 6.855499999999999,
+"e": 14.2025,
+"text": "In twenty nineteen, the FBI put the average bank robbery at four thousand, two hundred and thirteen dollars."
+},
+{
+"id": "h5",
+"s": 14.552499999999998,
+"e": 19.3285,
+"text": "And if he gets caught? The average federal robbery sentence is nine years."
+},
+{
+"id": "h6",
+"s": 19.6785,
+"e": 20.930458333333334,
+"text": "So let's do the math."
+},
+{
+"id": "h7",
+"s": 21.280458333333332,
+"e": 24.69258333333333,
+"text": "Four thousand dollars. Nine years behind bars."
+},
+{
+"id": "h8",
+"s": 25.042583333333333,
+"e": 27.482125,
+"text": "That works out to about five cents an hour."
+},
+{
+"id": "h9",
+"s": 28.282125,
+"e": 32.49529166666667,
+"text": "Meet Penny. She's a forensic accountant, and she can smell a bad deal."
+},
+{
+"id": "h10",
+"s": 32.84529166666667,
+"e": 35.030208333333334,
+"text": "Meet Rocco. He is the bad deal."
+},
+{
+"id": "h11",
+"s": 35.380208333333336,
+"e": 40.244083333333336,
+"text": "This is The Crime Receipt. Every crime gets a bill. Let's add this one up."
+},
+{
+"id": "a0",
+"s": 41.144083333333334,
+"e": 42.46958333333333,
+"text": "Line one. The loot."
+},
+{
+"id": "a1",
+"s": 43.069583333333334,
+"e": 46.95908333333333,
+"text": "In the movies, robbers walk into a giant vault full of cash."
+},
+{
+"id": "a2",
+"s": 47.309083333333334,
+"e": 53.67283333333333,
+"text": "In real life, more than half of American bank robberies in twenty twenty-three were note jobs."
+},
+{
+"id": "a3",
+"s": 54.02283333333333,
+"e": 59.22908333333333,
+"text": "No drill. No laser beams. Just a piece of paper that says: give me the money."
+},
+{
+"id": "a4",
+"s": 59.57908333333333,
+"e": 62.01866666666666,
+"text": "And a teller's drawer is not a treasure chest."
+},
+{
+"id": "a5",
+"s": 62.36866666666666,
+"e": 66.39404166666667,
+"text": "Most banks take cash out of the drawers when it reaches a set amount."
+},
+{
+"id": "a6",
+"s": 66.74404166666666,
+"e": 73.09908333333333,
+"text": "Some keep the rest in safes that open on a timer. Even the people who work there can't open them quickly."
+},
+{
+"id": "a7",
+"s": 73.44908333333333,
+"e": 80.24779166666667,
+"text": "So Rocco gets whatever is in the drawer. That's how you end up with an average of about four thousand dollars."
+},
+{
+"id": "a8",
+"s": 80.59779166666667,
+"e": 82.97558333333333,
+"text": "Now let's put that next to an honest job."
+},
+{
+"id": "a9",
+"s": 83.32558333333333,
+"e": 90.03070833333332,
+"text": "The typical full-time worker in America earns one thousand, two hundred and thirty-two dollars a week."
+},
+{
+"id": "a10",
+"s": 90.38070833333333,
+"e": 95.43941666666666,
+"text": "So the average bank robbery is worth about three and a half weeks of normal work."
+},
+{
+"id": "m1",
+"s": 95.78941666666667,
+"e": 105.9865,
+"text": "Even at the federal minimum wage, seven twenty-five an hour, you'd earn the same money in under fifteen weeks. No mask. No police. No nine years."
+},
+{
+"id": "a11",
+"s": 106.3365,
+"e": 109.303375,
+"text": "Rocco risked everything for less than one month's pay."
+},
+{
+"id": "s1",
+"s": 109.653375,
+"e": 111.71458333333334,
+"text": "And it gets worse if he brings friends."
+},
+{
+"id": "s2",
+"s": 112.06458333333333,
+"e": 117.902,
+"text": "One robber keeps all four thousand. Two robbers get about two thousand, one hundred each."
+},
+{
+"id": "s3",
+"s": 118.252,
+"e": 124.004125,
+"text": "Add a getaway driver, and a lookout, and now it's about one thousand dollars per raccoon."
+},
+{
+"id": "s4",
+"s": 124.354125,
+"e": 130.13891666666666,
+"text": "That's less than one normal week at work. And at a normal job, nobody has to wear a mask."
+},
+{
+"id": "a12",
+"s": 130.48891666666665,
+"e": 132.3684583333333,
+"text": "And that's only if he gets to keep it."
+},
+{
+"id": "b0",
+"s": 133.2684583333333,
+"e": 135.30766666666665,
+"text": "Line two. The money fights back."
+},
+{
+"id": "b1",
+"s": 135.90766666666664,
+"e": 138.98679166666665,
+"text": "Because some of those bills are not what they look like."
+},
+{
+"id": "b2",
+"s": 139.33679166666664,
+"e": 146.25549999999998,
+"text": "First, there's bait money. The bank already has the serial numbers written down. Spend it, and you leave a trail."
+},
+{
+"id": "b3",
+"s": 146.60549999999998,
+"e": 152.95766666666665,
+"text": "Then there's the dye pack. It looks like a normal stack of cash. But inside, there's a small device."
+},
+{
+"id": "b4",
+"s": 153.30766666666665,
+"e": 157.93295833333332,
+"text": "Carry it out of the door, and a timer starts. About ten seconds later..."
+},
+{
+"id": "b5",
+"s": 159.43295833333332,
+"e": 162.3144583333333,
+"text": "Red dye. On the money. On the bag. And on Rocco."
+},
+{
+"id": "b6",
+"s": 162.91445833333333,
+"e": 169.38570833333333,
+"text": "It can also reach about four hundred degrees Fahrenheit. So your pocket is a terrible place to keep it."
+},
+{
+"id": "b7",
+"s": 169.73570833333332,
+"e": 174.82899999999998,
+"text": "And then there's the quiet one. A thin GPS tracker, hidden between the bills."
+},
+{
+"id": "b8",
+"s": 175.17899999999997,
+"e": 180.69341666666665,
+"text": "It sleeps in the drawer. When the cash moves, it wakes up, and tells the police where it is."
+},
+{
+"id": "b9",
+"s": 181.04341666666664,
+"e": 186.17183333333332,
+"text": "In one robbery in Aurora, officers found a suspect about twenty minutes later."
+},
+{
+"id": "b10",
+"s": 186.52183333333332,
+"e": 190.94099999999997,
+"text": "Rocco thought he was stealing the money. Really, the money was following him."
+},
+{
+"id": "c0",
+"s": 191.84099999999998,
+"e": 193.3754583333333,
+"text": "Line three. The odds."
+},
+{
+"id": "c1",
+"s": 193.9754583333333,
+"e": 199.44020833333332,
+"text": "Now Rocco has a new plan. If one robbery pays too little, just do more of them."
+},
+{
+"id": "c2",
+"s": 199.7902083333333,
+"e": 201.13854166666664,
+"text": "Penny has bad news."
+},
+{
+"id": "c3",
+"s": 201.48854166666663,
+"e": 207.57608333333332,
+"text": "In twenty twelve, three economists published a study of real robbery records from British banks."
+},
+{
+"id": "c4",
+"s": 207.9260833333333,
+"e": 211.30049999999997,
+"text": "About one raid in three earned the robbers nothing at all."
+},
+{
+"id": "c5",
+"s": 211.65049999999997,
+"e": 215.22054166666663,
+"text": "And about one raid in five ended with somebody getting caught."
+},
+{
+"id": "c6",
+"s": 215.57054166666663,
+"e": 220.0564583333333,
+"text": "One in five doesn't sound so bad. But watch what happens when you repeat it."
+},
+{
+"id": "c7",
+"s": 220.4064583333333,
+"e": 224.27570833333328,
+"text": "After one robbery, your chance of being caught is twenty percent."
+},
+{
+"id": "c8",
+"s": 224.62570833333328,
+"e": 226.07554166666662,
+"text": "After two, thirty-six."
+},
+{
+"id": "c9",
+"s": 226.42554166666662,
+"e": 228.12399999999994,
+"text": "After three, almost fifty."
+},
+{
+"id": "c10",
+"s": 228.47399999999996,
+"e": 230.59429166666663,
+"text": "And after four, fifty-nine percent."
+},
+{
+"id": "c11",
+"s": 230.94429166666663,
+"e": 234.63216666666662,
+"text": "Four robberies, and you're more likely to be in a cell than at home."
+},
+{
+"id": "c12",
+"s": 234.98216666666661,
+"e": 240.9568333333333,
+"text": "And those British banks actually paid better. The average American robber took home a lot less."
+},
+{
+"id": "c13",
+"s": 241.3068333333333,
+"e": 245.97524999999996,
+"text": "The economists had a very technical word for the return on a bank robbery."
+},
+{
+"id": "c14",
+"s": 246.67524999999995,
+"e": 247.35162499999996,
+"text": "Rubbish."
+},
+{
+"id": "t1",
+"s": 248.45162499999995,
+"e": 251.33737499999995,
+"text": "And banks are a terrible place to stay anonymous."
+},
+{
+"id": "t2",
+"s": 251.83737499999995,
+"e": 256.82387499999993,
+"text": "There are cameras at the door, cameras at the counter, and a room full of witnesses."
+},
+{
+"id": "t3",
+"s": 257.17387499999995,
+"e": 263.14624999999995,
+"text": "And if you wrote a note, congratulations. You just gave the police a sample of your handwriting."
+},
+{
+"id": "t4",
+"s": 263.49625,
+"e": 269.972625,
+"text": "Back in two thousand and six, the FBI said that fifty-nine percent of bank robberies were solved."
+},
+{
+"id": "t5",
+"s": 270.32262499999996,
+"e": 273.96937499999996,
+"text": "For robberies in general, it was only about one in four."
+},
+{
+"id": "t7",
+"s": 274.319375,
+"e": 278.522875,
+"text": "So out of every ten bank robberies, about six ended up solved."
+},
+{
+"id": "t6",
+"s": 278.87287499999996,
+"e": 284.0482083333333,
+"text": "So out of all the places to rob, Rocco picked the one that is best at catching him."
+},
+{
+"id": "d0",
+"s": 284.9482083333333,
+"e": 286.54516666666666,
+"text": "Line four. The professional."
+},
+{
+"id": "d1",
+"s": 287.1451666666666,
+"e": 292.8838333333333,
+"text": "Okay. But those are amateurs. What about one of the best bank robbers in American history?"
+},
+{
+"id": "d2",
+"s": 293.2338333333333,
+"e": 298.3350833333333,
+"text": "His name was Carl Gugasian. He was an engineer, and he knew his statistics."
+},
+{
+"id": "d3",
+"s": 298.6850833333333,
+"e": 303.6845833333333,
+"text": "He liked Friday nights, just before closing time, in the dark months of the year."
+},
+{
+"id": "d4",
+"s": 304.0345833333333,
+"e": 311.1514166666666,
+"text": "So the FBI called him the Friday Night Bank Robber. For years, they had no idea who he really was."
+},
+{
+"id": "d5",
+"s": 311.5014166666666,
+"e": 317.3377083333333,
+"text": "In about thirty years, he robbed more than fifty banks, and took more than two million dollars."
+},
+{
+"id": "d6",
+"s": 317.68770833333326,
+"e": 320.1072499999999,
+"text": "Two million! Rocco is very excited."
+},
+{
+"id": "d7",
+"s": 320.45724999999993,
+"e": 322.0523749999999,
+"text": "But Penny is already typing."
+},
+{
+"id": "d8",
+"s": 322.65237499999995,
+"e": 328.12566666666663,
+"text": "Two million dollars, over thirty years, is about sixty-seven thousand dollars a year."
+},
+{
+"id": "d9",
+"s": 328.4756666666666,
+"e": 334.4004166666666,
+"text": "Then two boys found some of his secret papers, sealed in plastic pipes, hidden in a drain."
+},
+{
+"id": "d10",
+"s": 334.7504166666666,
+"e": 343.1611249999999,
+"text": "In two thousand and two, he was arrested. He got seventeen years, and he came out in twenty seventeen, at the age of sixty-nine."
+},
+{
+"id": "d11",
+"s": 343.51112499999994,
+"e": 348.37520833333326,
+"text": "So we have to add about fifteen years behind bars, with no income at all."
+},
+{
+"id": "d12",
+"s": 348.7252083333333,
+"e": 355.3454583333333,
+"text": "Now it's two million dollars, over forty-five years. That's about forty-four thousand dollars a year."
+},
+{
+"id": "d13",
+"s": 355.6954583333333,
+"e": 359.9423333333333,
+"text": "Today, the typical full-time worker makes about sixty-four thousand."
+},
+{
+"id": "d14",
+"s": 360.2923333333333,
+"e": 367.8847083333333,
+"text": "To be fair, his dollars were older, and old dollars bought more. But he also paid with fifteen years of his life."
+},
+{
+"id": "d15",
+"s": 368.23470833333334,
+"e": 369.55033333333336,
+"text": "And he was one of the best."
+},
+{
+"id": "e0",
+"s": 370.55033333333336,
+"e": 372.8049166666667,
+"text": "Line five. The one-dollar robbery."
+},
+{
+"id": "e1",
+"s": 373.4049166666667,
+"e": 378.615,
+"text": "In June twenty eleven, a man in North Carolina handed a bank teller a note."
+},
+{
+"id": "e2",
+"s": 378.96500000000003,
+"e": 380.36537500000003,
+"text": "He asked for one dollar."
+},
+{
+"id": "e3",
+"s": 381.065375,
+"e": 383.6395416666667,
+"text": "Then he sat down, and waited for the police."
+},
+{
+"id": "e4",
+"s": 383.9895416666667,
+"e": 392.1842916666667,
+"text": "He was sick, he had no job, and he had no health insurance. He said he wanted to go to jail, because in jail he could see a doctor."
+},
+{
+"id": "e5",
+"s": 392.5342916666667,
+"e": 396.73008333333337,
+"text": "It might be the only robbery in this video that went exactly to plan."
+},
+{
+"id": "e6",
+"s": 397.0800833333334,
+"e": 401.3957083333334,
+"text": "And that says a lot more about medical bills than it does about banks."
+},
+{
+"id": "f0",
+"s": 402.3957083333334,
+"e": 404.77191666666675,
+"text": "Okay, Penny. Print the final receipt."
+},
+{
+"id": "f1",
+"s": 405.47191666666674,
+"e": 408.9022500000001,
+"text": "The loot: four thousand, two hundred and thirteen dollars."
+},
+{
+"id": "f2",
+"s": 409.25225000000006,
+"e": 416.1543750000001,
+"text": "Now subtract nine years of normal paychecks. That's about five hundred and seventy-six thousand dollars."
+},
+{
+"id": "f3",
+"s": 416.50437500000004,
+"e": 420.98650000000004,
+"text": "Final balance: minus five hundred and seventy-two thousand dollars."
+},
+{
+"id": "f4",
+"s": 421.8865,
+"e": 426.000375,
+"text": "That's what an average bank robbery can really cost you, if you get caught."
+},
+{
+"id": "f5",
+"s": 426.350375,
+"e": 428.0235833333333,
+"text": "So why do people still do it?"
+},
+{
+"id": "f6",
+"s": 428.37358333333333,
+"e": 431.75958333333335,
+"text": "Maybe because they only read the first line of the receipt."
+},
+{
+"id": "g1",
+"s": 432.45958333333334,
+"e": 440.31395833333335,
+"text": "There's a famous story about Willie Sutton, who stole about two million dollars. A reporter asked him why he robbed banks."
+},
+{
+"id": "g2",
+"s": 440.66395833333337,
+"e": 443.0796666666667,
+"text": "And he said: because that's where the money is."
+},
+{
+"id": "g3",
+"s": 443.6796666666667,
+"e": 447.1534166666667,
+"text": "It's a great line. But Sutton later wrote that he never said it."
+},
+{
+"id": "g4",
+"s": 447.50341666666674,
+"e": 451.7073333333334,
+"text": "What we do know is that he spent more than half of his adult life in prison."
+},
+{
+"id": "g5",
+"s": 452.0573333333334,
+"e": 456.1566250000001,
+"text": "So yes, the money is in the bank. But the bill always comes later."
+},
+{
+"id": "z1",
+"s": 457.0566250000001,
+"e": 463.8034583333334,
+"text": "Which crime should Penny check next? Fake money, stolen art, or cheating a casino? Tell us in the comments."
+},
+{
+"id": "z2",
+"s": 464.15345833333345,
+"e": 468.58820833333345,
+"text": "Subscribe to The Crime Receipt. And whatever you do... keep your receipt."
+}
+]
+}
