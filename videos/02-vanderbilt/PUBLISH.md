@@ -1,28 +1,28 @@
 # How America's Richest Family Lost Everything
 
-Status: script written, not voiced or animated yet.
+Status: rendered (9:49), `out/vanderbilt.mp4`. Upload `subtitles.srt` with it.
 
 ## Description
 ```text
 The Vanderbilts were once the richest family in America. In 1972, their palace by the ocean was sold for $365,000. Volt follows the money: who made it, who spent it, and what is left.
 
 0:00 A palace for $365,000
-0:31 The boy with a boat
-1:42 The richest man in America
-1:59 The will
-2:53 $200 million
-3:19 The pizza problem
-3:52 One very expensive party
-4:46 The palaces
-5:41 The bills
-6:45 Reggie
-7:58 Losing the railroad
-8:37 Gloria
-9:21 Who spent it?
+0:30 The boy with a boat
+1:32 The richest man in America
+1:52 The will
+2:39 $200 million
+3:03 The pizza problem
+3:36 One very expensive party
+4:26 The palaces
+5:18 The bills
+6:18 Reggie
+7:23 Losing the railroad
+8:02 Gloria
+8:39 Who spent it?
 
 Sources: Wikipedia, Biltmore, Museum of the City of New York, WealthManagement.com, Minneapolis Fed (prices).
 ```
-The times are estimates from the word count. Replace them after the voice is recorded.
+The times come from the recorded voice (`cues.json`). The last 12 seconds are an empty end card for two YouTube end-screen videos.
 
 ## Thumbnail
 `brand/volt/thumbnails/new2_vanderbilt.png` ("$200M GONE"). $200 million is the 1885 newspaper estimate of the fortune, so it is in the dollars of that time.
