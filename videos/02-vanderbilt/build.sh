@@ -10,3 +10,5 @@ for i in 0 1 2 3; do a=$((i*q)); b=$(((i+1)*q)); if [ $i = 3 ]; then b=$N; fi; n
 for p in "${pids[@]}"; do wait "$p"; done
 printf "file p%d.mp4\n" 0 1 2 3 > build/parts.txt
 ffmpeg -y -loglevel error -f concat -i build/parts.txt -i build/mix.wav -c:v copy -af loudnorm=I=-14:TP=-2.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart "$OUT/vanderbilt.mp4"
+$PY stts.py
+node shorts.js s1 "$OUT/v-short1-palace.mp4" & node shorts.js s2 "$OUT/v-short2-party.mp4" & node shorts.js s3 "$OUT/v-short3-pizza.mp4" & wait

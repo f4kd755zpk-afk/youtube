@@ -24,6 +24,14 @@ Sources: Wikipedia, Biltmore, Museum of the City of New York, WealthManagement.c
 ```
 The times come from the recorded voice (`cues.json`). The last 12 seconds are an empty end card for two YouTube end-screen videos.
 
+## Shorts
+Set the main video as the related video of each Short.
+1. `out/v-short1-palace.mp4`: The Palace That Sold for Less Than Its Land #shorts
+2. `out/v-short2-party.mp4`: The $9 Million Party for One Woman #shorts
+3. `out/v-short3-pizza.mp4`: How to Lose $200 Million With a Pizza #shorts
+
+The prices in Short 1 ($450,000 in 1885, $365,000 in 1972) are not adjusted for inflation. "Almost $9 million" in Short 2 is a reported cost in today's dollars.
+
 ## Thumbnail
 `brand/volt/thumbnails/new2_vanderbilt.png` ("$200M GONE"). $200 million is the 1885 newspaper estimate of the fortune, so it is in the dollars of that time.
 
