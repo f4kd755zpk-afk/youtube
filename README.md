@@ -18,6 +18,7 @@ Finished videos go to `out/`. Videos, models and installed packages are not stor
 | 02 | Living on Minimum Wage: Texas vs California | Next (announced at the end of 01) |
 | 13 | Volt acts out a Kyrgyz talk, "Эки нерсенин дарысы жок" (vertical; `videos/13-volt-eki-nerse/build.sh <source clip>`) | Rendered |
 | 14 | Volt acts out a Kyrgyz talk, "Өмүр адамдын эң кымбат нерсеси" (vertical; `videos/14-volt-omur/build.sh <source clip>`) | Rendered; get permission for the source voice before publishing |
+| 15 | Volt acts out a Kyrgyz talk, "Бир жер тосулдубу, он жер ачылат" (vertical; `videos/15-volt-on-jer/build.sh <source clip>`) | Rendered; get permission for the source voice before publishing |
 
 ## Files in a video folder
 - `script.json`, `shorts.json`: narration text
