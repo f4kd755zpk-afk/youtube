@@ -56,4 +56,4 @@ if not K:
             parts[-1]=(parts[-1]+' '+w).strip()
         L=sum(map(len,parts));p=c['s']
         for x in parts: d=(c['e']-c['s'])*len(x)/L;o.append((p,p+d,x));p+=d
-    open('subtitles.srt','w').write('\n'.join(f"{i+1}\n{ts(a)} --> {ts(b+.1)}\n{x}\n" for i,(a,b,x) in enumerate(o)))
+    open('subtitles.srt','w').write('\n'.join(f"{i+1}\n{ts(a)} --> {ts(min(b+.1,o[i+1][0]) if i+1<len(o) else b+.1)}\n{x}\n" for i,(a,b,x) in enumerate(o)))

@@ -11,7 +11,7 @@ He feels like a millionaire.
 He is not.
 
 4
-00:00:06,855 --> 00:00:12,311
+00:00:06,855 --> 00:00:12,211
 In twenty nineteen, the FBI put the average bank robbery at four thousand, two
 
 5
@@ -43,7 +43,7 @@ Meet Penny. She's a forensic accountant, and she can smell a bad deal.
 Meet Rocco. He is the bad deal.
 
 12
-00:00:35,380 --> 00:00:38,878
+00:00:35,380 --> 00:00:38,778
 This is The Crime Receipt. Every crime gets a bill.
 
 13
@@ -59,7 +59,7 @@ Line one. The loot.
 In the movies, robbers walk into a giant vault full of cash.
 
 16
-00:00:47,309 --> 00:00:52,746
+00:00:47,309 --> 00:00:52,646
 In real life, more than half of American bank robberies in twenty twenty-three
 
 17
@@ -79,7 +79,7 @@ And a teller's drawer is not a treasure chest.
 Most banks take cash out of the drawers when it reaches a set amount.
 
 21
-00:01:06,744 --> 00:01:09,838
+00:01:06,744 --> 00:01:09,738
 Some keep the rest in safes that open on a timer.
 
 22
@@ -87,7 +87,7 @@ Some keep the rest in safes that open on a timer.
 Even the people who work there can't open them quickly.
 
 23
-00:01:13,449 --> 00:01:16,044
+00:01:13,449 --> 00:01:15,944
 So Rocco gets whatever is in the drawer.
 
 24
@@ -99,7 +99,7 @@ That's how you end up with an average of about four thousand dollars.
 Now let's put that next to an honest job.
 
 26
-00:01:23,325 --> 00:01:28,404
+00:01:23,325 --> 00:01:28,304
 The typical full-time worker in America earns one thousand, two hundred and
 
 27
@@ -111,11 +111,11 @@ thirty-two dollars a week.
 So the average bank robbery is worth about three and a half weeks of normal work.
 
 29
-00:01:35,789 --> 00:01:41,594
+00:01:35,789 --> 00:01:41,494
 Even at the federal minimum wage, seven twenty-five an hour, you'd earn the same
 
 30
-00:01:41,494 --> 00:01:44,303
+00:01:41,494 --> 00:01:44,203
 money in under fifteen weeks. No mask.
 
 31
@@ -131,7 +131,7 @@ Rocco risked everything for less than one month's pay.
 And it gets worse if he brings friends.
 
 34
-00:01:52,064 --> 00:01:57,139
+00:01:52,064 --> 00:01:57,039
 One robber keeps all four thousand. Two robbers get about two thousand, one
 
 35
@@ -139,7 +139,7 @@ One robber keeps all four thousand. Two robbers get about two thousand, one
 hundred each.
 
 36
-00:01:58,251 --> 00:02:03,581
+00:01:58,251 --> 00:02:03,481
 Add a getaway driver, and a lookout, and now it's about one thousand dollars per
 
 37
@@ -147,7 +147,7 @@ Add a getaway driver, and a lookout, and now it's about one thousand dollars per
 raccoon.
 
 38
-00:02:04,354 --> 00:02:07,149
+00:02:04,354 --> 00:02:07,049
 That's less than one normal week at work.
 
 39
@@ -167,7 +167,7 @@ Line two. The money fights back.
 Because some of those bills are not what they look like.
 
 43
-00:02:19,336 --> 00:02:24,378
+00:02:19,336 --> 00:02:24,278
 First, there's bait money. The bank already has the serial numbers written down.
 
 44
@@ -175,7 +175,7 @@ First, there's bait money. The bank already has the serial numbers written down.
 Spend it, and you leave a trail.
 
 45
-00:02:26,605 --> 00:02:30,811
+00:02:26,605 --> 00:02:30,711
 Then there's the dye pack. It looks like a normal stack of cash.
 
 46
@@ -183,7 +183,7 @@ Then there's the dye pack. It looks like a normal stack of cash.
 But inside, there's a small device.
 
 47
-00:02:33,307 --> 00:02:36,339
+00:02:33,307 --> 00:02:36,239
 Carry it out of the door, and a timer starts.
 
 48
@@ -195,7 +195,7 @@ About ten seconds later...
 Red dye. On the money. On the bag. And on Rocco.
 
 50
-00:02:42,914 --> 00:02:46,567
+00:02:42,914 --> 00:02:46,467
 It can also reach about four hundred degrees Fahrenheit.
 
 51
@@ -207,7 +207,7 @@ So your pocket is a terrible place to keep it.
 And then there's the quiet one. A thin GPS tracker, hidden between the bills.
 
 53
-00:02:55,178 --> 00:03:00,066
+00:02:55,178 --> 00:02:59,966
 It sleeps in the drawer. When the cash moves, it wakes up, and tells the police
 
 54
@@ -219,7 +219,7 @@ where it is.
 In one robbery in Aurora, officers found a suspect about twenty minutes later.
 
 56
-00:03:06,521 --> 00:03:08,947
+00:03:06,521 --> 00:03:08,847
 Rocco thought he was stealing the money.
 
 57
@@ -239,7 +239,7 @@ Now Rocco has a new plan. If one robbery pays too little, just do more of them.
 Penny has bad news.
 
 61
-00:03:21,488 --> 00:03:26,778
+00:03:21,488 --> 00:03:26,678
 In twenty twelve, three economists published a study of real robbery records from
 
 62
@@ -279,7 +279,7 @@ And after four, fifty-nine percent.
 Four robberies, and you're more likely to be in a cell than at home.
 
 71
-00:03:54,982 --> 00:03:57,942
+00:03:54,982 --> 00:03:57,842
 And those British banks actually paid better.
 
 72
@@ -299,7 +299,7 @@ Rubbish.
 And banks are a terrible place to stay anonymous.
 
 76
-00:04:11,837 --> 00:04:16,323
+00:04:11,837 --> 00:04:16,223
 There are cameras at the door, cameras at the counter, and a room full of
 
 77
@@ -307,7 +307,7 @@ There are cameras at the door, cameras at the counter, and a room full of
 witnesses.
 
 78
-00:04:17,173 --> 00:04:19,851
+00:04:17,173 --> 00:04:19,751
 And if you wrote a note, congratulations.
 
 79
@@ -315,7 +315,7 @@ And if you wrote a note, congratulations.
 You just gave the police a sample of your handwriting.
 
 80
-00:04:23,496 --> 00:04:28,588
+00:04:23,496 --> 00:04:28,488
 Back in two thousand and six, the FBI said that fifty-nine percent of bank
 
 81
@@ -331,7 +331,7 @@ For robberies in general, it was only about one in four.
 So out of every ten bank robberies, about six ended up solved.
 
 84
-00:04:38,872 --> 00:04:43,895
+00:04:38,872 --> 00:04:43,795
 So out of all the places to rob, Rocco picked the one that is best at catching
 
 85
@@ -343,7 +343,7 @@ him.
 Line four. The professional.
 
 87
-00:04:47,145 --> 00:04:52,467
+00:04:47,145 --> 00:04:52,367
 Okay. But those are amateurs. What about one of the best bank robbers in American
 
 88
@@ -359,7 +359,7 @@ His name was Carl Gugasian. He was an engineer, and he knew his statistics.
 He liked Friday nights, just before closing time, in the dark months of the year.
 
 91
-00:05:04,034 --> 00:05:07,876
+00:05:04,034 --> 00:05:07,776
 So the FBI called him the Friday Night Bank Robber.
 
 92
@@ -367,7 +367,7 @@ So the FBI called him the Friday Night Bank Robber.
 For years, they had no idea who he really was.
 
 93
-00:05:11,501 --> 00:05:16,444
+00:05:11,501 --> 00:05:16,344
 In about thirty years, he robbed more than fifty banks, and took more than two
 
 94
@@ -383,7 +383,7 @@ Two million! Rocco is very excited.
 But Penny is already typing.
 
 97
-00:05:22,652 --> 00:05:27,899
+00:05:22,652 --> 00:05:27,799
 Two million dollars, over thirty years, is about sixty-seven thousand dollars a
 
 98
@@ -391,7 +391,7 @@ Two million dollars, over thirty years, is about sixty-seven thousand dollars a
 year.
 
 99
-00:05:28,475 --> 00:05:33,967
+00:05:28,475 --> 00:05:33,867
 Then two boys found some of his secret papers, sealed in plastic pipes, hidden in
 
 100
@@ -399,11 +399,11 @@ Then two boys found some of his secret papers, sealed in plastic pipes, hidden i
 a drain.
 
 101
-00:05:34,750 --> 00:05:37,587
+00:05:34,750 --> 00:05:37,487
 In two thousand and two, he was arrested.
 
 102
-00:05:37,487 --> 00:05:42,526
+00:05:37,487 --> 00:05:42,426
 He got seventeen years, and he came out in twenty seventeen, at the age of
 
 103
@@ -415,7 +415,7 @@ sixty-nine.
 So we have to add about fifteen years behind bars, with no income at all.
 
 105
-00:05:48,725 --> 00:05:52,267
+00:05:48,725 --> 00:05:52,167
 Now it's two million dollars, over forty-five years.
 
 106
@@ -427,7 +427,7 @@ That's about forty-four thousand dollars a year.
 Today, the typical full-time worker makes about sixty-four thousand.
 
 108
-00:06:00,292 --> 00:06:04,730
+00:06:00,292 --> 00:06:04,630
 To be fair, his dollars were older, and old dollars bought more.
 
 109
@@ -455,7 +455,7 @@ He asked for one dollar.
 Then he sat down, and waited for the police.
 
 115
-00:06:23,989 --> 00:06:27,808
+00:06:23,989 --> 00:06:27,708
 He was sick, he had no job, and he had no health insurance.
 
 116
@@ -479,7 +479,7 @@ Okay, Penny. Print the final receipt.
 The loot: four thousand, two hundred and thirteen dollars.
 
 121
-00:06:49,252 --> 00:06:52,300
+00:06:49,252 --> 00:06:52,200
 Now subtract nine years of normal paychecks.
 
 122
@@ -503,7 +503,7 @@ So why do people still do it?
 Maybe because they only read the first line of the receipt.
 
 127
-00:07:12,459 --> 00:07:17,752
+00:07:12,459 --> 00:07:17,652
 There's a famous story about Willie Sutton, who stole about two million dollars.
 
 128
@@ -527,11 +527,11 @@ What we do know is that he spent more than half of his adult life in prison.
 So yes, the money is in the bank. But the bill always comes later.
 
 133
-00:07:37,056 --> 00:07:39,469
+00:07:37,056 --> 00:07:39,369
 Which crime should Penny check next?
 
 134
-00:07:39,369 --> 00:07:42,361
+00:07:39,369 --> 00:07:42,261
 Fake money, stolen art, or cheating a casino?
 
 135
@@ -539,7 +539,7 @@ Fake money, stolen art, or cheating a casino?
 Tell us in the comments.
 
 136
-00:07:44,153 --> 00:07:47,579
+00:07:44,153 --> 00:07:47,479
 Subscribe to The Crime Receipt. And whatever you do...
 
 137

@@ -6,6 +6,7 @@ Separate YouTube channel (working name), unrelated to Volt: animated stories abo
 - `brand/`: avatar, banner, character sheet; rebuild with `node brand/brand.js`
 - `01-bank-robber/`: video 1, "Why Most Bank Robbers Earn Less Than You" (8:05), thumbnail, subtitles and 3 Shorts. Titles, description and sources are in its `PUBLISH.md`
 - `02-fake-money/`: video 2, "Why Fake Money Is a Terrible Business" (8:07), with the same set of files
+- `UPLOAD.md`: upload order, titles, descriptions and tags for videos 1 and 2
 - `lib/`: shared stage, renderer, voice and audio scripts used from video 2 on
 
 ## Build video 2
