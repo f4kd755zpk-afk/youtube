@@ -1,0 +1,611 @@
+{
+"total": 486.9329999999999,
+"lines": [
+{
+"id": "h1",
+"s": 0.5,
+"e": 3.1348333333333334,
+"text": "This raccoon just printed one million dollars."
+},
+{
+"id": "h2",
+"s": 3.4848333333333334,
+"e": 5.979625,
+"text": "He feels like the richest raccoon on Earth."
+},
+{
+"id": "h3",
+"s": 6.679625,
+"e": 7.553791666666666,
+"text": "He is not."
+},
+{
+"id": "h4",
+"s": 8.353791666666666,
+"e": 13.901625,
+"text": "The money is fake. And fake money has a strange problem. It's never worth what it says."
+},
+{
+"id": "h5",
+"s": 14.251624999999999,
+"e": 22.572541666666666,
+"text": "In twenty twenty-four, the typical federal counterfeiting case in America was worth about seven thousand, three hundred dollars."
+},
+{
+"id": "h6",
+"s": 22.922541666666667,
+"e": 25.45254166666667,
+"text": "And the average sentence was seventeen months."
+},
+{
+"id": "h7",
+"s": 26.052541666666666,
+"e": 27.3045,
+"text": "So let's do the math."
+},
+{
+"id": "h8",
+"s": 27.6545,
+"e": 31.407333333333334,
+"text": "Seven thousand dollars. Seventeen months behind bars."
+},
+{
+"id": "h9",
+"s": 31.75733333333333,
+"e": 33.853874999999995,
+"text": "That's about fifty-nine cents an hour."
+},
+{
+"id": "h10",
+"s": 34.653875,
+"e": 38.607458333333334,
+"text": "To be fair, that's a big raise. Last time, he made five cents."
+},
+{
+"id": "h11",
+"s": 38.957458333333335,
+"e": 44.01408333333333,
+"text": "This is The Crime Receipt. Every crime gets a bill. Penny, let's check this one."
+},
+{
+"id": "a0",
+"s": 44.91408333333334,
+"e": 46.473125,
+"text": "Line one. The discount."
+},
+{
+"id": "a1",
+"s": 47.073125000000005,
+"e": 50.94283333333334,
+"text": "Rocco has a million dollars. So he should be a millionaire, right?"
+},
+{
+"id": "a2",
+"s": 51.292833333333334,
+"e": 53.45125,
+"text": "Penny would like to see the first problem."
+},
+{
+"id": "a3",
+"s": 53.80125,
+"e": 59.19366666666667,
+"text": "A fake twenty only works if somebody believes it. So every single bill is a risk."
+},
+{
+"id": "a4",
+"s": 59.54366666666667,
+"e": 63.42825,
+"text": "One bill, one cashier, one camera, one chance to get caught."
+},
+{
+"id": "a5",
+"s": 63.77825,
+"e": 69.22066666666666,
+"text": "To spend a million dollars in fake twenties, you'd need to do that fifty thousand times."
+},
+{
+"id": "a6",
+"s": 69.57066666666667,
+"e": 73.08095833333333,
+"text": "At ten bills a day, that would take almost fourteen years."
+},
+{
+"id": "a7",
+"s": 73.43095833333334,
+"e": 78.876125,
+"text": "So the big counterfeiters don't spend it. They sell it. And they sell it at a big discount."
+},
+{
+"id": "a8",
+"s": 79.226125,
+"e": 85.43079166666666,
+"text": "A Canadian named Frank Bourassa printed about two hundred and fifty million dollars in fake twenties."
+},
+{
+"id": "a9",
+"s": 85.78079166666666,
+"e": 91.151625,
+"text": "According to Guinness World Records, he sold them for thirty percent of the number on the bill."
+},
+{
+"id": "a10",
+"s": 91.50162499999999,
+"e": 94.25504166666666,
+"text": "So a fake twenty was worth six real dollars."
+},
+{
+"id": "a11",
+"s": 94.60504166666665,
+"e": 98.29554166666665,
+"text": "And guess who else likes to buy fake money? Undercover police."
+},
+{
+"id": "a12",
+"s": 98.79554166666665,
+"e": 100.07112499999998,
+"text": "That's how he got caught."
+},
+{
+"id": "a13",
+"s": 100.42112499999999,
+"e": 105.40183333333333,
+"text": "Now, one report says he only spent about six weeks in jail. Do you know why?"
+},
+{
+"id": "a14",
+"s": 105.75183333333332,
+"e": 110.24933333333333,
+"text": "He gave the police two hundred million dollars in fake bills that he had hidden."
+},
+{
+"id": "a15",
+"s": 110.59933333333332,
+"e": 113.85270833333333,
+"text": "So the best deal he ever made was giving it all back."
+},
+{
+"id": "b0",
+"s": 114.75270833333332,
+"e": 116.10462499999998,
+"text": "Line two. Who pays?"
+},
+{
+"id": "b1",
+"s": 116.70462499999998,
+"e": 120.75483333333331,
+"text": "Some people think fake money has no victim. It's just paper, right?"
+},
+{
+"id": "b2",
+"s": 121.10483333333332,
+"e": 122.96120833333332,
+"text": "So let's follow one fake bill."
+},
+{
+"id": "b3",
+"s": 123.31120833333331,
+"e": 129.09041666666664,
+"text": "Rocco walks into a small coffee shop. He buys a five-dollar coffee, with a fake hundred."
+},
+{
+"id": "b4",
+"s": 129.44041666666664,
+"e": 134.51929166666665,
+"text": "The owner gives him the coffee, and ninety-five dollars in change. Real change."
+},
+{
+"id": "b5",
+"s": 134.86929166666664,
+"e": 139.63679166666665,
+"text": "That night, the owner takes the hundred to the bank. And the bank says: this is fake."
+},
+{
+"id": "b6",
+"s": 139.98679166666665,
+"e": 145.3155,
+"text": "The bank keeps it. And nobody pays her back. Not the bank, and not the Secret Service."
+},
+{
+"id": "b7",
+"s": 145.66549999999998,
+"e": 149.60637499999999,
+"text": "So she lost the coffee, and she lost ninety-five real dollars."
+},
+{
+"id": "b8",
+"s": 149.95637499999998,
+"e": 152.95174999999998,
+"text": "Now say she keeps ten cents of every dollar she sells."
+},
+{
+"id": "b9",
+"s": 153.30174999999997,
+"e": 157.7322083333333,
+"text": "To earn that money back, she has to sell about two hundred more coffees."
+},
+{
+"id": "b10",
+"s": 158.0822083333333,
+"e": 160.8045,
+"text": "Two hundred coffees, to pay for one raccoon."
+},
+{
+"id": "b13",
+"s": 161.15449999999998,
+"e": 165.47687499999998,
+"text": "And Rocco? He got a free coffee, and ninety-five dollars. For now."
+},
+{
+"id": "b11",
+"s": 165.82687499999997,
+"e": 170.7714583333333,
+"text": "Fake money is a game of hot potato. The last person holding it loses."
+},
+{
+"id": "b12",
+"s": 171.1214583333333,
+"e": 173.66324999999995,
+"text": "And it's almost never the person who printed it."
+},
+{
+"id": "c0",
+"s": 174.56324999999995,
+"e": 176.0977083333333,
+"text": "Line three. The odds."
+},
+{
+"id": "c1",
+"s": 176.69770833333328,
+"e": 180.49312499999994,
+"text": "So how much fake money is out there? Check your wallet. I'll wait."
+},
+{
+"id": "c2",
+"s": 181.49312499999994,
+"e": 184.0295416666666,
+"text": "There was a time when this was a huge problem."
+},
+{
+"id": "c3",
+"s": 184.3795416666666,
+"e": 191.2895416666666,
+"text": "Just after the Civil War, between a third and a half of all the money in America was estimated to be fake."
+},
+{
+"id": "c4",
+"s": 191.6395416666666,
+"e": 195.20187499999992,
+"text": "Imagine getting paid, and half of your salary is a lie."
+},
+{
+"id": "c5",
+"s": 195.5518749999999,
+"e": 200.3886249999999,
+"text": "So in eighteen sixty-five, the government created a special team to stop it."
+},
+{
+"id": "c6",
+"s": 200.7386249999999,
+"e": 205.0476249999999,
+"text": "You know them today as the people with sunglasses, who protect the president."
+},
+{
+"id": "c7",
+"s": 205.3976249999999,
+"e": 208.6546249999999,
+"text": "The Secret Service. Their first job was fake money."
+},
+{
+"id": "c8",
+"s": 209.0046249999999,
+"e": 214.0334999999999,
+"text": "And today? In twenty twenty-five, a Federal Reserve study looked at the numbers again."
+},
+{
+"id": "c9",
+"s": 214.38349999999988,
+"e": 219.48495833333322,
+"text": "Its best estimate was about one fake bill for every eighty thousand real ones."
+},
+{
+"id": "c10",
+"s": 219.83495833333322,
+"e": 224.2994583333332,
+"text": "So if you had eighty thousand bills in your house, one of them might be fake."
+},
+{
+"id": "c11",
+"s": 224.64945833333323,
+"e": 226.66254166666656,
+"text": "And you would have a very different problem."
+},
+{
+"id": "c13",
+"s": 227.01254166666655,
+"e": 232.30833333333322,
+"text": "Here's something funny. A real hundred-dollar bill costs about eleven cents to make."
+},
+{
+"id": "c14",
+"s": 232.65833333333322,
+"e": 236.95958333333323,
+"text": "So what is the other ninety-nine dollars and eighty-nine cents? Trust."
+},
+{
+"id": "c12",
+"s": 237.55958333333322,
+"e": 244.98741666666655,
+"text": "Modern money is hard to copy, and there are millions of people checking it, every day, for free. We call them cashiers."
+},
+{
+"id": "d0",
+"s": 245.88741666666655,
+"e": 248.40545833333323,
+"text": "Line four. The worst counterfeiter ever."
+},
+{
+"id": "d1",
+"s": 249.00545833333322,
+"e": 253.3773749999999,
+"text": "In nineteen thirty-eight, a strange fake bill showed up in New York City."
+},
+{
+"id": "d2",
+"s": 253.72737499999988,
+"e": 257.35791666666654,
+"text": "It was a one-dollar bill. Who makes a fake one-dollar bill?"
+},
+{
+"id": "d3",
+"s": 257.70791666666656,
+"e": 262.6839999999999,
+"text": "And it was terrible. The paper was cheap. And Washington's name was spelled wrong."
+},
+{
+"id": "d4",
+"s": 263.1839999999999,
+"e": 264.0744999999999,
+"text": "Wahsington."
+},
+{
+"id": "d5",
+"s": 264.8744999999999,
+"e": 271.6632499999999,
+"text": "The Secret Service opened a case. Number eight eighty. And they looked for this criminal genius for ten years."
+},
+{
+"id": "d6",
+"s": 272.0132499999999,
+"e": 273.10558333333324,
+"text": "They found nothing."
+},
+{
+"id": "d7",
+"s": 273.45558333333327,
+"e": 278.8836666666666,
+"text": "Because Mister Eight Eighty was not a genius. He was an old man who collected junk."
+},
+{
+"id": "d8",
+"s": 279.2336666666666,
+"e": 284.1242916666666,
+"text": "His name was Emerich Juettner. His wife had died, and he had very little money."
+},
+{
+"id": "d9",
+"s": 284.4742916666666,
+"e": 289.54758333333325,
+"text": "So he made about ten or twelve dollars a week. And he never gave the same shop two."
+},
+{
+"id": "d17",
+"s": 289.8975833333333,
+"e": 294.2424166666666,
+"text": "In ten years, he made about five or six thousand dollars. In total."
+},
+{
+"id": "d10",
+"s": 294.5924166666666,
+"e": 302.64054166666665,
+"text": "Then, in nineteen forty-eight, there was a fire in his building. He threw his burned equipment into the street, and the snow covered it."
+},
+{
+"id": "d11",
+"s": 302.9905416666666,
+"e": 308.1044166666666,
+"text": "Some children found the funny-looking dollars, and their parents called the Secret Service."
+},
+{
+"id": "d12",
+"s": 308.4544166666666,
+"e": 315.21270833333324,
+"text": "He told the truth right away. He said he never gave anyone more than one, so nobody lost more than a dollar."
+},
+{
+"id": "d13",
+"s": 315.56270833333326,
+"e": 318.48374999999993,
+"text": "He got a year and a day in prison. And a fine."
+},
+{
+"id": "d14",
+"s": 318.8837499999999,
+"e": 319.7018749999999,
+"text": "One dollar."
+},
+{
+"id": "d15",
+"s": 320.5018749999999,
+"e": 327.0824999999999,
+"text": "Then Hollywood made a movie about him. And he made more money from the movie than from all of his fake dollars."
+},
+{
+"id": "d16",
+"s": 327.43249999999995,
+"e": 331.3709583333333,
+"text": "So the most profitable thing he ever printed was his own story."
+},
+{
+"id": "e0",
+"s": 332.2709583333333,
+"e": 334.5662083333333,
+"text": "Line five. The biggest fake of all."
+},
+{
+"id": "e1",
+"s": 335.16620833333326,
+"e": 341.8751249999999,
+"text": "In nineteen twenty-four, a man in Portugal had a much bigger idea. His name was Alves Reis."
+},
+{
+"id": "e2",
+"s": 342.22512499999993,
+"e": 345.2509166666666,
+"text": "He didn't make fake money. He made fake paperwork."
+},
+{
+"id": "e3",
+"s": 345.6009166666666,
+"e": 352.6601666666666,
+"text": "His papers said that he worked for the Bank of Portugal. And he took them to the real company that printed the real money."
+},
+{
+"id": "e4",
+"s": 353.0101666666666,
+"e": 354.1586249999999,
+"text": "And they believed him."
+},
+{
+"id": "e5",
+"s": 354.50862499999994,
+"e": 360.3310416666666,
+"text": "They printed two hundred thousand banknotes for him. Same paper, same ink, same machines."
+},
+{
+"id": "e6",
+"s": 360.6810416666666,
+"e": 363.80733333333325,
+"text": "That was almost one percent of Portugal's whole economy."
+},
+{
+"id": "e7",
+"s": 364.15733333333327,
+"e": 370.5012916666666,
+"text": "He bought a palace. He bought farms. He even started his own bank, and tried to buy the Bank of Portugal."
+},
+{
+"id": "e8",
+"s": 370.8512916666666,
+"e": 374.97304166666663,
+"text": "Nobody could tell that the notes were fake. Because, really, they weren't."
+},
+{
+"id": "e9",
+"s": 375.3230416666666,
+"e": 380.3269166666666,
+"text": "But there was one tiny mistake. Some of the serial numbers had been used before."
+},
+{
+"id": "e10",
+"s": 380.6769166666666,
+"e": 385.757125,
+"text": "In December nineteen twenty-five, an inspector found two notes with the same number."
+},
+{
+"id": "e11",
+"s": 386.257125,
+"e": 390.15820833333333,
+"text": "And it was over. In court, Reis was sentenced to twenty years."
+},
+{
+"id": "e12",
+"s": 390.65820833333333,
+"e": 397.181375,
+"text": "The country lost trust in its money, and in its government. A few months later, there was a military coup."
+},
+{
+"id": "e13",
+"s": 397.531375,
+"e": 402.760375,
+"text": "That's the real price of fake money. It doesn't just steal cash. It steals trust."
+},
+{
+"id": "f0",
+"s": 403.760375,
+"e": 406.13658333333336,
+"text": "Okay, Penny. Print the final receipt."
+},
+{
+"id": "f1",
+"s": 406.83658333333335,
+"e": 412.63866666666667,
+"text": "The fakes: seven thousand, two hundred and eighty-five dollars. That's what it says on the paper."
+},
+{
+"id": "f2",
+"s": 412.9886666666667,
+"e": 418.12070833333337,
+"text": "Sell them at thirty percent, and you get about two thousand, two hundred real dollars."
+},
+{
+"id": "f3",
+"s": 418.47070833333333,
+"e": 424.62370833333335,
+"text": "Now subtract seventeen months of normal paychecks. That's about ninety-one thousand dollars."
+},
+{
+"id": "f4",
+"s": 424.9737083333333,
+"e": 428.34820833333333,
+"text": "Final balance: minus eighty-nine thousand dollars."
+},
+{
+"id": "f5",
+"s": 429.2482083333333,
+"e": 432.94941666666665,
+"text": "And that's the average sentence. The maximum is twenty years."
+},
+{
+"id": "f6",
+"s": 433.2994166666666,
+"e": 435.96762499999994,
+"text": "So what if you find a fake bill in your own wallet?"
+},
+{
+"id": "f7",
+"s": 436.31762499999996,
+"e": 442.46916666666664,
+"text": "Don't try to spend it. If you know it's fake, that's a crime too. Give it to the police, or to your bank."
+},
+{
+"id": "f8",
+"s": 442.8191666666666,
+"e": 447.5435416666666,
+"text": "Yes, you lose the money. But you keep your freedom. And that is a very good deal."
+},
+{
+"id": "g1",
+"s": 448.4435416666666,
+"e": 453.5478749999999,
+"text": "Rocco printed a million dollars. But money is not paper. Money is a promise."
+},
+{
+"id": "g2",
+"s": 453.89787499999994,
+"e": 457.13062499999995,
+"text": "And nobody believes a promise from a raccoon in a mask."
+},
+{
+"id": "z1",
+"s": 458.03062499999993,
+"e": 465.79824999999994,
+"text": "Which crime should Penny check next? Stolen art, cheating a casino, or a fake lottery ticket? Tell us in the comments."
+},
+{
+"id": "z2",
+"s": 466.1482499999999,
+"e": 470.5829999999999,
+"text": "Subscribe to The Crime Receipt. And whatever you do... keep your receipt."
+}
+]
+}
