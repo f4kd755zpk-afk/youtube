@@ -1,0 +1,2 @@
+// node try.js <part> <parts>: draws 3 moments of every shot, reports errors and long shots
+const F=require('./film.js'),c=F.createCanvas(1920,1080),x=c.getContext('2d'),[,,p,n]=process.argv;F.ST.forEach((s,i)=>{if(i%n!=p)return;const e=(F.ST[i+1]||F.total);for(const q of[.05,.5,.95])try{F.frame(x,s+(e-s)*q)}catch(r){console.log(i,s.toFixed(1),r.stack.split('\n').slice(0,3).join('|').slice(0,260));break}if(e-s>4.8)console.log('long',i,s.toFixed(1),(e-s).toFixed(1))});
