@@ -368,15 +368,15 @@ Episode 1 of a new animated series. One year. One key. One refrigerator.
 1:17 The man in the clean coat
 1:52 $12 left
 2:42 It doesn't fall. It leaves.
-3:48 The gym
-5:07 The deal
-5:52 Day 2
-6:40 Day 6: Voss
-7:49 Day 7: 4:51 AM
-8:33 Day 8: tape
-9:18 Day 9: the piano
-11:03 Day 9: $152
-11:26 Day 10: the picture
+3:46 The gym
+5:03 The deal
+5:47 Day 2
+6:35 Day 6: Voss
+7:43 Day 7: 4:51 AM
+8:26 Day 8: tape
+9:10 Day 9: the piano
+10:54 Day 9: $152
+11:16 Day 10: the picture
 
 This is a fictional story. It is not financial or fitness advice.
 ```
