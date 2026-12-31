@@ -60,5 +60,5 @@ const sheet=wrap(1280,720,`<rect width="640" height="720" fill="#35507a"/><rect 
  <g transform="translate(960,340)"><g transform="translate(0,112)">${strong()}</g>${head('cool')}</g>
  ${big(30,700,60,'DAY 1','#fff')}${big(670,700,60,'DAY 365','#ffe21f')}`);
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280,height:720}});
- for(const [n,h] of [['cover-ep01',cover],['eli-day1-day365',sheet]]){await p.setContent(h);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:path.join(__dirname,n+'.png')})}
+ for(const [n,h] of [['eli-day1-day365',sheet]]){await p.setContent(h);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:path.join(__dirname,n+'.png')})}
  await b.close()})();
