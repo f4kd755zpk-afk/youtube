@@ -352,3 +352,32 @@ WALT: Put that down, kid.
 *(Чёрный экран.)*
 
 ELI: Next time: a safe that three grown men couldn't move, and what I found inside with my father's name on it.
+
+## Готовая серия и загрузка
+Точный текст, который звучит в видео: `ep01/lines.json` (по сравнению со сценарием выше добавлены день 4 с лестницей, «Eli, you smell terrible» и две ноты, которые насвистывает папа). Сборка: `ep01/build.sh`, готовый файл `out/eli-ep01.mp4`, субтитры `ep01/subtitles.srt`, обложка `cover-ep01.png`.
+
+**Название:** I Had $12 and 90 Days to Save My House
+
+**Описание:**
+```
+I'm Eli. I'm 19, I have twelve dollars, and in 90 days the bank sells my family's house.
+Episode 1 of a new animated series. One year. One key. One refrigerator.
+
+0:00 The one under the refrigerator
+0:33 Four eggs
+1:17 The man in the clean coat
+1:52 $12 left
+2:42 It doesn't fall. It leaves.
+3:48 The gym
+5:07 The deal
+5:52 Day 2
+6:40 Day 6: Voss
+7:49 Day 7: 4:51 AM
+8:33 Day 8: tape
+9:18 Day 9: the piano
+11:03 Day 9: $152
+11:26 Day 10: the picture
+
+This is a fictional story. It is not financial or fitness advice.
+```
+На конечной заставке два пустых окна: слева поставить следующую серию (или «Лучшее для зрителя»), справа плейлист.

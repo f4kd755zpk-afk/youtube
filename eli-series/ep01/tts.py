@@ -1,15 +1,18 @@
 # Voices every line, writes build/voice.wav and cues.json (timing + mouth movement per frame)
-import json,numpy as np,soundfile as sf
+import json,os,hashlib,numpy as np,soundfile as sf
 from concurrent.futures import ThreadPoolExecutor
 from kokoro_onnx import Kokoro
 M="../../models/";k=Kokoro(M+"kokoro-v1.0.onnx",M+"voices-v1.0.bin");SR=24000
-V=dict(eli=("am_puck",.93,1.0),cust=("af_sarah",1.05,1.0),junie=("af_bella",.86,1.2),mom=("af_kore",.97,1.0),dad=("am_fenrir",.98,.92),voss=("am_michael",.9,.93))
+V=dict(eli=("am_puck",.93,1.0),cust=("af_sarah",1.05,1.0),junie=("af_bella",.86,1.2),mom=("af_kore",.97,1.0),dad=("am_fenrir",.98,.92),voss=("am_michael",.9,.93),walt=("am_onyx",.88,1.0),neigh=("am_echo",.9,.95),mov1=("am_eric",1.0,.88),oka=("af_heart",.9,.94))
 def say(r):
-    v,sp,p=V[r[1]];a,_=k.create(r[2],voice=v,speed=sp,lang="en-us")
+    v,sp,p=V[r[1]];f="build/tts/"+hashlib.md5(f"{r[2]}{V[r[1]]}".encode()).hexdigest()+".npy"
+    if os.path.exists(f):return np.load(f)
+    a,_=k.create(r[2],voice=v,speed=sp,lang="en-us")
     if p!=1:a=np.interp(np.arange(0,len(a)-1,p),np.arange(len(a)),a)
     nz=np.where(abs(a)>.01)[0];a=a[max(0,nz[0]-500):nz[-1]+1800].copy()
     a[:400]*=np.linspace(0,1,400);a[-1500:]*=np.linspace(1,0,1500)
-    return a*(.13/np.sqrt(np.mean(a[abs(a)>.02]**2)))
+    a=a*(.13/np.sqrt(np.mean(a[abs(a)>.02]**2)));np.save(f,a);return a
+os.makedirs("build/tts",exist_ok=True)
 L=json.load(open("lines.json"))
 A=list(ThreadPoolExecutor(4).map(say,L))
 t=.35;out=[np.zeros(int(t*SR))];cues=[]
