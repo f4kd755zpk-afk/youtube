@@ -1,0 +1,1298 @@
+[
+[
+"o1",
+"eli",
+"This is a dumpster.",
+0.3
+],
+[
+"o2",
+"eli",
+"And this is me, inside it.",
+0.5
+],
+[
+"o3",
+"eli",
+"It's five fifty-six in the morning. At six o'clock, a truck is going to come, and crush everything in here into a cube.",
+0.3
+],
+[
+"o4",
+"eli",
+"So I should really get out.",
+0.5
+],
+[
+"o5",
+"eli",
+"But under my feet, there's a chair.",
+0.4
+],
+[
+"o6",
+"eli",
+"It's green. It's ugly. It only has three legs.",
+0.35
+],
+[
+"o7",
+"eli",
+"Everybody who looked at it said the same thing.",
+0.3
+],
+[
+"o8",
+"mov1",
+"It's trash, kid.",
+0.4
+],
+[
+"o9",
+"eli",
+"Everybody, except for one man. And he told me to get it out, no matter what.",
+0.4
+],
+[
+"o10",
+"eli",
+"By the end of this story, that chair is going to put ten thousand dollars on my kitchen table.",
+0.4
+],
+[
+"o11",
+"eli",
+"And then, the worst man I know is going to stand on my porch, and offer me everything I've ever wanted.",
+0.35
+],
+[
+"o12",
+"eli",
+"All I have to do, is miss one morning.",
+0.6
+],
+[
+"o13",
+"mom",
+"Get out of there! The truck is early!",
+0.5
+],
+[
+"o14",
+"eli",
+"But first, I have to not become a cube.",
+2.6
+],
+[
+"a1",
+"eli",
+"Twenty-five days earlier. Walt is holding my rope.",
+0.4
+],
+[
+"a2",
+"walt",
+"What's the matter, kid? Don't you trust me?",
+0.5
+],
+[
+"a3",
+"eli",
+"Here's what I know. Eleven years ago, my dad got hurt, because somebody let go of a rope.",
+0.35
+],
+[
+"a4",
+"eli",
+"And the name on that report, is Walter Hayes.",
+1.1
+],
+[
+"a5",
+"eli",
+"Have you ever let go?",
+0.8
+],
+[
+"a6",
+"eli",
+"The bucket stops dripping. Even the mouse puts down his weights.",
+0.5
+],
+[
+"a7",
+"walt",
+"Once.",
+0.7
+],
+[
+"a8",
+"eli",
+"Why?",
+0.5
+],
+[
+"a9",
+"walt",
+"There's a bell at the top of that rope. You ring it, and you can ask me one question.",
+0.4
+],
+[
+"a10",
+"eli",
+"Any question?",
+0.3
+],
+[
+"a11",
+"walt",
+"Any question.",
+0.5
+],
+[
+"a12",
+"eli",
+"So I climb.",
+0.3
+],
+[
+"a13",
+"eli",
+"I get about as high as a kitchen counter.",
+0.4
+],
+[
+"a14",
+"walt",
+"Congratulations. You're tall.",
+0.5
+],
+[
+"a15",
+"eli",
+"And then my hands slip. And the rope catches me. And the man on the other end doesn't move one inch.",
+0.4
+],
+[
+"a16",
+"eli",
+"That's the problem. This would be so much easier, if he was bad at it.",
+0.9
+],
+[
+"b1",
+"eli",
+"Day twenty-one. I have nine hundred dollars, and sixty-nine days. I need forty-eight thousand.",
+0.4
+],
+[
+"b2",
+"junie",
+"If you keep going like this, you'll have it in three years.",
+0.5
+],
+[
+"b3",
+"eli",
+"So I need bigger jobs. And for bigger jobs, I need a truck.",
+0.35
+],
+[
+"b4",
+"eli",
+"This is what eight hundred dollars buys you.",
+0.5
+],
+[
+"b5",
+"neigh",
+"She runs great. Mostly downhill.",
+0.4
+],
+[
+"b6",
+"eli",
+"It used to be an ice cream truck. And there's only one small problem.",
+0.35
+],
+[
+"b7",
+"eli",
+"The music doesn't turn off.",
+0.9
+],
+[
+"b8",
+"eli",
+"I drive across town like a very sad birthday. After three streets, eleven kids are chasing me.",
+0.4
+],
+[
+"b9",
+"junie",
+"Does it still have ice cream?",
+0.35
+],
+[
+"b10",
+"eli",
+"No.",
+0.35
+],
+[
+"b11",
+"junie",
+"Then why did you buy it?",
+0.5
+],
+[
+"b12",
+"eli",
+"So now I have one hundred dollars, and a truck that sings.",
+0.8
+],
+[
+"c1",
+"eli",
+"Day twenty-two. Missus Okafor pays me forty dollars, to take everything in her basement to the dump.",
+0.35
+],
+[
+"c2",
+"eli",
+"The dump charges me forty-five.",
+0.4
+],
+[
+"c3",
+"junie",
+"You paid five dollars to go to work.",
+0.6
+],
+[
+"c4",
+"eli",
+"There's one chair left in the truck. I'm too tired to throw it away. So I carry it into the kitchen, and I put my coffee on it.",
+0.4
+],
+[
+"c5",
+"dad",
+"Where did you get that?",
+0.35
+],
+[
+"c6",
+"eli",
+"It's trash, Dad.",
+0.4
+],
+[
+"c7",
+"eli",
+"He turns it over. He runs his thumb along the leg. Then he takes out his pocket knife, and scratches the paint.",
+0.4
+],
+[
+"c8",
+"dad",
+"That's oak. Somebody painted oak.",
+0.4
+],
+[
+"c9",
+"dad",
+"People go to prison for less.",
+0.5
+],
+[
+"c10",
+"eli",
+"My dad carried furniture for twenty years. I always knew that he could lift it. I never asked him if he loved it.",
+0.35
+],
+[
+"c11",
+"eli",
+"His back can't carry a chair anymore. But you don't need a back to fix one. You just need hands.",
+0.45
+],
+[
+"c12",
+"eli",
+"He works until three in the morning. Sitting down. Whistling.",
+0.4
+],
+[
+"c13",
+"junie",
+"It was ugly. Now it's expensive.",
+0.8
+],
+[
+"d1",
+"eli",
+"Day twenty-four. We put the chair on the sidewalk, in front of the gym.",
+0.35
+],
+[
+"d2",
+"eli",
+"In six hours, nobody buys it.",
+0.3
+],
+[
+"d3",
+"eli",
+"One dog shows some interest. The wrong kind.",
+0.6
+],
+[
+"d4",
+"junie",
+"You're doing it wrong.",
+0.35
+],
+[
+"d5",
+"eli",
+"She carries it inside. She puts it in the window. She points a lamp at it. And she writes a new sign.",
+0.35
+],
+[
+"d6",
+"junie",
+"A piano player sat in this chair for forty years. Eighty-five dollars.",
+0.4
+],
+[
+"d7",
+"eli",
+"And every word of that is true.",
+0.4
+],
+[
+"d8",
+"eli",
+"It's gone in nine minutes.",
+0.5
+],
+[
+"d9",
+"walt",
+"Thirty years I've had that window. I thought it was for looking out.",
+0.5
+],
+[
+"d10",
+"eli",
+"And that's when I get it. Somebody paid me to take it away. And then somebody else paid me to bring it back.",
+0.4
+],
+[
+"d11",
+"eli",
+"I got paid twice, for the same chair.",
+1.2000000000000002
+],
+[
+"e1",
+"eli",
+"Day twenty-six. I put up a new ad. We take your junk. We're very nice to it.",
+0.35
+],
+[
+"e2",
+"eli",
+"I carry it. Dad fixes it. And Junie tells people who it used to belong to.",
+0.35
+],
+[
+"e3",
+"eli",
+"A table with three and a half legs. Sixty dollars.",
+0.35
+],
+[
+"e4",
+"eli",
+"A radio that only works when you yell at it. Forty.",
+0.35
+],
+[
+"e5",
+"eli",
+"A lamp shaped like a goose. I tell Dad that nobody on earth wants that.",
+0.35
+],
+[
+"e6",
+"eli",
+"Two people fight over the goose.",
+0.5
+],
+[
+"e6b",
+"dad",
+"I told you it was a good goose.",
+0.6
+],
+[
+"e7",
+"eli",
+"Every load is a little heavier than the last one. Nobody told me that I was training. I just thought I was tired.",
+0.35
+],
+[
+"e8",
+"eli",
+"Day thirty-one. Five pull-ups. Day thirty-eight. Halfway up the rope.",
+0.35
+],
+[
+"e9",
+"junie",
+"One hundred and forty pounds. It's not even the hair.",
+0.4
+],
+[
+"e10",
+"eli",
+"And the money goes up, too. Four hundred. Fifteen hundred. Two thousand, seven hundred.",
+0.35
+],
+[
+"e11",
+"junie",
+"Day forty-four. Three thousand, six hundred dollars.",
+0.4
+],
+[
+"e12",
+"eli",
+"It's the most money I've ever had. And it's not enough. Not even close.",
+0.5
+],
+[
+"e13",
+"eli",
+"At this speed, we're going to lose the house, with really nice chairs in it.",
+0.9
+],
+[
+"f1",
+"eli",
+"Then, at two o'clock that night, my phone rings.",
+0.35
+],
+[
+"f2",
+"mom",
+"Eli. Are you awake?",
+0.3
+],
+[
+"f3",
+"eli",
+"I am now.",
+0.4
+],
+[
+"f4",
+"mom",
+"The lawyers on the ninth floor are moving out. They're throwing away everything. And the truck comes at six.",
+0.4
+],
+[
+"f5",
+"eli",
+"Mom cleans offices. For years, she's been walking past other people's treasure at night. She just never had anybody to call.",
+0.4
+],
+[
+"f6",
+"eli",
+"I drive there with the lights off. Very quiet. Like a ghost.",
+0.35
+],
+[
+"f7",
+"eli",
+"A ghost that sells ice cream.",
+0.6
+],
+[
+"f8",
+"eli",
+"And the men throwing it all out, are wearing white.",
+0.4
+],
+[
+"f9",
+"mov1",
+"Look who it is. It's the jacket.",
+0.35
+],
+[
+"f10",
+"eli",
+"Are you really throwing all of this away?",
+0.35
+],
+[
+"f11",
+"mov1",
+"It's trash, kid. That's the job.",
+0.3
+],
+[
+"f12",
+"eli",
+"Can I have it?",
+0.35
+],
+[
+"f13",
+"mov2",
+"Can you even lift it?",
+0.5
+],
+[
+"f14",
+"eli",
+"Twelve office chairs. Two desks. One very heavy plant. They laugh at the first chair.",
+0.4
+],
+[
+"f15",
+"eli",
+"They stop laughing around chair number six.",
+0.4
+],
+[
+"f16",
+"mov2",
+"He looks bigger.",
+0.35
+],
+[
+"f17",
+"mov1",
+"No way. It's the jacket.",
+0.7
+],
+[
+"f18",
+"eli",
+"At five o'clock, I'm at the gym. Because every day means every day.",
+0.35
+],
+[
+"f19",
+"walt",
+"Why do I hear ice cream?",
+0.4
+],
+[
+"f20",
+"eli",
+"Don't ask.",
+0.6
+],
+[
+"f21",
+"eli",
+"At five forty, I'm back. Everybody has gone home. And then, at the bottom of the dumpster, I see one green leg.",
+0.4
+],
+[
+"g1",
+"eli",
+"I climb in. And it's the ugliest chair I've ever seen. It looks like a frog that gave up.",
+0.35
+],
+[
+"g2",
+"eli",
+"But I've learned one thing. I don't decide what's trash anymore. So I send a picture to Dad.",
+0.35
+],
+[
+"g3",
+"eli",
+"He calls me back in four seconds. Dad hates the phone.",
+0.4
+],
+[
+"g4",
+"dad",
+"Turn it over.",
+0.35
+],
+[
+"g5",
+"eli",
+"Okay.",
+0.5
+],
+[
+"g6",
+"dad",
+"Is there a mark, burned into the wood?",
+0.35
+],
+[
+"g7",
+"eli",
+"There's a little bird. And a number. Four.",
+1.2000000000000002
+],
+[
+"g8",
+"eli",
+"For a while, I can only hear him breathing.",
+0.5
+],
+[
+"g9",
+"dad",
+"Eli. Get that chair out of there. No matter what.",
+0.7
+],
+[
+"g10",
+"mom",
+"Get out of there! The truck is early!",
+0.6
+],
+[
+"h1",
+"eli",
+"So, now you know how I got here.",
+0.35
+],
+[
+"h2",
+"eli",
+"The walls are eight feet high. The chair weighs seventy pounds. And the driver can't see me.",
+0.35
+],
+[
+"h3",
+"mom",
+"Stop! Stop! My son is in there!",
+0.3
+],
+[
+"h4",
+"eli",
+"He can't hear her, either. He's wearing headphones.",
+0.45
+],
+[
+"h5",
+"eli",
+"And then, the floor moves.",
+0.9
+],
+[
+"h6",
+"eli",
+"Everything in me wants to panic.",
+0.4
+],
+[
+"h7",
+"walt",
+"Legs. Plan.",
+0.4
+],
+[
+"h8",
+"eli",
+"Where's the weight? On my shoulder. Where's it going? Up. What have I got?",
+0.35
+],
+[
+"h9",
+"eli",
+"Garbage. I've got so much garbage.",
+0.4
+],
+[
+"h10",
+"eli",
+"So I build stairs. Paper. Boxes. Somebody's birthday cake.",
+0.35
+],
+[
+"h11",
+"eli",
+"I get under the chair. And I push with my legs.",
+0.35
+],
+[
+"h12",
+"eli",
+"On day one, I couldn't lift an empty bar.",
+0.5
+],
+[
+"h13",
+"eli",
+"This is not day one.",
+1.1
+],
+[
+"h14",
+"eli",
+"The chair goes over the wall. And Mom catches it.",
+0.4
+],
+[
+"h15",
+"eli",
+"But the dumpster is still going up. And now, it's tipping.",
+0.5
+],
+[
+"h16",
+"eli",
+"I'm hanging from the edge, by my fingers, over the part of the truck that makes the cubes.",
+0.8500000000000001
+],
+[
+"h17",
+"eli",
+"And then I hear the most beautiful sound in the world.",
+1.0
+],
+[
+"h18",
+"eli",
+"He couldn't hear my mother screaming. But nobody, in the history of the world, has ever missed an ice cream truck.",
+0.45
+],
+[
+"h19",
+"eli",
+"Mom is behind the wheel. She doesn't even have a license.",
+0.6
+],
+[
+"h20",
+"drv",
+"Do you have any with sprinkles?",
+0.6
+],
+[
+"h21",
+"eli",
+"I smell like a salad from last year. But I've got the chair.",
+0.8
+],
+[
+"i1",
+"eli",
+"Dad puts the chair on the kitchen table. For a long time, he doesn't touch it. He just walks around it.",
+0.4
+],
+[
+"i2",
+"dad",
+"When I was your age, I carried a chair like this into a museum. They made me wear gloves.",
+0.4
+],
+[
+"i3",
+"dad",
+"A man named Arlo Finch made six of them. They only ever found five.",
+0.4
+],
+[
+"i4",
+"eli",
+"This one says number four.",
+0.35
+],
+[
+"i5",
+"dad",
+"Four is the one they never found.",
+0.6
+],
+[
+"i6",
+"junie",
+"So it's a famous frog.",
+0.5
+],
+[
+"i7",
+"eli",
+"But it only has three legs.",
+0.3
+],
+[
+"i8",
+"dad",
+"Then I'd better get to work.",
+0.5
+],
+[
+"i9",
+"eli",
+"It takes him four days, to make one leg. When he starts, his hands are shaking.",
+0.35
+],
+[
+"i10",
+"eli",
+"When he's done, they're not.",
+0.7
+],
+[
+"i11",
+"eli",
+"I show it to a dealer. He offers me fifty dollars. He says that he's just being nice.",
+0.35
+],
+[
+"i12",
+"eli",
+"I've learned something about people who are being nice, very fast.",
+0.8
+],
+[
+"j1",
+"eli",
+"Day fifty. I grab the rope. Same rope. Same hands on the other end.",
+0.35
+],
+[
+"j2",
+"eli",
+"Kitchen counter. Refrigerator. Second floor.",
+0.35
+],
+[
+"j3",
+"eli",
+"I don't look down. I know who's holding it. I still don't know if that's good.",
+0.4
+],
+[
+"j4",
+"eli",
+"And then there's no more rope.",
+0.4
+],
+[
+"j5",
+"eli",
+"There's just a bell. And a wooden beam, covered in names.",
+0.4
+],
+[
+"j6",
+"eli",
+"Everybody who ever took the key. And the day that they quit. Twelve. Thirty. Sixty-one.",
+0.35
+],
+[
+"j7",
+"eli",
+"The best one made it to ninety-four.",
+0.4
+],
+[
+"j8",
+"eli",
+"Except, there's one more name. Over in the corner. Somebody tried to scratch it out.",
+0.4
+],
+[
+"j9",
+"eli",
+"Frank. Three hundred and sixty-four.",
+0.9
+],
+[
+"j10",
+"eli",
+"My dad had the key. My dad missed the last day.",
+0.5
+],
+[
+"j11",
+"eli",
+"I ring the bell.",
+0.9
+],
+[
+"j12",
+"walt",
+"All right, kid. One question.",
+0.5
+],
+[
+"j13",
+"eli",
+"I had a question. I had it for thirty days. And now, it's the wrong one.",
+0.5
+],
+[
+"j14",
+"eli",
+"What happened on day three hundred and sixty-five?",
+0.5
+],
+[
+"j15",
+"eli",
+"Walt looks at the door.",
+0.3
+],
+[
+"j16",
+"walt",
+"He didn't come.",
+0.8
+],
+[
+"j17",
+"eli",
+"Why not?",
+0.4
+],
+[
+"j18",
+"walt",
+"That's two questions.",
+1.0
+],
+[
+"j19",
+"eli",
+"So now I have two questions, and no more bell.",
+0.8
+],
+[
+"k1",
+"eli",
+"Day fifty-one. An auction house, downtown. The ceiling is higher than our whole house. I'm wearing Dad's only tie.",
+0.35
+],
+[
+"k2",
+"pem",
+"Lot nineteen. A chair, by Arlo Finch. Number four, of six.",
+0.4
+],
+[
+"k3",
+"pem",
+"With one new leg, made by Mister Frank Brooks.",
+0.4
+],
+[
+"k4",
+"eli",
+"She says his name out loud. And next to me, my dad sits up straight. I haven't seen him do that in years.",
+0.45
+],
+[
+"k5",
+"pem",
+"Do I hear five hundred dollars?",
+0.5
+],
+[
+"k6",
+"eli",
+"Nobody moves. I count the lamps on the ceiling. Then I count them again.",
+0.6
+],
+[
+"k7",
+"pem",
+"Five hundred. Thank you, madam.",
+0.35
+],
+[
+"k8",
+"pem",
+"One thousand. Two thousand. Three.",
+0.3
+],
+[
+"k9",
+"eli",
+"Dad is holding my arm. I think he's breaking it.",
+0.35
+],
+[
+"k10",
+"pem",
+"Four thousand. Do I hear five?",
+0.4
+],
+[
+"k11",
+"voss",
+"Six thousand.",
+0.5
+],
+[
+"k12",
+"eli",
+"I know that voice. And I know that coat.",
+0.4
+],
+[
+"k13",
+"eli",
+"But in the front row, a tiny old lady turns around. She looks at him. And she lifts one finger.",
+0.4
+],
+[
+"k14",
+"pem",
+"Six thousand, four hundred, to the museum.",
+0.4
+],
+[
+"k15",
+"pem",
+"Going once. Going twice.",
+0.7
+],
+[
+"k16",
+"pem",
+"Sold!",
+1.1
+],
+[
+"k17",
+"junie",
+"So that's the sound.",
+0.5
+],
+[
+"k18",
+"eli",
+"What sound?",
+0.35
+],
+[
+"k19",
+"junie",
+"The one they're going to make, when they sell our house.",
+0.9
+],
+[
+"k20",
+"eli",
+"Nobody talks on the way home. Not even the truck.",
+0.8
+],
+[
+"l1",
+"eli",
+"Six thousand, four hundred. Plus three thousand, six hundred.",
+0.4
+],
+[
+"l2",
+"junie",
+"Ten thousand dollars.",
+0.5
+],
+[
+"l3",
+"eli",
+"We put it on the kitchen table. All of it. Just to look at it.",
+0.35
+],
+[
+"l4",
+"eli",
+"Mom touches it with one finger, like it's hot. And Dad laughs. I forgot that he had a laugh.",
+0.4
+],
+[
+"l5",
+"eli",
+"Fifty-one days ago, I had twelve dollars, and a foot under a refrigerator.",
+0.4
+],
+[
+"l6",
+"eli",
+"And then, somebody knocks.",
+0.7
+],
+[
+"l7",
+"eli",
+"I already know who it is. Nobody else knocks that clean.",
+0.5
+],
+[
+"m1",
+"voss",
+"Good evening, son.",
+0.4
+],
+[
+"m2",
+"voss",
+"My men threw away six thousand dollars. And you found it in the dark, in four minutes.",
+0.4
+],
+[
+"m3",
+"voss",
+"I don't want to beat you. I want to hire you. A thousand dollars a week.",
+0.5
+],
+[
+"m4",
+"eli",
+"No.",
+0.4
+],
+[
+"m5",
+"voss",
+"I'm not finished. I'll also pay the bank. All forty-eight thousand. Tomorrow.",
+0.4
+],
+[
+"m6",
+"voss",
+"Your mother sleeps at night. Your sister stops counting eggs.",
+0.5
+],
+[
+"m7",
+"eli",
+"How does he know about the eggs?",
+0.5
+],
+[
+"m8",
+"eli",
+"What's the catch?",
+0.35
+],
+[
+"m9",
+"voss",
+"There's no catch. You give the old man back his key. Tomorrow morning, at five o'clock, you sleep.",
+0.5
+],
+[
+"m10",
+"eli",
+"That's it?",
+0.35
+],
+[
+"m11",
+"voss",
+"One missed morning. It's the easiest job you'll ever have.",
+0.6
+],
+[
+"m12",
+"eli",
+"He puts the contract in my pocket. My pocket. Dad's pocket.",
+0.4
+],
+[
+"m13",
+"voss",
+"I made your father the same offer, you know. On day three hundred and sixty-four.",
+0.5
+],
+[
+"m14",
+"eli",
+"What did he say?",
+0.5
+],
+[
+"m15",
+"voss",
+"What do you think?",
+1.4
+],
+[
+"q1",
+"eli",
+"Day fifty-two. Four fifty-one in the morning.",
+0.5
+],
+[
+"q2",
+"eli",
+"In one hand, I have a contract. It fixes everything. All it needs, is me.",
+0.4
+],
+[
+"q3",
+"eli",
+"In the other hand, I have a key, to a building with a bucket in it.",
+0.6
+],
+[
+"q4",
+"eli",
+"Mom is home tonight. I can hear her sleeping. She's never home at night.",
+0.5
+],
+[
+"q5",
+"eli",
+"I can save this house, right now. I just have to close my eyes.",
+1.1
+],
+[
+"q6",
+"eli",
+"Four fifty-six.",
+0.5
+],
+[
+"q7",
+"eli",
+"On Mill Street, an old man is standing next to a door. He's looking at the clock.",
+0.5
+],
+[
+"q8",
+"eli",
+"Four fifty-nine.",
+0.6
+],
+[
+"q9",
+"walt",
+"Come on, kid.",
+2.6
+],
+[
+"n1",
+"eli",
+"Next time: the bank comes for the house. And I have twenty-four hours, to find nineteen thousand dollars.",
+0.3
+],
+[
+"n2",
+"eli",
+"I still smell like a salad.",
+12.0
+]
+]

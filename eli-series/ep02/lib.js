@@ -1,5 +1,5 @@
 // Drawing helpers and sets carried over from episode 1
-const D=require('../ep01/cast.js'),{INK,P,E,R,L,T,at,who,head,hand,C}=D;const cues=require('./cues.json');
+const D=require('../ep01/cast.js'),{INK,P,E,R,L,T,at,who,head,hand,C}=D;const cues=require(process.cwd()+'/cues.json');
 const Q={};cues.lines.forEach(l=>Q[l.id]=l);const A=i=>Q[i].a,B=i=>Q[i].b;const {sin,cos,PI,min,max,abs,floor}=Math;
 const cl=(v,a=0,b=1)=>min(b,max(a,v)),ez=v=>{v=cl(v);return v*v*(3-2*v)},back=v=>{v=cl(v)-1;return v*v*(2.7*v+1.7)+1},mix=(a,b,v)=>a+(b-a)*v;
 const rnd=i=>{const v=sin(i*127.1+3.3)*43758.5453;return v-floor(v)};let x;
