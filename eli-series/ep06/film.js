@@ -368,7 +368,7 @@ W('n1',.42,(t,u)=>{cam(960,540,1.04+u*.03);lot(t,{nb:1,eve:1});for(const a of[52
 W('n1',.7,(t,u)=>{cam(960,545,.98+u*.02);fill('#17101f');six(t,{m:'worry',nm:0,y:345});big('?',t,fr('n1',.7)+.2,960,540,480,'#ff4a3c',.05);label('NEXT TIME',t,0)});
 const E0=B('n2')+.7;
 add('n2',(t,u)=>{if(t<E0){cam(960,540,1.06+u*.05);blueB(t,'#1f6f5a','#268068');one('junie',900,540,1.6,t,{mood:'flat',look:[0,0]});clipb(1400,720,1.2);hand(1290,800,54,C.junie.skin)}
- else{const w=t-E0;burst(t,'#1b1240','#261a54',960,420);cam(960,540,1);T('WHO IS IT?',960,150,150,'#ffe21f');SIX.forEach((k,j)=>D.who(k,660+(j%3)*300,480+floor(j/3)*330,.55,{mood:'flat',t:t+j}));for(const [a,s] of[[290,'NEXT EPISODE'],[1630,'EPISODE 5']]){R(a-250,390,500,290,18,'rgba(255,255,255,.08)',10,'#ffe21f');T(s,a,740,44,'#fff')}if(w<.3)fill(`rgba(10,5,20,${1-w/.3})`);const f=ez((t-cues.total+.6)/.5);if(f)fill(`rgba(10,5,20,${f})`)}});
+ else{const w=t-E0;burst(t,'#1b1240','#261a54',960,420);cam(960,540,1);T('WHO IS IT?',960,150,150,'#ffe21f');SIX.forEach((k,j)=>D.who(k,710+(j%3)*250,430+floor(j/3)*350,.46,{mood:'flat',t:t+j}));for(const [a,s] of[[290,'NEXT EPISODE'],[1630,'EPISODE 5']]){R(a-250,390,500,290,18,'rgba(255,255,255,.08)',10,'#ffe21f');T(s,a,740,44,'#fff')}if(w<.3)fill(`rgba(10,5,20,${1-w/.3})`);const f=ez((t-cues.total+.6)/.5);if(f)fill(`rgba(10,5,20,${f})`)}});
 
 const ST=N.map(s=>s[0]);ST.forEach((s,i)=>{if(i&&s<=ST[i-1])throw Error('shot order '+i+' '+s+' '+ST[i-1])});
 function frame(c,t){Lb.setX(c);setCrew(t<A('a1')-.2||t>=A('c21')-.14);c.save();let i=0;while(i+1<ST.length&&t>=ST[i+1])i++;N[i][1](t,t-ST[i]);c.restore();c.globalAlpha=1;c.filter='none';c.save();vig(.42);c.restore()}
