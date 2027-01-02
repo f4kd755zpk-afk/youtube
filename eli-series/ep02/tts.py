@@ -3,7 +3,7 @@ import json,os,hashlib,numpy as np,soundfile as sf
 from concurrent.futures import ThreadPoolExecutor
 from kokoro_onnx import Kokoro
 M="../../models/";k=Kokoro(M+"kokoro-v1.0.onnx",M+"voices-v1.0.bin");SR=24000
-V=dict(eli=("am_puck",.93,1.0),cust=("af_sarah",1.05,1.0),junie=("af_bella",.86,1.2),mom=("af_kore",.97,1.0),dad=("am_fenrir",.98,.92),voss=("am_michael",.9,.93),walt=("am_onyx",.88,1.0),neigh=("am_echo",.9,.95),mov1=("am_eric",1.0,.88),fore=("am_adam",.95,.97),mov2=("am_liam",.92,.86),oka=("af_heart",.9,.94),drv=("am_adam",.98,.9),pem=("bf_emma",.98,1.0))
+V=dict(eli=("am_puck",.93,1.0),cust=("af_sarah",1.05,1.0),junie=("af_bella",.86,1.2),mom=("af_kore",.97,1.0),dad=("am_fenrir",.98,.92),voss=("am_michael",.9,.93),walt=("am_onyx",.88,1.0),neigh=("am_echo",.9,.95),mov1=("am_eric",1.0,.88),fore=("am_adam",.95,.97),mov2=("am_liam",.92,.86),oka=("af_heart",.9,.94),drv=("am_adam",.98,.9),pem=("bf_emma",.98,1.0),clk=("bm_george",.95,1.0))
 def say(r):
     v,sp,p=V[r[1]];f="build/tts/"+hashlib.md5(f"{r[2]}{V[r[1]]}".encode()).hexdigest()+".npy"
     if os.path.exists(f):return np.load(f)
