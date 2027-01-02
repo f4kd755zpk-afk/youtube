@@ -1,16 +1,21 @@
 // Episode 5, every shot. frame(ctx,t) draws the picture at time t.
 const Lb=require('../ep02/lib.js'),S2=require('../ep02/sets.js'),S=require('../ep03/sets.js'),K=require('../ep04/sets.js'),V=require('./sets.js');
 const {D,AC,cues,Q,A,B,cl,ez,back,mix,rnd,say,cam,G,RG,fill,pop,vig,screen,shake,dust,hud,label,burst,kitchen,table,egg,night,door,letter,X,barbell,bucket,gym,clockF,gymFront,key,phone,sandwich,desk,x0,hall,gymN,dayCard,dip,house,living,bill,stairBG,fridge}=Lb;
-const {INK,P,E,R,L,T,at,full,hand,C}=D,{sin,cos,PI,min,max,abs,floor}=Math;
+const {INK,P,E,R,L,T,at,hand,C}=D,{sin,cos,PI,min,max,abs,floor}=Math;
 const {hang,pulley}=S2,{ice,cone,notes,oldChair,offChair,frog,mark,goose,radio,tableS,dumpster,bag,boxB,inside,alley,gTruck,shaft,carved,stage,heads,lady,shop,lampS,porch,room,clockD,clip,dog}=S;
 const {fw,grip,hill,rider,court,side,sy,SX0,SN,SW,SH,car,clerk,bank,cheque,hotel,matt,corridor,tub,front,porchD,bare,ring,wad,note1,snow,bubble}=K;
 const N=[];let CUR='o1';const add=(id,f,d=.14)=>N.push([A(id)-d,(t,u)=>{CUR=id;f(t,u)}]),addAt=(s,id,f)=>N.push([s,(t,u)=>{CUR=id;f(t,u)}]);
+// hanging arms start at the outer edge of the jacket, so the FRANK badge stays visible
+const full=(k,px,py,s,o={})=>{const sh={big:216,strong:254}[o.body];if(sh&&o.arms)o={...o,aw:sh>250?74:o.aw,arms:o.arms.map(a=>{const w=a[0]<0?-1:1;return a[1]===330&&a[3]===480?[w*(sh+12),330,w*(sh-6),468,0,w*sh]:a})};D.full(k,px,py,s,o)};
 // one person; o.g = gesture while the shot's line is spoken
-const one=(k,px,py,s,t,o={})=>{const q={t,open:o.mute?0:say(k,t),...o};if(o.g)AC.figure(k,px,py,s,q,o.g,t,A(CUR),B(CUR));else D.who(k,px,py,s,q)};
+const one=(k,px,py,s,t,o={})=>{const q={t,open:o.mute?0:say(k,t),...o};if(o.g)gest(k,px,py,s,q,o.g,t);else D.who(k,px,py,s,q)};
+// a close shot draws only the arm that moves: a hanging arm would lie over the chest and the name badge
+const gest=(k,px,py,s,q,g,t)=>{const v=ez((t-A(CUR)+.15)/.28),y=py+606*s,sh=q.body==='strong'?225:0;const arms=AC.G[g].map((p,i)=>{const r=AC.REST[i];if(p===r)return 0;const e=r.map((c,j)=>mix(c,p[j],v)+(j>1&&g!=='cross'?(j===3?-1:.4)*((q.open||0)*26+sin(t*5.2+i)*7)*v:0));if(sh&&abs(p[0])>200){e[0]+=i?60:-60;e[2]+=i?60:-60}return sh?[...e,0,i?sh:-sh]:e}).filter(Boolean);
+ full(k,px,y,s,{...q,arms,aw:D.C[k].body?90:['big','iron','vu','gray','strong'].includes(q.body)?74:62})};
 // conversation shot. o.f: 'ots' over the listener's shoulder, 'two' both people; o.w: listener
 const talk=(bg,k,mood,o={})=>(t,u)=>{const a=A(CUR),b=B(CUR),lk=typeof o.look==='function'?o.look(t,u):o.look||[0,0],sd=o.sd||(lk[0]>0?1:-1),m=typeof mood==='function'?mood(t,u):mood;const pz=o.p!==undefined?ez((t-a-o.p)/.16)*.14:0;
  cam(960+sin(t*.9)*5,540+cos(t*.7)*4,1.03+u*(o.z||.03)+pz,o.r||0);if(o.f==='ots')at(-sd*170,-20,1.12,0,()=>bg(t));else bg(t);if(o.pre)o.pre(t,u);
- const q={mood:m,look:lk,tilt:(o.tilt||0)+say(k,t)*.03*sd,body:o.body,sweat:o.sweat,mute:o.mute,sleeve:o.body==='strong'?'#2f6fd0':undefined,g:o.g||(o.f?'rest':0)};
+ const q={mood:m,look:lk,tilt:(o.tilt||0)+say(k,t)*.03*sd,body:o.body,sweat:o.sweat,mute:o.mute,sleeve:o.body==='strong'?'#2f6fd0':undefined,g:o.g};
  if(o.f==='two'){const w=o.w;full(w,960+sd*400,1000+(w==='eli'?270:250),1.22,{body:w==='eli'?'big':undefined,mood:o.wm||'flat',t,look:[-sd*.8,0],arms:AC.REST,aw:w==='eli'?72:90,open:say(w,t)});one(k,960-sd*330,500,1.28,t,{...q,look:[sd*.8,lk[1]]})}
  else if(o.f==='ots'){one(k,960-sd*170,o.py||480,(o.s||1.6)*.95,t,{...q,look:[sd*.6,.15+lk[1]*.4]});AC.backOf(o.w,sd,t,o.wb||'')}
  else one(k,o.px||960,o.py||480,o.s||1.6,t,{...q,g:o.g});if(o.ov)o.ov(t,u)};
@@ -116,7 +121,7 @@ add('a5',talk(t=>nF(t,.5),'eli','shock',{...EB,s:1.75,look:[.4,0]}));
 add('a6',talk(t=>nF(t,.5),'dad','flat',{body:'strong',s:1.6,f:'ots',w:'eli',look:[-.5,0]}));
 W('a6',.45,(t,u)=>{cam(960,540,1.05+u*.04);burst(t,'#1b1240','#261a54',960,560);at(960,560,1.15,-.03,()=>{R(-330,-330,660,660,20,'#fffdf4',13);x0('#c8321f',-324,-324,648,150);T('THE LAST',0,-246,90,'#fff',{st:0});T('365',0,90,330,INK,{st:0})})});
 add('a7',(t,u)=>{cam(960,540,1.0+u*.03);nF(t,.62);full('dad',960,1030,1.0,{body:'strong',mood:'sad',t,look:[0,.6],sleeve:'#2f6fd0',arms:AC.REST,aw:86})});
-add('a8',talk(t=>nF(t,.5),'dad','flat',{body:'strong',s:1.7,look:[-.3,0],g:'point'}));
+add('a8',talk(t=>nF(t,.5),'dad','flat',{body:'strong',s:1.7,look:[-.3,0]}));
 W('a8',.48,(t,u)=>{cam(960,540,1.16+u*.07);nF(t,.55);one('dad',960,490,1.85,t,{body:'strong',mood:'angry',look:[0,0]})});
 add('a9',(t,u)=>{cam(960,540,1.03+u*.03);gymFront(t,{night:1});eli(mix(300,700,cl(u/2)),1010,.9,t,{mood:'worry',look:[.8,0],walk:u<2?t*6:undefined});dayCard(t,A('a9'),'DAY 91');digi('4:59')});
 W('a9',.5,(t,u)=>{cam(960,540,1.06+u*.06);gymFront(t,{night:1});one('eli',960,540,1.5,t,{...EB,mood:'worry',mute:1,look:[.5,-.2]})});
