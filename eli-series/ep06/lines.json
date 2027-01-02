@@ -1,0 +1,998 @@
+[
+[
+"o1",
+"eli",
+"Six people are holding this rope.",
+0.35
+],
+[
+"o2",
+"eli",
+"One of them is seventy-four years old. One has a bad knee. One has only one good shoulder. One just got out of jail. One is eating a sandwich. And one hasn't said a word in nine years.",
+0.4
+],
+[
+"o3",
+"eli",
+"I hired all of them.",
+0.3
+],
+[
+"o4",
+"junie",
+"I'm the manager.",
+0.5
+],
+[
+"o5",
+"eli",
+"On the other end of that rope, there's a grand piano. It weighs nine hundred pounds. It's four floors up. And it's hanging over my head.",
+0.4
+],
+[
+"o6",
+"eli",
+"I can't help them pull. My doctor says I can't lift anything heavier than a sandwich.",
+0.4
+],
+[
+"o7",
+"mov2",
+"It's a good sandwich.",
+0.5
+],
+[
+"o8",
+"eli",
+"If they hold on for three more minutes, we make forty-two thousand dollars. There's just one problem.",
+0.5
+],
+[
+"o9",
+"eli",
+"One of those six people works for the man who broke me.",
+0.6
+],
+[
+"o10",
+"eli",
+"And I don't know which one.",
+0.5
+],
+[
+"o11",
+"eli",
+"So let me show you how I met them. And you tell me who it is.",
+2.7
+],
+[
+"a1",
+"eli",
+"Sixty days earlier. Day one hundred and twenty-one. Three big men are standing on my porch. They got fired because they helped me.",
+0.3
+],
+[
+"a2",
+"mov2",
+"So. Are you hiring?",
+0.3
+],
+[
+"a3",
+"eli",
+"I've got one arm. I don't even have a company.",
+0.3
+],
+[
+"a4",
+"gus",
+"Good. Then nobody can fire us.",
+0.5
+],
+[
+"a5",
+"eli",
+"Gus was there, the day my dad fell. He says two men were holding the rope. One was Walt. And the other one was Grant Voss.",
+0.4
+],
+[
+"a6",
+"eli",
+"So in the morning, I ask Walt.",
+0.3
+],
+[
+"a7",
+"walt",
+"Day three hundred and sixty-five, kid. Not one day before.",
+0.5
+],
+[
+"a8",
+"eli",
+"So I have to wait. And I'm not allowed to lift. What am I supposed to do for two hundred and forty-four days?",
+0.4
+],
+[
+"a9",
+"walt",
+"Come here. Put your hand under this bar. Don't touch it.",
+0.3
+],
+[
+"a10",
+"eli",
+"Tiny is on the bench. It's three hundred pounds. He does one. He does two. And then, he gets stuck.",
+0.3
+],
+[
+"a11",
+"mov2",
+"I can't do it!",
+0.2
+],
+[
+"a12",
+"walt",
+"Yes, you can. The kid's got you.",
+0.4
+],
+[
+"a13",
+"eli",
+"And he looks at my hand. And he pushes. And it goes up. I never even touched it.",
+0.4
+],
+[
+"a14",
+"walt",
+"That's called a spotter. He doesn't lift a thing. But without him, nobody lifts anything heavy.",
+0.6
+],
+[
+"a15",
+"eli",
+"And that's when I get the idea.",
+0.5
+],
+[
+"b1",
+"eli",
+"I've got three thousand dollars. So I buy the only truck I can afford. It's yellow. It's thirty years old. And it says, School Bus.",
+0.3
+],
+[
+"b2",
+"junie",
+"It smells like gum.",
+0.3
+],
+[
+"b3",
+"eli",
+"It also comes with a driver.",
+0.3
+],
+[
+"b4",
+"ruth",
+"Forty years, I drove this bus. Then they said I'm too old. Sit down, please. And no gum.",
+0.4
+],
+[
+"b5",
+"eli",
+"This is Ruth. She's seventy-four. Nobody else would hire her. I hired her because she wouldn't get off the bus.",
+0.5
+],
+[
+"b6",
+"eli",
+"Day one hundred and twenty-six. Our first job. And I'm the boss now. So I do what bosses do. I yell.",
+0.3
+],
+[
+"b7",
+"eli",
+"Left! No, the other left! Up! Down! Stop!",
+0.3
+],
+[
+"b8",
+"eli",
+"Dale goes left. Tiny goes right. And the sofa goes through the window.",
+0.5
+],
+[
+"b9",
+"eli",
+"In one week, we break two windows, one lamp, and a very small statue of a horse. And now I've got ninety dollars.",
+0.3
+],
+[
+"b10",
+"junie",
+"We're paying people to break horses.",
+0.4
+],
+[
+"b11",
+"eli",
+"I'm so angry that I grab a box myself. It's only twenty pounds.",
+0.4
+],
+[
+"b12",
+"eli",
+"My shoulder says no.",
+0.5
+],
+[
+"b13",
+"walt",
+"What are you doing?",
+0.3
+],
+[
+"b14",
+"eli",
+"If I don't do it, nobody does it right!",
+0.3
+],
+[
+"b15",
+"walt",
+"You remember the two questions?",
+0.5
+],
+[
+"b16",
+"eli",
+"Where's the weight? And where does it want to go?",
+0.4
+],
+[
+"b17",
+"walt",
+"That works for people, too. Everybody's heavy somewhere, kid. Find out where. Then ask them where they want to go.",
+0.6
+],
+[
+"c1",
+"eli",
+"So the next morning, I don't yell. I ask.",
+0.3
+],
+[
+"c2",
+"eli",
+"Dale can't do stairs anymore. But he can look at a house full of furniture, and tell you exactly how it fits in a bus. He's never wrong. In twelve years at Voss, nobody ever asked him.",
+0.4
+],
+[
+"c3",
+"eli",
+"Gus can't lift much. But he remembers every mistake that anybody made, in thirty-one years. So now, Gus makes the plan.",
+0.4
+],
+[
+"c4",
+"eli",
+"And Tiny? Well. When people leave their home, they cry. And movers just stand there. But Tiny sits down next to them.",
+0.3
+],
+[
+"c5",
+"cust",
+"I lived here for forty years.",
+0.3
+],
+[
+"c6",
+"mov2",
+"Do you want the half with the pickle?",
+0.5
+],
+[
+"c7",
+"eli",
+"Nobody has ever cried after the pickle.",
+0.4
+],
+[
+"c8",
+"eli",
+"Then I find two more people that nobody wants. This is Bo. He's six foot nine. He's had fifty-one job interviews. And he never got one job. Because Bo doesn't talk.",
+0.3
+],
+[
+"c9",
+"eli",
+"So I ask him what he can do. He thinks about it. And then, he picks up the bus.",
+0.3
+],
+[
+"c10",
+"junie",
+"He's hired.",
+0.4
+],
+[
+"c11",
+"ruth",
+"Put me down, please.",
+0.5
+],
+[
+"c12",
+"eli",
+"And this is Nico. He's nineteen, like me. He was in jail for a year.",
+0.3
+],
+[
+"c13",
+"nico",
+"I borrowed a car.",
+0.3
+],
+[
+"c14",
+"eli",
+"Whose car?",
+0.3
+],
+[
+"c15",
+"nico",
+"The police's.",
+0.6
+],
+[
+"c16",
+"eli",
+"Nico can open anything. Locked doors. Locked safes. Locked people. He makes everybody laugh. He even makes Bo laugh. You can't hear it. But the floor shakes.",
+0.4
+],
+[
+"c16a",
+"eli",
+"On our third job, a lady loses the key to her own house. Nico opens the door in four seconds.",
+0.3
+],
+[
+"c16b",
+"cust",
+"How did you do that?",
+0.3
+],
+[
+"c16c",
+"nico",
+"I knocked.",
+0.5
+],
+[
+"c17",
+"junie",
+"We need a name. What do people say when they see us coming?",
+0.3
+],
+[
+"c18",
+"mov1",
+"They say, nobody wants those guys.",
+0.5
+],
+[
+"c19",
+"eli",
+"Junie looks at him for a long time. And then, she gets the paint.",
+0.4
+],
+[
+"c20",
+"junie",
+"Nobody's Movers.",
+0.5
+],
+[
+"c21",
+"eli",
+"Who's the best in town? Nobody. Who moves a piano at four in the morning? Nobody. Who do you call? Nobody.",
+0.5
+],
+[
+"d1",
+"junie",
+"Day one hundred and forty. Eleven jobs. Zero broken horses.",
+0.3
+],
+[
+"d2",
+"eli",
+"And the phone starts to ring. Four hundred dollars. Seven hundred dollars. Nobody's Movers cost a little more. But you get a pickle.",
+0.4
+],
+[
+"d2a",
+"eli",
+"And Walt told me to ask one more thing. Where do you want to go? So I ask all of them.",
+0.4
+],
+[
+"d2b",
+"mov1",
+"A house with no stairs.",
+0.3
+],
+[
+"d2c",
+"gus",
+"One Christmas at home.",
+0.3
+],
+[
+"d2d",
+"ruth",
+"The ocean. I've only driven to the school.",
+0.3
+],
+[
+"d2e",
+"mov2",
+"My own sandwich shop.",
+0.3
+],
+[
+"d2f",
+"nico",
+"Somewhere that nobody knows my name.",
+0.4
+],
+[
+"d2g",
+"eli",
+"And Bo doesn't say anything. But he points down the street. At an old theater, with no lights on. I don't understand it. Not yet.",
+0.5
+],
+[
+"d3",
+"eli",
+"And every morning, at four fifty-nine, I'm still at the gym. I can't use my arm.",
+0.3
+],
+[
+"d4",
+"walt",
+"You've got two legs, kid. I don't see you using them.",
+0.4
+],
+[
+"d5",
+"eli",
+"So he ties the bus to my belt.",
+0.3
+],
+[
+"d6",
+"walt",
+"Pull.",
+0.3
+],
+[
+"d7",
+"eli",
+"On the first day, it doesn't move at all. Ruth sits inside, and reads the newspaper. On day one hundred and forty-five, it moves one inch. On day one hundred and fifty-five, I pull it all the way down Mill Street.",
+0.4
+],
+[
+"d8",
+"ruth",
+"You're going too fast.",
+0.5
+],
+[
+"d9",
+"eli",
+"And the doctor says I can lift two sandwiches now.",
+0.3
+],
+[
+"d10",
+"eli",
+"At night, Nico and I sit on top of the bus. We talk about everything. I've never really had a best friend before. I think this is what it is.",
+0.4
+],
+[
+"d11",
+"nico",
+"You know, when people see me, they usually hide their keys.",
+0.4
+],
+[
+"d12",
+"eli",
+"So I give him one. It's the key to the bus.",
+0.3
+],
+[
+"d13",
+"nico",
+"You're not scared that I'll take it?",
+0.4
+],
+[
+"d14",
+"eli",
+"No.",
+0.3
+],
+[
+"d15",
+"eli",
+"He doesn't make a joke. That's the first time he doesn't make a joke.",
+0.6
+],
+[
+"e1",
+"eli",
+"And then, the strange things start. Day one hundred and fifty-eight. We drive to a job. And there's a white truck in front of the house.",
+0.3
+],
+[
+"e2",
+"cust",
+"They came an hour ago. They said that you weren't coming.",
+0.4
+],
+[
+"e3",
+"eli",
+"Day one hundred and sixty-one. Four flat tires. Day one hundred and sixty-four. The white truck again. Voss knows where we're going, before we do.",
+0.4
+],
+[
+"e3a",
+"eli",
+"And then one evening, he's standing at our bus. In person. In a white suit.",
+0.3
+],
+[
+"e3b",
+"voss",
+"Come back to me. All six of you. I'll pay you double.",
+0.3
+],
+[
+"e3c",
+"mov2",
+"Is there lunch?",
+0.3
+],
+[
+"e3d",
+"voss",
+"No.",
+0.3
+],
+[
+"e3e",
+"mov2",
+"Then no.",
+0.4
+],
+[
+"e3f",
+"eli",
+"Everybody laughs. Everybody says no. But one of them says it a little bit too late. And I didn't see who.",
+0.5
+],
+[
+"e4",
+"junie",
+"The list of jobs is on our fridge. Only eight people ever see it. You. Me. And those six.",
+0.5
+],
+[
+"e5",
+"eli",
+"No. It's not one of us.",
+0.3
+],
+[
+"e6",
+"junie",
+"Somebody's calling him, Eli.",
+0.6
+],
+[
+"e7",
+"eli",
+"I don't want to look. But now, I can't stop looking. Ruth disappears every Thursday. She won't say where she goes.",
+0.4
+],
+[
+"e8",
+"eli",
+"Dale has new shoes. Expensive ones. Tiny whispers into his phone, and hangs up when I come in.",
+0.4
+],
+[
+"e9",
+"eli",
+"Gus worked for Voss for thirty-one years. Nico can open any door in this town. And Bo? Bo never says anything. And maybe that's the problem.",
+0.4
+],
+[
+"e10",
+"eli",
+"Walt. How do you know who you can trust?",
+0.4
+],
+[
+"e11",
+"walt",
+"You don't. You give them the rope. And then you find out.",
+0.7
+],
+[
+"f1",
+"eli",
+"Day one hundred and seventy. The Grand Theater, on Mill Street. It's right across from the gym. It's a hundred years old. And on Sunday, they're going to tear it down.",
+0.3
+],
+[
+"f2",
+"bell",
+"I need it empty by six in the morning. Nine hundred seats. And my mother's piano. I'll pay forty-two thousand dollars.",
+0.4
+],
+[
+"f3",
+"voss",
+"I'll do it for forty. I have two hundred people.",
+0.4
+],
+[
+"f4",
+"eli",
+"I have six.",
+0.3
+],
+[
+"f5",
+"voss",
+"Six? Son, I have more plants than that.",
+0.5
+],
+[
+"f6",
+"bell",
+"Why should I pick you?",
+0.4
+],
+[
+"f7",
+"eli",
+"I don't have a good answer. But Gus isn't even listening. He's looking at the piano.",
+0.4
+],
+[
+"f8",
+"gus",
+"What did she like to play?",
+0.4
+],
+[
+"f9",
+"eli",
+"And the lady goes very quiet. She's talked to nine moving companies. And nobody asked her that.",
+0.5
+],
+[
+"f10",
+"bell",
+"All right. But if anything happens to that piano, I won't pay you one dollar.",
+0.4
+],
+[
+"f11",
+"voss",
+"You should be careful, son. I know your people better than you do.",
+0.5
+],
+[
+"g1",
+"eli",
+"Day one hundred and eighty. Saturday night. Everybody comes. Mom brings soup. And my dad stands in the door. He says he's only there to hold it.",
+0.4
+],
+[
+"g2",
+"eli",
+"Nine hundred seats. Dale packs them like eggs. Ruth drives forty-one times. She stops at every stop sign. Nico opens eleven locked doors. And Bo carries four seats in each hand.",
+0.4
+],
+[
+"g2a",
+"mom",
+"Eli. Did you eat?",
+0.3
+],
+[
+"g2b",
+"eli",
+"Did you?",
+0.3
+],
+[
+"g2c",
+"mom",
+"I asked you first.",
+0.5
+],
+[
+"g3",
+"eli",
+"At four in the morning, the Grand Theater is empty. Except for one thing. It's on the fourth floor. And it's wider than the stairs.",
+0.4
+],
+[
+"g3a",
+"eli",
+"My dad and Walt haven't talked since that night. They've been in the same street for nine hours. And they haven't looked at each other once.",
+0.4
+],
+[
+"g4",
+"gus",
+"It came in through the window. So it goes out through the window.",
+0.4
+],
+[
+"g5",
+"eli",
+"One rope. One big wheel. Everybody ties a knot. And everybody checks a knot. And my job is to stand down here, and say one word.",
+0.4
+],
+[
+"g6",
+"eli",
+"Down.",
+0.6
+],
+[
+"g7",
+"eli",
+"Slowly. Down. Forty feet. Thirty-five. And this is where you came in.",
+0.4
+],
+[
+"g8",
+"junie",
+"Four forty-eight. Everything's on time.",
+0.5
+],
+[
+"g9",
+"eli",
+"Junie is standing right next to me. She's writing it down. So she doesn't see it. The rope jumps.",
+0.4
+],
+[
+"g10",
+"bo",
+"Move!",
+0.7
+],
+[
+"g11",
+"eli",
+"Nine years. Not one word. And that was the first one.",
+0.5
+],
+[
+"g12",
+"eli",
+"I grab my sister with my good arm. And I jump.",
+0.3
+],
+[
+"g13",
+"eli",
+"A knot is open. And the rope is running. It burns right through their gloves. Six people can't hold it. Thirty feet. Twenty. Ten.",
+0.3
+],
+[
+"g14",
+"eli",
+"And then, it stops.",
+0.6
+],
+[
+"g15",
+"eli",
+"There's a man at the end of the rope. He came out of the gym, across the street. It's Walt.",
+0.5
+],
+[
+"g16",
+"eli",
+"In eleven years, he hasn't held a rope for anybody. His hands are shaking. His feet are sliding. But he isn't letting go.",
+0.4
+],
+[
+"g17",
+"eli",
+"And it's still too heavy. And then, somebody grabs the rope, right behind him.",
+0.4
+],
+[
+"g18",
+"eli",
+"It's my dad.",
+0.5
+],
+[
+"g19",
+"dad",
+"Don't you let go, Walt.",
+0.5
+],
+[
+"g20",
+"walt",
+"Not this time, Frank.",
+0.9
+],
+[
+"g21",
+"eli",
+"Nobody says a word. Inch by inch, they bring it down together. And it touches the street like a feather.",
+0.6
+],
+[
+"g22",
+"walt",
+"Kid! What time is it?",
+0.3
+],
+[
+"g23",
+"eli",
+"It's four fifty-nine. And there's nobody at the gym. Because he's here. He's holding a piano. So I run across the street. And for the first time, I open that door myself.",
+0.3
+],
+[
+"g24",
+"eli",
+"Four fifty-nine! And fifty-seven seconds!",
+0.4
+],
+[
+"g25",
+"walt",
+"You're early!",
+0.7
+],
+[
+"h1",
+"eli",
+"Six o'clock. The sun comes up. The wrecking ball is waiting. And the lady only has one question.",
+0.3
+],
+[
+"h2",
+"bell",
+"Does it still play?",
+0.4
+],
+[
+"h3",
+"eli",
+"Nobody wants to touch it. And then, Bo sits down.",
+0.3
+],
+[
+"h4",
+"eli",
+"When he was a little boy, he sat in the last row of this theater, every single night. And nine years ago, it closed.",
+6.5
+],
+[
+"h5",
+"mov2",
+"Pickle?",
+0.5
+],
+[
+"h6",
+"eli",
+"She doesn't sell that piano. She gives it to Bo. So now, it lives in the gym. There's a sign on the wall, that says, no music.",
+0.4
+],
+[
+"h7",
+"walt",
+"One song.",
+0.6
+],
+[
+"h8",
+"junie",
+"Forty-two thousand dollars. Plus three thousand from before. That's forty-five thousand dollars. We started with twelve.",
+0.4
+],
+[
+"h9",
+"eli",
+"That night, there are ten people in our kitchen. We've got four chairs. And it's the best dinner of my life.",
+0.4
+],
+[
+"h10",
+"eli",
+"And then, Junie pulls on my sleeve. She doesn't look happy. She's holding the rope.",
+0.4
+],
+[
+"h11",
+"junie",
+"When a rope breaks, the end looks like hair. Right?",
+0.4
+],
+[
+"h12",
+"eli",
+"Right.",
+0.3
+],
+[
+"h13",
+"junie",
+"Look at this one.",
+0.7
+],
+[
+"h14",
+"eli",
+"It's clean. It didn't break. Somebody opened that knot.",
+0.5
+],
+[
+"h15",
+"eli",
+"I look into the kitchen. And they're all there. Ruth. Dale. Tiny. Gus. Bo. And Nico. They're laughing.",
+0.4
+],
+[
+"h16",
+"eli",
+"Six people. I gave every one of them the rope. And one of them let go.",
+0.7
+],
+[
+"h17",
+"voss",
+"Forty-five thousand dollars. And they trust you?",
+0.5
+],
+[
+"h18",
+"voss",
+"Good. Now take all of it.",
+0.9
+],
+[
+"n1",
+"eli",
+"Next time: the money is gone. The bus is gone. And so is one of us.",
+0.3
+],
+[
+"n2",
+"junie",
+"Who do you think it is? Write it down. I'm making a list.",
+0.5
+]
+]
