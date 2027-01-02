@@ -1,0 +1,1022 @@
+[
+[
+"o1",
+"eli",
+"This is a safe. It weighs eleven hundred pounds. Nobody in this town can move it. And last night, there was one hundred and twelve thousand dollars inside.",
+0.35
+],
+[
+"o2",
+"eli",
+"Now, there's a pickle.",
+0.5
+],
+[
+"o3",
+"junie",
+"Half a pickle.",
+0.45
+],
+[
+"o4",
+"eli",
+"And outside, there's an empty space. Yesterday, there was a school bus in it. It's forty feet long. It's yellow. You'd think that somebody would notice.",
+0.35
+],
+[
+"o5",
+"eli",
+"Only one person I know can open that safe, without breaking it. And only one person has a key to that bus. I know, because I gave it to him.",
+0.4
+],
+[
+"o6",
+"nico",
+"You're not scared that I'll take it?",
+0.45
+],
+[
+"o7",
+"eli",
+"He was my best friend. And he took everything.",
+0.4
+],
+[
+"o8",
+"eli",
+"But that's not the worst part. The worst part is, that the day before, I caught the thief. I had proof. And I threw out the wrong man. On my birthday.",
+0.4
+],
+[
+"o9",
+"eli",
+"So before I show you how he did it, let me show you how I helped him.",
+2.6
+],
+[
+"a1",
+"eli",
+"Four months earlier. Day one hundred and eighty-two. One of these six people opened a knot. And nine hundred pounds of piano almost landed on my sister.",
+0.3
+],
+[
+"a2",
+"junie",
+"I'm not angry. I'm taking notes.",
+0.35
+],
+[
+"a3",
+"eli",
+"She covers a whole wall. Six pictures. And a lot of red string. What does the string do?",
+0.25
+],
+[
+"a4",
+"junie",
+"Nothing. It just looks professional.",
+0.35
+],
+[
+"a5",
+"junie",
+"Suspect number one. Ruth. Where does she go every Thursday?",
+0.25
+],
+[
+"a6",
+"eli",
+"So on Thursday, we follow her. She goes into a big building. She looks left. She looks right. And we look through the window.",
+0.35
+],
+[
+"a7",
+"eli",
+"It's a swimming pool. She's seventy-four years old. And she's wearing little orange wings.",
+0.35
+],
+[
+"a8",
+"ruth",
+"I've never seen the ocean. When I do, I'm not going to just stand there.",
+0.4
+],
+[
+"a9",
+"junie",
+"Suspect number two. Dale. Very expensive shoes.",
+0.25
+],
+[
+"a10",
+"mov1",
+"They're for dancing. My daughter's getting married. Don't tell Tiny.",
+0.25
+],
+[
+"a11",
+"eli",
+"Dale can't do stairs. But he's learning the waltz. He counts out loud. One, two, knee. One, two, knee.",
+0.35
+],
+[
+"a12",
+"junie",
+"Number three. Gus. He calls Voss. Every night, at two in the morning.",
+0.3
+],
+[
+"a13",
+"gus",
+"I don't say anything. I just ask him to move a sofa. Three feet to the left.",
+0.45
+],
+[
+"a14",
+"eli",
+"Number four. Bo.",
+0.5
+],
+[
+"a15",
+"junie",
+"It was never going to be Bo.",
+0.35
+],
+[
+"a16",
+"eli",
+"So that leaves Tiny. He whispers into his phone. And when I come in, he hangs up.",
+0.2
+],
+[
+"a17",
+"mov2",
+"Wrong number.",
+0.25
+],
+[
+"a18",
+"eli",
+"It's the fourth wrong number this week.",
+0.35
+],
+[
+"a19",
+"junie",
+"What about Nico?",
+0.3
+],
+[
+"a20",
+"eli",
+"It's not Nico. I didn't check. I just said it.",
+0.55
+],
+[
+"b1",
+"voss",
+"Forty-five thousand? That's not a harvest. That's a seed. Put it back. And let the boy water it.",
+0.55
+],
+[
+"b2",
+"eli",
+"And then, nothing happens. No white trucks. No flat tires. For a hundred days, everything goes right. That should have scared me.",
+0.35
+],
+[
+"b3",
+"eli",
+"Day two hundred. The doctor says I can lift four sandwiches. Day two hundred and forty. She tells me to stop counting in sandwiches.",
+0.35
+],
+[
+"b4",
+"eli",
+"And on day two hundred and fifty, I lie down under the bar again. It's empty. It's the same one, from day two.",
+0.2
+],
+[
+"b5",
+"walt",
+"How does it feel?",
+0.2
+],
+[
+"b6",
+"eli",
+"Heavy.",
+0.25
+],
+[
+"b7",
+"walt",
+"Good. It missed you.",
+0.4
+],
+[
+"b8",
+"eli",
+"Forty-five pounds. Ninety-five. One thirty-five. One eighty-five. And I'm not alone in there anymore. Dale trains his arms. Bo trains with the bus. And Ruth runs the place.",
+0.15
+],
+[
+"b9",
+"ruth",
+"No running!",
+0.35
+],
+[
+"b10",
+"eli",
+"Even my dad comes. He sweeps from the left. Walt sweeps from the right. They don't talk a lot. But every morning, they meet in the middle.",
+0.35
+],
+[
+"b11",
+"eli",
+"And then one morning, Walt sits down. I've never seen him sit. Are you okay?",
+0.25
+],
+[
+"b12",
+"walt",
+"I'm seventy-one. I'm resting my broom.",
+0.5
+],
+[
+"b12a",
+"eli",
+"That night, Nico and I sit on top of the bus again. He's very quiet. For Nico, that's strange.",
+0.3
+],
+[
+"b12b",
+"nico",
+"If somebody did a bad thing. Before he knew you. Would you want to know?",
+0.35
+],
+[
+"b12c",
+"eli",
+"Is he still doing it?",
+0.5
+],
+[
+"b12d",
+"nico",
+"He's trying to stop.",
+0.3
+],
+[
+"b12e",
+"eli",
+"And I think he's talking about sugar. So I give him half of my sandwich. And I go to bed. I think about that night a lot.",
+0.55
+],
+[
+"b13",
+"junie",
+"Day two hundred and ninety. Ninety-four jobs. One hundred and twelve thousand dollars.",
+0.3
+],
+[
+"b14",
+"eli",
+"My sister doesn't trust banks anymore. So the money is in our kitchen. In the old safe. Bo carried it in. And Mom put a plant on top.",
+0.3
+],
+[
+"b15",
+"eli",
+"In ten days, we're going to buy three real trucks. With doors that close. And there's one more thing. But it's a surprise. So I don't tell anybody.",
+0.5
+],
+[
+"c1",
+"eli",
+"Day two hundred and ninety-two. We drive to a job. And there's a white truck in front of the house.",
+0.35
+],
+[
+"c2",
+"junie",
+"They're back.",
+0.3
+],
+[
+"c3",
+"eli",
+"No. They never left. So this time, I set a trap. I make up five addresses. Five jobs, that don't exist. And everybody gets a different one. If the white truck shows up at Ruth's address, it's Ruth. If it shows up at Dale's, it's Dale.",
+0.3
+],
+[
+"c4",
+"nico",
+"That's really smart.",
+0.25
+],
+[
+"c5",
+"eli",
+"Thanks. Can you help me write the envelopes?",
+0.45
+],
+[
+"c6",
+"junie",
+"Eli. That's five envelopes.",
+0.2
+],
+[
+"c7",
+"eli",
+"So?",
+0.2
+],
+[
+"c8",
+"junie",
+"There are six people.",
+0.25
+],
+[
+"c9",
+"eli",
+"Nico's helping me. She writes something down. And she doesn't show me what.",
+0.45
+],
+[
+"c10",
+"eli",
+"Day two hundred and ninety-eight. It's my birthday. I'm twenty. Nobody says a word about it. So I spend it in a bush.",
+0.25
+],
+[
+"c11",
+"junie",
+"Ruth's house. Nothing. Dale's house. Nothing. Gus. Nothing. Bo. There's a cat.",
+0.35
+],
+[
+"c12",
+"eli",
+"And then, a white truck comes around the corner. It stops at number fourteen, Maple Street. There is no number fourteen, Maple Street. I only gave that address to one man.",
+0.55
+],
+[
+"d1",
+"mov2",
+"Hey, boss! Do you want half?",
+0.35
+],
+[
+"d2",
+"eli",
+"Who are you calling, Tiny?",
+0.25
+],
+[
+"d3",
+"mov2",
+"What?",
+0.2
+],
+[
+"d4",
+"eli",
+"The whispering. Every day. Who is it?",
+0.3
+],
+[
+"d5",
+"mov2",
+"I can't tell you. Not today. Ask me tomorrow.",
+0.3
+],
+[
+"d6",
+"eli",
+"There is no tomorrow. Give me the shirt.",
+0.55
+],
+[
+"d7",
+"eli",
+"He's the second biggest man I know. And I watch him get small. He takes off the shirt. He folds it. And he puts half a sandwich on top.",
+0.3
+],
+[
+"d8",
+"mov2",
+"You always ask people. That's why I came here. You didn't ask me.",
+0.6
+],
+[
+"d9",
+"nico",
+"You had to do it.",
+0.25
+],
+[
+"d10",
+"eli",
+"He doesn't look at me, when he says that.",
+0.45
+],
+[
+"d11",
+"walt",
+"What did you see?",
+0.2
+],
+[
+"d12",
+"eli",
+"The truck. At his address.",
+0.2
+],
+[
+"d13",
+"walt",
+"That's where it went, kid. That's not who sent it.",
+0.6
+],
+[
+"e1",
+"eli",
+"Nine o'clock that night. Walt tells me to come back to the gym. He says it's the pipes. It's dark. And then, somebody turns on the light.",
+0.15
+],
+[
+"e2",
+"junie",
+"Surprise!",
+0.35
+],
+[
+"e3",
+"eli",
+"Everybody's there. Mom. Dad. Ruth has a hat on. And there's a cake. It's as big as a tire. And it's shaped like our bus.",
+0.3
+],
+[
+"e4",
+"oka",
+"That big man called me every day, for two weeks. He always whispered. He said it had to be a surprise.",
+0.35
+],
+[
+"e5",
+"eli",
+"What big man?",
+0.25
+],
+[
+"e6",
+"oka",
+"The one who cried about the frosting.",
+0.6
+],
+[
+"e7",
+"eli",
+"Nobody says anything. You can hear the candles. On the cake, it says, happy birthday, boss. And then, there are six names. And Tiny wrote his own name the smallest.",
+0.5
+],
+[
+"e8",
+"eli",
+"So if it wasn't Tiny, who else knew that address? Nobody. I never told anyone. I wrote it on the envelope myself.",
+0.5
+],
+[
+"e9",
+"eli",
+"No. I didn't.",
+0.7
+],
+[
+"e10",
+"eli",
+"Where's Nico?",
+0.25
+],
+[
+"e11",
+"ruth",
+"He went to get the bus.",
+0.4
+],
+[
+"e12",
+"eli",
+"I run home. The kitchen is dark. Mom's plant is on the table. He moved it very carefully. So it wouldn't get hurt. And behind it, the safe is open.",
+0.45
+],
+[
+"e13",
+"eli",
+"So. Now you know what I know. One pickle. No money. No bus. And my sister opens her notebook. There's only one word on the page. Nico.",
+0.3
+],
+[
+"e14",
+"junie",
+"I didn't want to be right.",
+0.65
+],
+[
+"f1",
+"eli",
+"Day two hundred and ninety-nine. Four fifty-nine. I didn't sleep.",
+0.25
+],
+[
+"f2",
+"walt",
+"You gave him the rope.",
+0.2
+],
+[
+"f3",
+"eli",
+"And he let go.",
+0.3
+],
+[
+"f4",
+"walt",
+"What are you going to do, when you find him?",
+0.25
+],
+[
+"f5",
+"eli",
+"I don't know.",
+0.25
+],
+[
+"f6",
+"walt",
+"Then drive slowly.",
+0.5
+],
+[
+"f7",
+"eli",
+"But first, I have to knock on a different door. I practice a speech, the whole way there. And then he opens. And I forget all of it. So I just hold out the last piece of cake.",
+0.35
+],
+[
+"f8",
+"eli",
+"I looked at the truck. I should have looked at you. I'm sorry, Tiny.",
+0.5
+],
+[
+"f9",
+"mov2",
+"Is that the piece with the wheel?",
+0.25
+],
+[
+"f10",
+"eli",
+"I saved it for you.",
+0.4
+],
+[
+"f11",
+"mov2",
+"Okay. But next time, ask me.",
+0.35
+],
+[
+"f12",
+"eli",
+"Next time, I'll ask.",
+0.45
+],
+[
+"f13",
+"eli",
+"And then, my phone rings.",
+0.2
+],
+[
+"f14",
+"clk",
+"Hi. There's a school bus on my beach. I wanted to know who owns it. But on the side, it just says, nobody.",
+0.45
+],
+[
+"f15",
+"ruth",
+"Which beach?",
+0.2
+],
+[
+"f16",
+"eli",
+"It's two hundred miles away.",
+0.25
+],
+[
+"f17",
+"ruth",
+"He won't get any farther. The gas gauge says full. It's been saying that since nineteen ninety-four.",
+0.5
+],
+[
+"g1",
+"eli",
+"We need a truck. And I only know one that's for rent.",
+0.25
+],
+[
+"g2",
+"neigh",
+"I'll lend her to you. But the music stays on.",
+0.2
+],
+[
+"g3",
+"eli",
+"There is no off button.",
+0.2
+],
+[
+"g4",
+"neigh",
+"That's what I like about her.",
+0.4
+],
+[
+"g5",
+"eli",
+"Seven people. One ice cream truck. Two hundred miles. And one song.",
+0.5
+],
+[
+"g6",
+"gus",
+"Make it stop.",
+0.25
+],
+[
+"g7",
+"mov1",
+"It's a waltz! One, two, knee.",
+0.45
+],
+[
+"g7a",
+"eli",
+"Then there's a hill. And she doesn't like hills. So everybody gets out, and pushes. An old man with one good shoulder. A lady with wings in her bag. And Bo, who is mostly doing it alone.",
+0.3
+],
+[
+"g8",
+"eli",
+"We stop for gas. I ask the man, if he saw a yellow bus.",
+0.2
+],
+[
+"g9",
+"fore",
+"Sure. Nice kid. He stopped at the stop sign. For a whole minute.",
+0.25
+],
+[
+"g10",
+"ruth",
+"I taught him that.",
+0.35
+],
+[
+"g11",
+"eli",
+"Who steals everything you have, and then stops at every stop sign? I've got two hundred miles to think about what I'm going to say to him. And none of the words are nice.",
+0.5
+],
+[
+"h1",
+"eli",
+"And then, we come over the last hill. And everybody stops talking.",
+1.2
+],
+[
+"h2",
+"ruth",
+"It's bigger than the school.",
+0.55
+],
+[
+"h3",
+"eli",
+"There's the ocean. There's our bus. And on top of it, there's Nico. He sees us. And he doesn't run.",
+0.4
+],
+[
+"h4",
+"eli",
+"I climb up. I had all those words. And there's only one left. Why?",
+0.45
+],
+[
+"h5",
+"nico",
+"I got three years, for that police car. After one year, somebody got me out. He had a paper. I work for him, until he says stop. Or I go back.",
+0.25
+],
+[
+"h6",
+"eli",
+"Voss.",
+0.25
+],
+[
+"h7",
+"nico",
+"He sent me to you, Eli. On the first day.",
+0.6
+],
+[
+"h8",
+"eli",
+"And the knot?",
+0.3
+],
+[
+"h9",
+"nico",
+"He said, just make them late. He said, nobody would be under it. And then I saw Junie, standing there. So I grabbed the rope again. And I didn't let go.",
+0.35
+],
+[
+"h10",
+"eli",
+"He opens his hands. Everybody burned their gloves that night. He burned all the way through.",
+0.55
+],
+[
+"h11",
+"eli",
+"Where's the money?",
+0.25
+],
+[
+"h12",
+"nico",
+"He has it. All of it. He promised me the paper. And then he gave me a bus ticket, and he laughed. He told me to burn the bus, too. But I couldn't. So I brought her here. For Ruth.",
+0.5
+],
+[
+"h13",
+"nico",
+"You know, I can open every door in the world. This is the only key that anybody ever gave me.",
+0.55
+],
+[
+"h14",
+"eli",
+"He holds it out. And I want to take it. I'm so angry, that I can't breathe. But there's something in my pocket, too. That was my surprise. It's the paper for our new company. It doesn't have one owner. It has seven.",
+0.4
+],
+[
+"h15",
+"nico",
+"That's my name.",
+0.3
+],
+[
+"h16",
+"eli",
+"I wrote it there before the cake.",
+0.7
+],
+[
+"h17",
+"eli",
+"Where's the weight? He's been carrying it, since before I met him. And where does it want to go?",
+0.35
+],
+[
+"h18",
+"eli",
+"Home. So I don't take the key. We open at four fifty-nine. Don't be late.",
+0.35
+],
+[
+"h19",
+"nico",
+"He'll send me back to jail.",
+0.2
+],
+[
+"h20",
+"eli",
+"Then he has to move all seven of us. And we're pretty heavy.",
+0.6
+],
+[
+"h21",
+"mov2",
+"Why a pickle?",
+0.25
+],
+[
+"h22",
+"nico",
+"I wanted to say sorry. And you told me that it always works.",
+0.6
+],
+[
+"h23",
+"mov2",
+"It's working a little.",
+0.55
+],
+[
+"h24",
+"eli",
+"And then I see a pair of shoes, in the sand. And two little orange wings, going straight into the ocean.",
+0.3
+],
+[
+"h25",
+"ruth",
+"Come in! No running!",
+1.0
+],
+[
+"m1",
+"junie",
+"Um. Guys? Is the bus supposed to be in the ocean, too?",
+0.4
+],
+[
+"m2",
+"eli",
+"The water is coming up. And the bus is going down. The back wheels are already gone. In ten minutes, she's a boat.",
+0.3
+],
+[
+"m3",
+"ruth",
+"She is not a boat! She has never been a boat!",
+0.3
+],
+[
+"m4",
+"eli",
+"Bo takes the back. Tiny takes the left. Dale tells us where the weight is. Gus remembers a truck on a beach, in nineteen ninety-eight. And how they did it wrong.",
+0.25
+],
+[
+"m5",
+"gus",
+"Don't push against the sand! Lift, and then push!",
+0.3
+],
+[
+"m6",
+"eli",
+"And I put my shoulder against the yellow metal. The bad one. I haven't lifted anything real, in one hundred and seventy-nine days. And then there's another shoulder, next to mine.",
+0.3
+],
+[
+"m7",
+"nico",
+"I'm not letting go this time.",
+0.35
+],
+[
+"m8",
+"eli",
+"Then lift!",
+1.5
+],
+[
+"m9",
+"eli",
+"Eight people. Ten thousand pounds. One inch. Two. And then the ocean gives her back. And my shoulder doesn't say anything. It just works.",
+0.35
+],
+[
+"m10",
+"junie",
+"That's a good day for the notebook.",
+0.6
+],
+[
+"i1",
+"junie",
+"One hundred and twelve thousand dollars. And now it's zero.",
+0.25
+],
+[
+"i2",
+"nico",
+"Look under the driver's seat. It's everything you ever paid me. I never spent it.",
+0.35
+],
+[
+"i3",
+"junie",
+"Four thousand dollars. Okay. We've started with less.",
+0.5
+],
+[
+"i4",
+"eli",
+"We drive all night. The bus in front. The song behind. And somewhere in the dark, Nico says it.",
+0.25
+],
+[
+"i5",
+"nico",
+"I opened his safe, too. I didn't take anything. But there's a report in there. About a roof. Eleven years ago.",
+0.25
+],
+[
+"i6",
+"eli",
+"I've read it. It says, Walt let go of the rope.",
+0.25
+],
+[
+"i7",
+"nico",
+"That's the copy. I read the real one. Voss let go first. Walt held your dad alone. For eleven seconds.",
+0.75
+],
+[
+"i8",
+"eli",
+"Eleven seconds. And then eleven years. He let the whole town think it was him. He even let my dad think it. Why would anybody do that?",
+0.35
+],
+[
+"i9",
+"nico",
+"Ask him.",
+0.45
+],
+[
+"j1",
+"eli",
+"Day three hundred. Four fifty-seven. Mill Street. I've had a question for Walt, since day ten. And now, I've finally got the right one.",
+0.5
+],
+[
+"j2",
+"eli",
+"But there's no light in the window. For three hundred days, there was always a light.",
+0.4
+],
+[
+"j3",
+"eli",
+"I've still got my key. Four fifty-nine. I open the door.",
+0.5
+],
+[
+"j4",
+"eli",
+"Walt?",
+1.1
+],
+[
+"j5",
+"eli",
+"The bucket is dripping. The clock is ticking. And his broom is lying on the floor. He never leaves it on the floor.",
+0.45
+],
+[
+"j6",
+"junie",
+"Eli. Look.",
+0.6
+],
+[
+"j7",
+"eli",
+"And then, I see his hand.",
+1.6
+],
+[
+"k1",
+"eli",
+"Next time: three hundred days, and I've never missed one. But this time, nobody's there to open the door. And my dad finally tells me the truth.",
+0.4
+],
+[
+"k2",
+"junie",
+"I didn't write anything down today.",
+12.0
+]
+]
