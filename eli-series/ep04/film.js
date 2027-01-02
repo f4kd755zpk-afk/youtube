@@ -324,7 +324,7 @@ add('j18',(t,u)=>{cam(960,560,1.12+u*.05);platS(t);at(1060,480,1.4,0,()=>clerk(t
 add('j19',(t,u)=>{cam(960,540,1.06+u*.05);platS(t);const k=u%.5<.12?8:0;at(1380,1150,1.2,k*.003,()=>fw({h:0}));one('eli',760,500,1.6,t,{...EB,mood:'shock',sweat:1,look:[-.5,0]});L([[980,1100],[1080,960],[1170+k,800]],110,'#2f6fd0');hand(1170+k,800,66,C.eli.skin)});
 add('j20',(t,u)=>{cam(960,540,1.08+u*.06);platS(t);one('voss',960,480,1.75,t,{mood:'smug',look:[-.3,0]});digi('11:59',u%1<.5?'#ff4a3c':'#ffe21f')});
 add('j21',(t,u)=>{cam(960,540,1.14+u*.06);skyS(t);D.who('eli',960,500,1.85,{...EB,mood:u>1.2?'flat':'worry',sweat:1,t,look:[u>1.1?-.6:0,u>1.1?.7:.1]})});
-add('j22',(t,u)=>{const v=ez(u/1.9);cam(mix(1950,420,v),mix(top-150,620,v),mix(1.2,.95,v));topV(t);frz(2000,{y:top})});
+add('j22',(t,u)=>{const v=ez(u/1.9);cam(mix(1950,420,v),mix(top-150,620,v),mix(1.2,.95,v)+u*.035);topV(t);frz(2000,{y:top})});
 add('j23',(t,u)=>{cam(960,540,1.08+u*.06);skyS(t);one('eli',960,500,1.8,t,{...EB,mood:'shock',look:[sin(u*6)*.5,0]})});
 add('j24',(t,u)=>{cam(960,540,1.04+u*.03);skyS(t);at(960,1150,1.05,0,()=>fw({h:0}));const q=u>2.4?1:0;D.who('dad',430,500,1.3,{mood:q?'cool':'flat',t,look:[.9,0]});D.who('walt',1490,500,1.3,{mood:q?'cool':'flat',t,look:[-.9,0]});for(const [k,a,c] of[['dad',770,'#8b3140'],['walt',1150,'#8b91a0']]){const s=a<960?-1:1,v=ez((u-2.5)/.25)*150;L([[a+s*260,1200],[a+s*(150+v*.5),960],[a+s*v,800-v*.5]],110,c);hand(a+s*v,800-v*.5,70,C[k].skin)}});
 add('j25',(t,u)=>{const v=cl((u-.9)/1.6);const a=mix(1880,1500,v*v);cam(mix(1900,a+100,ez(u)),mix(top-170,sy(a)-160,ez(u)),1.2);topV(t,{vm:'shock'});frz(a,{r:-.14*cl((u-.9)/.4)*1,y:sy(a)-4,sp:-a/10})});
